@@ -1198,3 +1198,8 @@ Every ultimate must define activation conditions, compatible form/anatomy, resou
 **Absolute Nullification** is the slime's actual activated ultimate. Its connected skill-tree branches establish eligibility and mastery; while activated and fully qualified, it nullifies defined incoming damage and routes it into capped resource channels. Non-damage control effects are outside its protection unless explicitly covered. It is conditional, bounded, and does not change other characters' base damage rules. The shared framework and candidate ultimate directions for other routes are documented in [Ultimate and Secret Skill Framework](ULTIMATE_AND_SECRET_SKILL_FRAMEWORK.md).
 
 Design status only: no ultimate or secret-skill logic is claimed implemented or tested.
+
+
+## Cross-linked necromancy-to-divinity specialization
+
+See [Residue Sovereignty](NECROMANCY_TO_DIVINITY_SPECIALIZATION.md) and [500-ability catalogue](../data/necromancy/index.json), a proposed optional specialization spanning residue research, construct engineering and command, spatial magic, territory stewardship and conditional ascension. It neither replaces existing secret routes nor overrides the governing rules. Catalogue values are prototype assumptions, not tested gameplay. Learned magic and fabricated constructs are not automatically heritable; living hybridization uses the existing compatibility framework. The three-planet gate, Living Ship, level cap, protected PvP and irreversible eligible NPC permanent defeat remain unchanged.

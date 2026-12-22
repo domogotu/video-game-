@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "total": 500,
+  "branches": [
+    {
+      "id": "NEC",
+      "label": "Necromancy",
+      "count": 40,
+      "path": "nec.json"
+    },
+    {
+      "id": "SUM",
+      "label": "Undead creation",
+      "count": 40,
+      "path": "sum.json"
+    },
+    {
+      "id": "EVO",
+      "label": "Undead evolution",
+      "count": 35,
+      "path": "evo.json"
+    },
+    {
+      "id": "SOL",
+      "label": "Soul manipulation",
+      "count": 35,
+      "path": "sol.json"
+    },
+    {
+      "id": "PSY",
+      "label": "Psychic manipulation",
+      "count": 30,
+      "path": "psy.json"
+    },
+    {
+      "id": "ARC",
+      "label": "Arcane magic",
+      "count": 40,
+      "path": "arc.json"
+    },
+    {
+      "id": "CUR",
+      "label": "Curses and corruption",
+      "count": 30,
+      "path": "cur.json"
+    },
+    {
+      "id": "ART",
+      "label": "Artifact crafting",
+      "count": 30,
+      "path": "art.json"
+    },
+    {
+      "id": "DIM",
+      "label": "Dimensional manipulation",
+      "count": 30,
+      "path": "dim.json"
+    },
+    {
+      "id": "IMM",
+      "label": "Immortality and regeneration",
+      "count": 25,
+      "path": "imm.json"
+    },
+    {
+      "id": "DIV",
+      "label": "Divine ascension",
+      "count": 40,
+      "path": "div.json"
+    },
+    {
+      "id": "KNW",
+      "label": "Forbidden knowledge",
+      "count": 25,
+      "path": "knw.json"
+    },
+    {
+      "id": "CMD",
+      "label": "Army command",
+      "count": 25,
+      "path": "cmd.json"
+    },
+    {
+      "id": "DOM",
+      "label": "Dungeon and territory control",
+      "count": 35,
+      "path": "dom.json"
+    },
+    {
+      "id": "REAL",
+      "label": "Reality manipulation",
+      "count": 40,
+      "path": "real.json"
+    }
+  ],
+  "kindDefaults": {
+    "damage": {
+      "target": "0.55 × comparable basic attack damage; split among hits unless effect explicitly modifies rather than deals damage"
+    },
+    "field": {
+      "target": "max 3 hostile targets per tick; damage only if described, max 0.18 × basic damage/s"
+    },
+    "control": {
+      "target": "soft-control only; bosses use stagger/partial effect; stated percentage is cap"
+    },
+    "research": {
+      "target": "evidence only; confidence label, no hidden data or guaranteed conclusions"
+    },
+    "utility": {
+      "target": "one item/order/transaction per use; durable effects only via persistent systems"
+    },
+    "restoration": {
+      "target": "restore up to 8% target max HP or named resource; no post-defeat activation"
+    },
+    "guard": {
+      "target": "up to 20% reduction or one qualifying light impact; no blanket immunity"
+    },
+    "motion": {
+      "target": "collision, mass, consent and movement checks; no planetary travel"
+    },
+    "summon": {
+      "target": "one construct unless stated; unit damage capped at 0.25 × basic damage per second"
+    },
+    "adaptation": {
+      "target": "permanent equipped module while compatible; explicit stated tradeoff; default one module slot"
+    }
+  },
+  "sharedRules": "../../docs/NECROMANCY_TO_DIVINITY_SPECIALIZATION.md"
+}

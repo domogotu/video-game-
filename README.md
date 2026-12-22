@@ -231,3 +231,7 @@ The [world coordinator](simulation/world.py) now prevents a migrating cohort fro
 ### Input validation and CI hardening
 
 The simulator rejects fractional transaction quantities and boolean/invalid environmental tick counts. The world loader checks species identifiers in saved lifecycle clocks. The [CI workflow](.github/workflows/reedwater-tests.yml) now checks Python syntax, runs the unit suite and runs the demo. **29 tests authored; workflow result still requires inspection before any passing claim.**
+
+## Necromancy-to-divinity specialization
+
+The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATION.md) and [500-ability structured catalogue](data/necromancy/index.json) describe 15 original, cross-linked progression branches, including construct evolution, soul and psychic powers, artifact engineering, military command, territory and conditional ascension. This is proposed design, not implemented gameplay; existing progression, genetic compatibility, permanent death and PvP rules govern it.
