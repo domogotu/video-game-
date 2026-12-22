@@ -1,0 +1,315 @@
+{
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "thresholds": [
+    [
+      "calm",
+      0
+    ],
+    [
+      "suspicious",
+      15
+    ],
+    [
+      "alert",
+      30
+    ],
+    [
+      "nervous",
+      45
+    ],
+    [
+      "afraid",
+      60
+    ],
+    [
+      "terrified",
+      75
+    ],
+    [
+      "breakdown",
+      90
+    ]
+  ],
+  "events": {
+    "noise": 3,
+    "scent": 5,
+    "tracks": 5,
+    "unknown": 8,
+    "missing": 10,
+    "unseen_attack": 12,
+    "equipment_failure": 12,
+    "unconscious": 15,
+    "isolation": 15,
+    "defeat": 18,
+    "regeneration": 20,
+    "ineffective": 20,
+    "transformation": 20,
+    "leader_loss": 25,
+    "predator": 25,
+    "resurrection": 30,
+    "last_member": 35,
+    "cosmic": 40
+  },
+  "sensoryModes": [
+    "chemical",
+    "vibration",
+    "thermal",
+    "night_vision",
+    "ultraviolet",
+    "echolocation",
+    "electromagnetic",
+    "bioelectric",
+    "scent",
+    "motion",
+    "pressure",
+    "psychic",
+    "emotional",
+    "spiritual",
+    "spatial",
+    "cosmic"
+  ],
+  "psychologicalAllocations": [
+    {
+      "category": "Fear perception",
+      "slots": 40,
+      "sharedOwner": "ER-FER"
+    },
+    {
+      "category": "Intimidation",
+      "slots": 50,
+      "sharedOwner": "ER-MAN"
+    },
+    {
+      "category": "Morale manipulation",
+      "slots": 45,
+      "sharedOwner": "ER-CMB"
+    },
+    {
+      "category": "Courage enhancement",
+      "slots": 35,
+      "sharedOwner": "ER-RES"
+    },
+    {
+      "category": "Psychological resistance",
+      "slots": 45,
+      "sharedOwner": "ER-RES"
+    },
+    {
+      "category": "Emotional absorption",
+      "slots": 50,
+      "sharedOwner": "ER-ABS"
+    },
+    {
+      "category": "Threat concealment",
+      "slots": 40,
+      "sharedOwner": "ER-PCN"
+    },
+    {
+      "category": "Predatory presence",
+      "slots": 45,
+      "sharedOwner": "ER-PRD"
+    },
+    {
+      "category": "Leadership",
+      "slots": 50,
+      "sharedOwner": "shared command"
+    },
+    {
+      "category": "Group synchronization",
+      "slots": 45,
+      "sharedOwner": "shared mental networks"
+    },
+    {
+      "category": "Reputation abilities",
+      "slots": 35,
+      "sharedOwner": "behavior/knowledge"
+    },
+    {
+      "category": "Fear adaptation",
+      "slots": 40,
+      "sharedOwner": "behavior/memory"
+    },
+    {
+      "category": "Psychological recovery",
+      "slots": 35,
+      "sharedOwner": "ER-RES"
+    },
+    {
+      "category": "Nightmare abilities",
+      "slots": 60,
+      "sharedOwner": "ER-NMF"
+    },
+    {
+      "category": "Emotional synthesis",
+      "slots": 50,
+      "sharedOwner": "ER-SYN"
+    }
+  ],
+  "huntingAllocations": [
+    {
+      "category": "Sensory tracking",
+      "slots": 80,
+      "sharedOwner": "shared sensory"
+    },
+    {
+      "category": "Camouflage",
+      "slots": 60,
+      "sharedOwner": "shared concealment"
+    },
+    {
+      "category": "Silent movement",
+      "slots": 50,
+      "sharedOwner": "shared locomotion"
+    },
+    {
+      "category": "Vertical movement",
+      "slots": 50,
+      "sharedOwner": "shared locomotion"
+    },
+    {
+      "category": "Environmental traversal",
+      "slots": 60,
+      "sharedOwner": "shared anatomy"
+    },
+    {
+      "category": "Ambush abilities",
+      "slots": 60,
+      "sharedOwner": "shared encounter"
+    },
+    {
+      "category": "Predatory instincts",
+      "slots": 50,
+      "sharedOwner": "behavior"
+    },
+    {
+      "category": "Prey identification",
+      "slots": 45,
+      "sharedOwner": "shared sensory"
+    },
+    {
+      "category": "Signature suppression",
+      "slots": 60,
+      "sharedOwner": "shared concealment"
+    },
+    {
+      "category": "Hunting intelligence",
+      "slots": 60,
+      "sharedOwner": "behavior"
+    },
+    {
+      "category": "Cooperative hunting",
+      "slots": 55,
+      "sharedOwner": "shared command"
+    },
+    {
+      "category": "Hive coordination",
+      "slots": 60,
+      "sharedOwner": "shared mental networks"
+    },
+    {
+      "category": "Counter-predator abilities",
+      "slots": 55,
+      "sharedOwner": "behavior"
+    },
+    {
+      "category": "Territorial hunting",
+      "slots": 50,
+      "sharedOwner": "shared territory"
+    },
+    {
+      "category": "Psychological hunting",
+      "slots": 60,
+      "sharedOwner": "ER-MAN"
+    },
+    {
+      "category": "Adaptive hunting",
+      "slots": 70,
+      "sharedOwner": "behavior"
+    },
+    {
+      "category": "Aquatic hunting",
+      "slots": 50,
+      "sharedOwner": "shared anatomy"
+    },
+    {
+      "category": "Aerial hunting",
+      "slots": 50,
+      "sharedOwner": "shared anatomy"
+    },
+    {
+      "category": "Dimensional hunting",
+      "slots": 60,
+      "sharedOwner": "shared spatial"
+    },
+    {
+      "category": "Apex predator mastery",
+      "slots": 75,
+      "sharedOwner": "shared progression"
+    }
+  ],
+  "allocationPolicy": "Overlap reference only; not additive to unique/design catalogue totals",
+  "personality": [
+    "cowardly",
+    "brave",
+    "aggressive",
+    "disciplined",
+    "protective",
+    "loyal",
+    "selfish",
+    "intelligent",
+    "reckless",
+    "cautious",
+    "curious",
+    "vengeful",
+    "fanatical",
+    "experienced",
+    "traumatized",
+    "emotionless"
+  ],
+  "stats": [
+    "fear",
+    "courage",
+    "aggression",
+    "morale",
+    "trust",
+    "curiosity",
+    "stress",
+    "confidence",
+    "loyalty",
+    "survival_instinct",
+    "mental_stability",
+    "determination"
+  ],
+  "reputation": [
+    "unknown",
+    "recognized",
+    "dangerous",
+    "feared",
+    "infamous",
+    "legendary_threat",
+    "catastrophic_threat",
+    "existential_threat"
+  ],
+  "huntingProgression": [
+    "reactive feeding",
+    "nearby prey detection",
+    "basic pursuit",
+    "environmental concealment",
+    "tracking",
+    "patient observation",
+    "ambush behavior",
+    "territory recognition",
+    "prey behavior recognition",
+    "selective hunting",
+    "multisensory tracking",
+    "adaptive hunting",
+    "psychological intimidation",
+    "cooperative hunting",
+    "counter-predator awareness",
+    "environmental manipulation",
+    "distributed senses",
+    "supernatural hunting",
+    "extradimensional tracking",
+    "apex mastery"
+  ]
+}

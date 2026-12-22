@@ -1,0 +1,11 @@
+# Emotional resonance and manifestation evolution
+
+Proposed original player/NPC capabilities, not implemented gameplay. 96 individual proposals across 24 branches, 1,580 planning slots; the [catalogue](../data/emotional/catalogue.json) and [six candidate lineages](../data/emotional/species_candidates.json) are not canonical roster additions.
+
+Fictional resonance types: fear, anger, sadness, joy, courage, hope, despair, curiosity, trust, affection, hatred, confusion, determination, excitement and calm. These are game-state resources, never measured human emotions. Authored finite NPC event residue and voluntarily offered game pools can be collected; no self-generated resource loops or duplicate event claims. A successful claim transfers at most ten units before conversion loss and uses a shared 100-unit reserve. Expiration, capacity, consent and unique event IDs govern transactions. The standalone model is not authoritative server state.
+
+Distinguish visual illusion, tangible temporary construct, partial anatomy replication, genetic transformation and astral avatar. Appearance alone cannot grant biological powers. A manifestation requires stability, energy, permitted territory and bounded duration; anchors are visible, bounded and disruptable. Multiple bodies share identity, energy and command capacity. True-core vulnerability is an authored NPC encounter phase, not resurrection after terminal defeat. No PvP permanent defeat, forced player input, asset loss or private information. Divine routes preserve level 951–1050, three distinct planets and biological Living Ship requirements.
+
+Counters: sensory cross-checks, courage, group support, wards, calm, distance, anchor disruption, resource exhaustion and familiarity. Repeated intimidation reduces novelty. Beneficial organisms may collect ambient residue, stabilize companions or maintain supernatural habitats. All independent living lineages require C0–C5/CX compatibility assessment; memories, learned powers and cosmetic forms are not inherited.
+
+Integrate existing psychic illusion, assimilation, autonomous formation, genome and command systems; do not create duplicate reserves or parallel mastery tracks. See [adaptive behavior](ADAPTIVE_PREDATOR_PREY_AND_MORALE.md).

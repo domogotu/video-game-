@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "data"
 EXPECTED = {"infusion": (60, 925), "assimilation": (20, 960),
-            "plasmoid": (20, 930), "nocturnal": (12, 490), "electromagnetic": (80, 1085), "genome": (80, 1380), "psionic": (48, 1540)}
+            "plasmoid": (20, 930), "nocturnal": (12, 490), "electromagnetic": (80, 1085), "genome": (80, 1380), "psionic": (48, 1540), "emotional": (96, 1580)}
 
 def validate():
     ids, names = set(), set()
@@ -35,7 +35,7 @@ def validate():
                 assert items[p]["minimumCharacterLevel"] <= a["minimumCharacterLevel"]
                 seen.add(p); p = items[p].get("prerequisite")
         total += count
-    assert total == len(ids) == len(names) == 320
-    print("Validated 320 proposed records across 136 branches and seven packages; 7310 planned slots.")
+    assert total == len(ids) == len(names) == 416
+    print("Validated 416 proposed records across 160 branches and eight packages; 8890 planned slots.")
 if __name__ == "__main__":
     validate()

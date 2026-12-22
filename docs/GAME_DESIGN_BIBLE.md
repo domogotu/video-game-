@@ -1215,3 +1215,7 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 ## Open-ended player/NPC capability coverage and optional classes
 
 [Unified fictional evolution and species templates](UNIFIED_FICTIONAL_EVOLUTION_AND_SPECIES_TEMPLATES.md) connects original archetypes and all incoming functional power requirements to shared sources/effects, modular anatomy, lineage and progression. Optional learned classes may organize training and loadouts without restricting evolution or automatically granting powers. 128 additional proposed abilities, 20 enriched existing species templates and 12 class profiles; structural data only. Preserve all existing governing rules, including irreversible eligible NPC permanent death and protected PvP.
+
+## Universal emotional, hunting and survival behavior
+
+[Adaptive predator, prey and morale](ADAPTIVE_PREDATOR_PREY_AND_MORALE.md) is a standing requirement across player/NPC, ecology and civilization systems. [Emotional resonance](EMOTIONAL_RESONANCE_AND_MANIFESTATION_EVOLUTION.md) adds 96 individual proposed abilities and six candidate species. Total tracked proposals: 916 (500 prior core plus 416 expansion records). Psychological and hunting allocations are overlap references, not additive. Existing permanent death, protected PvP and ascension rules remain unchanged; no playable implementation claimed.

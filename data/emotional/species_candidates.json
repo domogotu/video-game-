@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+  "species": [
+    {
+      "id": "ER-SP01",
+      "name": "Hushgel Drifter",
+      "bodyPlan": "amorphous wetland scavenger",
+      "candidateModule": "ambient residual signal filter",
+      "ecologicalRole": "recycles eligible ambient fictional residue; needs moisture",
+      "weakness": "signal drought; desiccation",
+      "planetAssignment": null,
+      "compatibility": "CX until verified species-specific reproductive or transfer pathway",
+      "heritable": "candidate only; no automatic inheritance of projections or learned spells",
+      "population": "unknown; not inserted into Veyra"
+    },
+    {
+      "id": "ER-SP02",
+      "name": "Rookshade Prowler",
+      "bodyPlan": "nocturnal quadruped predator",
+      "candidateModule": "fictional threat-cue receptor and morphable plates",
+      "ecologicalRole": "hunts low-threat NPC prey from observed cues; not guaranteed success",
+      "weakness": "courage display; armor; scarce prey",
+      "planetAssignment": null,
+      "compatibility": "CX until verified species-specific reproductive or transfer pathway",
+      "heritable": "candidate only; no automatic inheritance of projections or learned spells",
+      "population": "unknown; not inserted into Veyra"
+    },
+    {
+      "id": "ER-SP03",
+      "name": "Loomveil Moth",
+      "bodyPlan": "small canopy insect",
+      "candidateModule": "oneiric signal wing and compatible sensory gland",
+      "ecologicalRole": "nonviolent resting-signal symbiosis and pollination",
+      "weakness": "noise; weather; nectar scarcity",
+      "planetAssignment": null,
+      "compatibility": "CX until verified species-specific reproductive or transfer pathway",
+      "heritable": "candidate only; no automatic inheritance of projections or learned spells",
+      "population": "unknown; not inserted into Veyra"
+    },
+    {
+      "id": "ER-SP04",
+      "name": "Gleamfold Crawler",
+      "bodyPlan": "flexible forest crawler",
+      "candidateModule": "anonymous cosmetic projection and adhesion",
+      "ecologicalRole": "deceptive camouflage and insect prey; no genetic copying",
+      "weakness": "multi-sensor check; dry substrate",
+      "planetAssignment": null,
+      "compatibility": "CX until verified species-specific reproductive or transfer pathway",
+      "heritable": "candidate only; no automatic inheritance of projections or learned spells",
+      "population": "unknown; not inserted into Veyra"
+    },
+    {
+      "id": "ER-SP05",
+      "name": "Chimebark Colony",
+      "bodyPlan": "distributed plant symbiont",
+      "candidateModule": "root signal network and ambient resource filter",
+      "ecologicalRole": "shares fictional calm cues and habitat markers with willing hosts",
+      "weakness": "sever roots; drought; nutrient depletion",
+      "planetAssignment": null,
+      "compatibility": "CX until verified species-specific reproductive or transfer pathway",
+      "heritable": "candidate only; no automatic inheritance of projections or learned spells",
+      "population": "unknown; not inserted into Veyra"
+    },
+    {
+      "id": "ER-SP06",
+      "name": "Vesper Lattice",
+      "bodyPlan": "exotic anchored organism",
+      "candidateModule": "local projection tether and living extradimensional interface",
+      "ecologicalRole": "rare cosmic residue grazer; local bounded manifestations",
+      "weakness": "anchor disruption; high upkeep; living core vulnerable",
+      "planetAssignment": null,
+      "compatibility": "CX until verified species-specific reproductive or transfer pathway",
+      "heritable": "candidate only; no automatic inheritance of projections or learned spells",
+      "population": "unknown; not inserted into Veyra"
+    }
+  ]
+}

@@ -247,3 +247,7 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Unified species transformation, psionics and optional classes
 
 [Unified fictional evolution](docs/UNIFIED_FICTIONAL_EVOLUTION_AND_SPECIES_TEMPLATES.md) defines the common player/NPC power ontology, 80 genome proposals, 48 psionic proposals, 20 enriched existing species templates and 12 optional specialization profiles. Original powers and designs only; no fixed classes, direct franchise copies or resurrection bypass. 820 defined ability proposals across tracked packages, not playable abilities.
+
+## Universal emotional, hunting and survival behavior
+
+[Adaptive predator, prey and morale](docs/ADAPTIVE_PREDATOR_PREY_AND_MORALE.md) is a standing requirement across player/NPC, ecology and civilization systems. [Emotional resonance](docs/EMOTIONAL_RESONANCE_AND_MANIFESTATION_EVOLUTION.md) adds 96 individual proposed abilities and six candidate species. Total tracked proposals: 916 (500 prior core plus 416 expansion records). Psychological and hunting allocations are overlap references, not additive. Existing permanent death, protected PvP and ascension rules remain unchanged; no playable implementation claimed.
