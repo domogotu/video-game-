@@ -243,3 +243,7 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Electromagnetic and living-metal evolution
 
 [Lodestone Weave](docs/ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) introduces 80 original proposed abilities across 20 branches, including mineral assimilation, magnetic sensing, living metallic tissue, modular machinery and authorized habitat engineering. The [catalogue](data/electromagnetic/catalogue.json) has a 1,085-slot planning target. The standalone field-budget quote prototype is not a playable magnetic combat system.
+
+## Unified species transformation, psionics and optional classes
+
+[Unified fictional evolution](docs/UNIFIED_FICTIONAL_EVOLUTION_AND_SPECIES_TEMPLATES.md) defines the common player/NPC power ontology, 80 genome proposals, 48 psionic proposals, 20 enriched existing species templates and 12 optional specialization profiles. Original powers and designs only; no fixed classes, direct franchise copies or resurrection bypass. 820 defined ability proposals across tracked packages, not playable abilities.

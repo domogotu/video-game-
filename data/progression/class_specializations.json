@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "rule": "Optional unlocked training identities; not fixed species, exclusive classes, or free ability grants.",
+  "classes": [
+    {
+      "id": "CL-01",
+      "name": "Morph Architect",
+      "entryAbility": "GE-ANA-001",
+      "advancedAbility": "GE-FUL-002",
+      "qualification": "species discovery, validated anatomy and full-form trial",
+      "tradeoff": "morph resource and stability",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-02",
+      "name": "Residue Binder",
+      "entryAbility": "ND-SUM-001",
+      "advancedAbility": "ND-IMM-007",
+      "qualification": "qualify one construct and prove repair discipline",
+      "tradeoff": "shared command and upkeep",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-03",
+      "name": "Lattice Engineer",
+      "entryAbility": "EM-MEC-001",
+      "advancedAbility": "EM-ROB-002",
+      "qualification": "authorized maintenance and automation trial",
+      "tradeoff": "stock and power",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-04",
+      "name": "Material Weaver",
+      "entryAbility": "MI-ANA-001",
+      "advancedAbility": "MI-INF-002",
+      "qualification": "prove resource-conserving infusion",
+      "tradeoff": "material affinity and charge loss",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-05",
+      "name": "Pattern Scholar",
+      "entryAbility": "AS-KNW-001",
+      "advancedAbility": "AS-REP-001",
+      "qualification": "consented knowledge and pattern trial",
+      "tradeoff": "lease expiry and cognitive strain",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-06",
+      "name": "Luminous Warden",
+      "entryAbility": "PL-GEN-001",
+      "advancedAbility": "PL-CST-001",
+      "qualification": "formation and support field trial",
+      "tradeoff": "shared formation slots",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-07",
+      "name": "Nocturnal Forager",
+      "entryAbility": "NV-VIT-001",
+      "advancedAbility": "NV-REG-001",
+      "qualification": "voluntary living nocturnal pathway and nutrient trial",
+      "tradeoff": "light strain and upkeep",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-08",
+      "name": "Field Navigator",
+      "entryAbility": "EM-SNS-001",
+      "advancedAbility": "EM-FLY-002",
+      "qualification": "magnetic mapping and local motion",
+      "tradeoff": "response and clear path",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-09",
+      "name": "Astral Mediator",
+      "entryAbility": "PS-COM-001",
+      "advancedAbility": "PS-AST-001",
+      "qualification": "consent link and living anchor trial",
+      "tradeoff": "body remains vulnerable",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-10",
+      "name": "Kinetic Adept",
+      "entryAbility": "EM-PRJ-001",
+      "advancedAbility": "PS-TKF-001",
+      "qualification": "controlled movement and projectile practice",
+      "tradeoff": "finite mass and energy",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-11",
+      "name": "Lineage Steward",
+      "entryAbility": "GE-HER-001",
+      "advancedAbility": "GE-PRS-002",
+      "qualification": "species compatibility and habitat stewardship",
+      "tradeoff": "no guaranteed breeding",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    },
+    {
+      "id": "CL-12",
+      "name": "Concord Strategist",
+      "entryAbility": "ND-CMD-001",
+      "advancedAbility": "PS-NET-001",
+      "qualification": "command and consensual ally link",
+      "tradeoff": "bandwidth and revocation",
+      "activation": "equipped specialization in safe station after qualification; switch without erasing progress",
+      "benefit": "organized loadout and focused training quests, no stat bonus or automatic skill grant until individually balanced",
+      "multiclass": "discover unlimited; equip up to two role presets subject to shared loadout limits; all earned powers remain subject to anatomy and stage"
+    }
+  ]
+}

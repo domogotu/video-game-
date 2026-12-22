@@ -1211,3 +1211,7 @@ The proposed [Unified energy, assimilation and alternate forms](ENERGY_ASSIMILAT
 ## Electromagnetic and living-metal specialization
 
 The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) proposal adds 80 structured abilities, a local field-budget quote prototype and candidate mineral lineages. Shared reserves, response, mass, anatomy, ownership, cognitive/command limits and collision govern magnetic effects. Technology and fabricated units are not heritable by default; compatible living lineages use existing reproduction rules. No forced player implant manipulation, asset removal, planetary progression bypass or permanent PvP defeat. Existing canon and frozen vertical slice remain unchanged.
+
+## Open-ended player/NPC capability coverage and optional classes
+
+[Unified fictional evolution and species templates](UNIFIED_FICTIONAL_EVOLUTION_AND_SPECIES_TEMPLATES.md) connects original archetypes and all incoming functional power requirements to shared sources/effects, modular anatomy, lineage and progression. Optional learned classes may organize training and loadouts without restricting evolution or automatically granting powers. 128 additional proposed abilities, 20 enriched existing species templates and 12 class profiles; structural data only. Preserve all existing governing rules, including irreversible eligible NPC permanent death and protected PvP.

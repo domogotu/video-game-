@@ -1,0 +1,951 @@
+{
+  "schemaVersion": 1,
+  "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+  "count": 20,
+  "source": "docs/SPECIES_AND_BODY_PLAN_CATALOGUE.md",
+  "templates": [
+    {
+      "id": "ST-001",
+      "rosterNumber": 1,
+      "name": "Nucleon Slime",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "wet-cave",
+      "bodyPlan": "amoeboid",
+      "composition": "organic gel",
+      "dietAndRole": "detritivore; microbial films",
+      "senses": [
+        "chemical",
+        "vibration"
+      ],
+      "locomotion": [
+        "crawl",
+        "squeeze",
+        "short hop"
+      ],
+      "organs": [
+        "membrane",
+        "filter",
+        "contractile tissue"
+      ],
+      "weaknesses": [
+        "predation",
+        "dry substrate"
+      ],
+      "reproductiveMechanism": "fission",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 1,
+      "minimumCharacterLevel": 1,
+      "environmentTags": [
+        "wet",
+        "temperate"
+      ],
+      "moduleTags": [
+        "chem",
+        "vibration",
+        "gel"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-007",
+      "rosterNumber": 7,
+      "name": "Crystivore",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "mineral seep",
+      "bodyPlan": "microbial",
+      "composition": "mineral-organic",
+      "dietAndRole": "mineral grazer; consumes eligible sediment",
+      "senses": [
+        "chemical",
+        "vibration"
+      ],
+      "locomotion": [
+        "creep",
+        "adhere"
+      ],
+      "organs": [
+        "mineral filter",
+        "crystal granule"
+      ],
+      "weaknesses": [
+        "abrasion",
+        "mineral depletion"
+      ],
+      "reproductiveMechanism": "budding",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 12,
+      "minimumCharacterLevel": 26,
+      "environmentTags": [
+        "wet",
+        "mineral"
+      ],
+      "moduleTags": [
+        "chem",
+        "mineral",
+        "armor"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-011",
+      "rosterNumber": 11,
+      "name": "Moss Hopper",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "forest understory",
+      "bodyPlan": "compact quadruped",
+      "composition": "organic",
+      "dietAndRole": "herbivore; moss and seeds",
+      "senses": [
+        "visual",
+        "chemical"
+      ],
+      "locomotion": [
+        "hop",
+        "sprint"
+      ],
+      "organs": [
+        "spring tendon",
+        "camouflage skin"
+      ],
+      "weaknesses": [
+        "persistent pursuit",
+        "drought"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 18,
+      "minimumCharacterLevel": 26,
+      "environmentTags": [
+        "temperate",
+        "forest"
+      ],
+      "moduleTags": [
+        "vision",
+        "spring",
+        "camouflage"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-016",
+      "rosterNumber": 16,
+      "name": "Threadspider",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "forest canopy",
+      "bodyPlan": "eight-limbed",
+      "composition": "organic-chitin",
+      "dietAndRole": "insect predator; small arthropods",
+      "senses": [
+        "vibration",
+        "visual"
+      ],
+      "locomotion": [
+        "climb",
+        "anchor"
+      ],
+      "organs": [
+        "silk gland",
+        "adhesive pads"
+      ],
+      "weaknesses": [
+        "sever silk",
+        "smooth terrain"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 24,
+      "minimumCharacterLevel": 101,
+      "environmentTags": [
+        "temperate",
+        "forest"
+      ],
+      "moduleTags": [
+        "vibration",
+        "silk",
+        "grip"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-021",
+      "rosterNumber": 21,
+      "name": "Blade Hound",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "grassland",
+      "bodyPlan": "quadrupedal",
+      "composition": "organic",
+      "dietAndRole": "pack predator; small grazers",
+      "senses": [
+        "chemical",
+        "visual"
+      ],
+      "locomotion": [
+        "run",
+        "pounce"
+      ],
+      "organs": [
+        "claws",
+        "olfactory organ"
+      ],
+      "weaknesses": [
+        "isolation",
+        "armor"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 35,
+      "minimumCharacterLevel": 101,
+      "environmentTags": [
+        "temperate",
+        "forest"
+      ],
+      "moduleTags": [
+        "chem",
+        "claws",
+        "sprint"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-026",
+      "rosterNumber": 26,
+      "name": "Coilstriker",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "reed margins",
+      "bodyPlan": "serpentine",
+      "composition": "organic",
+      "dietAndRole": "ambush predator; small prey",
+      "senses": [
+        "vibration",
+        "chemical"
+      ],
+      "locomotion": [
+        "slither",
+        "coil"
+      ],
+      "organs": [
+        "constrictor muscle",
+        "flex spine"
+      ],
+      "weaknesses": [
+        "open terrain",
+        "escape reach"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 30,
+      "minimumCharacterLevel": 101,
+      "environmentTags": [
+        "wet",
+        "temperate"
+      ],
+      "moduleTags": [
+        "vibration",
+        "coil",
+        "flex"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-033",
+      "rosterNumber": 33,
+      "name": "Bastion Tortoise",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "rockland",
+      "bodyPlan": "shelled quadruped",
+      "composition": "mineral-organic",
+      "dietAndRole": "grazer; tough vegetation",
+      "senses": [
+        "visual",
+        "chemical"
+      ],
+      "locomotion": [
+        "walk",
+        "brace"
+      ],
+      "organs": [
+        "shell",
+        "limb retractors"
+      ],
+      "weaknesses": [
+        "slow turning",
+        "soft underside"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 70,
+      "minimumCharacterLevel": 351,
+      "environmentTags": [
+        "temperate",
+        "mineral"
+      ],
+      "moduleTags": [
+        "armor",
+        "brace",
+        "vision"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-036",
+      "rosterNumber": 36,
+      "name": "Mire Titan",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "swamp",
+      "bodyPlan": "large amphibious quadruped",
+      "composition": "organic",
+      "dietAndRole": "omnivore; wetland plants and prey",
+      "senses": [
+        "chemical",
+        "vibration"
+      ],
+      "locomotion": [
+        "wade",
+        "suction grip"
+      ],
+      "organs": [
+        "pressure pads",
+        "heavy support"
+      ],
+      "weaknesses": [
+        "dry ground",
+        "high upkeep"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 90,
+      "minimumCharacterLevel": 501,
+      "environmentTags": [
+        "wet",
+        "temperate"
+      ],
+      "moduleTags": [
+        "grip",
+        "armor",
+        "vibration"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-041",
+      "rosterNumber": 41,
+      "name": "Glasswing",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "cliff forest",
+      "bodyPlan": "winged glider",
+      "composition": "organic translucent",
+      "dietAndRole": "insectivore; airborne prey",
+      "senses": [
+        "visual",
+        "airflow"
+      ],
+      "locomotion": [
+        "glide",
+        "climb"
+      ],
+      "organs": [
+        "wing membrane",
+        "optical pattern"
+      ],
+      "weaknesses": [
+        "high wind",
+        "brittle wing"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 22,
+      "minimumCharacterLevel": 101,
+      "environmentTags": [
+        "air",
+        "temperate"
+      ],
+      "moduleTags": [
+        "vision",
+        "glide",
+        "camouflage"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-046",
+      "rosterNumber": 46,
+      "name": "Echo Bat",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "cave",
+      "bodyPlan": "winged flier",
+      "composition": "organic",
+      "dietAndRole": "insectivore; small flyers",
+      "senses": [
+        "sonar",
+        "chemical"
+      ],
+      "locomotion": [
+        "flight",
+        "hang"
+      ],
+      "organs": [
+        "echo emitter",
+        "wing membrane"
+      ],
+      "weaknesses": [
+        "noise",
+        "tight obstacles"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 20,
+      "minimumCharacterLevel": 101,
+      "environmentTags": [
+        "air",
+        "temperate"
+      ],
+      "moduleTags": [
+        "sonar",
+        "glide",
+        "chem"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-051",
+      "rosterNumber": 51,
+      "name": "Abyssal Fang",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "deep ocean",
+      "bodyPlan": "aquatic fusiform",
+      "composition": "organic",
+      "dietAndRole": "predator; deep aquatic prey",
+      "senses": [
+        "chemical",
+        "pressure"
+      ],
+      "locomotion": [
+        "swim",
+        "lunge"
+      ],
+      "organs": [
+        "pressure tissue",
+        "gills"
+      ],
+      "weaknesses": [
+        "surface exposure",
+        "bright light"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 45,
+      "minimumCharacterLevel": 201,
+      "environmentTags": [
+        "water",
+        "deep"
+      ],
+      "moduleTags": [
+        "gills",
+        "pressure",
+        "chem"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-054",
+      "rosterNumber": 54,
+      "name": "Volt Eel",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "conductive waterways",
+      "bodyPlan": "aquatic serpent",
+      "composition": "organic",
+      "dietAndRole": "predator; small swimmers",
+      "senses": [
+        "electric",
+        "chemical"
+      ],
+      "locomotion": [
+        "swim",
+        "coil"
+      ],
+      "organs": [
+        "electric organ",
+        "gills"
+      ],
+      "weaknesses": [
+        "insulated prey",
+        "dry exposure"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 28,
+      "minimumCharacterLevel": 201,
+      "environmentTags": [
+        "water",
+        "wet"
+      ],
+      "moduleTags": [
+        "gills",
+        "electric",
+        "coil"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-061",
+      "rosterNumber": 61,
+      "name": "Hive Regent",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "forest nest",
+      "bodyPlan": "colony body",
+      "composition": "organic",
+      "dietAndRole": "omnivore; colony forage",
+      "senses": [
+        "chemical",
+        "vibration"
+      ],
+      "locomotion": [
+        "crawl",
+        "signal"
+      ],
+      "organs": [
+        "pheromone organ",
+        "brood chambers"
+      ],
+      "weaknesses": [
+        "relay interruption",
+        "resource depletion"
+      ],
+      "reproductiveMechanism": "colony brood",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 32,
+      "minimumCharacterLevel": 201,
+      "environmentTags": [
+        "temperate",
+        "forest"
+      ],
+      "moduleTags": [
+        "chem",
+        "network",
+        "brood"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-068",
+      "rosterNumber": 68,
+      "name": "Stone Termite",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "rockland",
+      "bodyPlan": "insectoid colony individual",
+      "composition": "mineral-chitin",
+      "dietAndRole": "decomposer; mineral-rich debris",
+      "senses": [
+        "chemical",
+        "vibration"
+      ],
+      "locomotion": [
+        "burrow",
+        "carry"
+      ],
+      "organs": [
+        "hardened mandibles",
+        "mineral filter"
+      ],
+      "weaknesses": [
+        "flooding",
+        "stock shortage"
+      ],
+      "reproductiveMechanism": "colony brood",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 18,
+      "minimumCharacterLevel": 101,
+      "environmentTags": [
+        "mineral",
+        "temperate"
+      ],
+      "moduleTags": [
+        "mineral",
+        "grip",
+        "chem"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-071",
+      "rosterNumber": 71,
+      "name": "Veyari",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "temperate settlement",
+      "bodyPlan": "sapient biped",
+      "composition": "organic",
+      "dietAndRole": "omnivore; cultivated foods",
+      "senses": [
+        "visual",
+        "chemical"
+      ],
+      "locomotion": [
+        "walk",
+        "run",
+        "manipulate"
+      ],
+      "organs": [
+        "fine hands",
+        "learning cortex"
+      ],
+      "weaknesses": [
+        "fatigue",
+        "social response"
+      ],
+      "reproductiveMechanism": "paired reproduction",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 38,
+      "minimumCharacterLevel": 201,
+      "environmentTags": [
+        "temperate",
+        "air"
+      ],
+      "moduleTags": [
+        "vision",
+        "manip",
+        "learning"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-080",
+      "rosterNumber": 80,
+      "name": "Prismborn",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "crystal settlement",
+      "bodyPlan": "sapient crystalline",
+      "composition": "mineral-organic",
+      "dietAndRole": "mineral nutrition and energy gradient",
+      "senses": [
+        "spectral",
+        "visual"
+      ],
+      "locomotion": [
+        "walk",
+        "brace"
+      ],
+      "organs": [
+        "crystal lattice",
+        "spectrum receptor"
+      ],
+      "weaknesses": [
+        "fracture",
+        "signal scatter"
+      ],
+      "reproductiveMechanism": "species-specific lineage",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 48,
+      "minimumCharacterLevel": 351,
+      "environmentTags": [
+        "mineral",
+        "temperate"
+      ],
+      "moduleTags": [
+        "armor",
+        "spectral",
+        "manip"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-082",
+      "rosterNumber": 82,
+      "name": "Wraith Grazer",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "anomaly fringe",
+      "bodyPlan": "partially phase-compatible",
+      "composition": "fictional spiritual-organic",
+      "dietAndRole": "energy grazer; ambient residue",
+      "senses": [
+        "spiritual",
+        "vibration"
+      ],
+      "locomotion": [
+        "crawl",
+        "limited phase"
+      ],
+      "organs": [
+        "phase receptor",
+        "energy filter"
+      ],
+      "weaknesses": [
+        "anchor ward",
+        "depletion"
+      ],
+      "reproductiveMechanism": "unverified pathway",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 25,
+      "minimumCharacterLevel": 501,
+      "environmentTags": [
+        "anomaly",
+        "temperate"
+      ],
+      "moduleTags": [
+        "phase",
+        "spirit",
+        "vibration"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-090",
+      "rosterNumber": 90,
+      "name": "Aberrant Chimera",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "anomaly fringe",
+      "bodyPlan": "modular unstable",
+      "composition": "hybrid organic",
+      "dietAndRole": "opportunistic omnivore",
+      "senses": [
+        "chemical",
+        "vibration"
+      ],
+      "locomotion": [
+        "crawl",
+        "climb"
+      ],
+      "organs": [
+        "modular tissues",
+        "stability regulator"
+      ],
+      "weaknesses": [
+        "incompatible modules",
+        "high upkeep"
+      ],
+      "reproductiveMechanism": "unverified pathway",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 42,
+      "minimumCharacterLevel": 501,
+      "environmentTags": [
+        "anomaly",
+        "wet"
+      ],
+      "moduleTags": [
+        "chem",
+        "grip",
+        "mosaic"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": false,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-098",
+      "rosterNumber": 98,
+      "name": "Eventide Behemoth",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "high gravity cosmic habitat",
+      "bodyPlan": "massive load-bearing",
+      "composition": "exotic mineral-organic",
+      "dietAndRole": "energy and mineral grazer",
+      "senses": [
+        "gravity",
+        "spectral"
+      ],
+      "locomotion": [
+        "brace",
+        "slow maneuver"
+      ],
+      "organs": [
+        "gravity-support tissue",
+        "heavy core"
+      ],
+      "weaknesses": [
+        "slow turning",
+        "energy demand"
+      ],
+      "reproductiveMechanism": "unverified pathway",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 110,
+      "minimumCharacterLevel": 801,
+      "environmentTags": [
+        "cosmic",
+        "high-gravity"
+      ],
+      "moduleTags": [
+        "gravity",
+        "armor",
+        "spectral"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": true,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    },
+    {
+      "id": "ST-099",
+      "rosterNumber": 99,
+      "name": "Chronophage",
+      "status": "CANDIDATE_DESIGN_NOT_OBSERVED",
+      "planetAssignment": null,
+      "biome": "local cosmic anomaly",
+      "bodyPlan": "temporally sensitive predator",
+      "composition": "exotic organic",
+      "dietAndRole": "predator; eligible exotic prey",
+      "senses": [
+        "temporal",
+        "vibration"
+      ],
+      "locomotion": [
+        "short lunge",
+        "local anomaly sensing"
+      ],
+      "organs": [
+        "temporal receptor",
+        "stability tissue"
+      ],
+      "weaknesses": [
+        "field disruption",
+        "instability"
+      ],
+      "reproductiveMechanism": "unverified pathway",
+      "reproductionStatus": "candidate requires species-specific validation",
+      "massUnits": 65,
+      "minimumCharacterLevel": 801,
+      "environmentTags": [
+        "cosmic",
+        "anomaly"
+      ],
+      "moduleTags": [
+        "temporal",
+        "vibration",
+        "mosaic"
+      ],
+      "requiredPlanets": 0,
+      "requiresLivingShip": true,
+      "templateCompletenessRequired": 100,
+      "sourceProvenance": "existing original base species roster; detailed phenotype proposals only",
+      "acquisition": "personal encounter and eligible source; verify essential anatomy, environmental tolerance and functional trials before full template unlock",
+      "populationStatus": "unknown; not seeded into Veyra",
+      "predatorRelationships": "unverified; do not automatically spawn or guarantee ecological pairing"
+    }
+  ]
+}
