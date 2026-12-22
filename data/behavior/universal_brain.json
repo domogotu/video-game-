@@ -1,0 +1,449 @@
+{
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "version": 1,
+  "categories": [
+    {
+      "id": "scouting",
+      "name": "Scouting",
+      "purpose": "Choose exploration and observations"
+    },
+    {
+      "id": "tracking",
+      "name": "Tracking",
+      "purpose": "Investigate signatures"
+    },
+    {
+      "id": "hunting",
+      "name": "Hunting",
+      "purpose": "Select food/prey according to need and risk"
+    },
+    {
+      "id": "defense",
+      "name": "Defense",
+      "purpose": "Evaluate protective intervention"
+    },
+    {
+      "id": "attack",
+      "name": "Attack",
+      "purpose": "Assess ability and conflict"
+    },
+    {
+      "id": "reproduction",
+      "name": "Reproduction",
+      "purpose": "Evaluate eligible reproduction"
+    },
+    {
+      "id": "mutation",
+      "name": "Mutation",
+      "purpose": "Evaluate viable evolution"
+    },
+    {
+      "id": "construction",
+      "name": "Construction",
+      "purpose": "Identify infrastructure needs"
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "purpose": "Evaluate care and treatment"
+    },
+    {
+      "id": "gathering",
+      "name": "Gathering",
+      "purpose": "Identify useful resources"
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership",
+      "purpose": "Set personal priorities or coordinate consenting/authorized others"
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "purpose": "Investigate unknown phenomena"
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "purpose": "Share relevant evidence"
+    },
+    {
+      "id": "cooperation",
+      "name": "Cooperation",
+      "purpose": "Evaluate mutual benefit"
+    },
+    {
+      "id": "independence",
+      "name": "Independence",
+      "purpose": "Consider staying or leaving"
+    },
+    {
+      "id": "learning",
+      "name": "Learning",
+      "purpose": "Choose knowledge and skill development"
+    },
+    {
+      "id": "migration",
+      "name": "Migration",
+      "purpose": "Consider reachable better habitat"
+    },
+    {
+      "id": "adaptation",
+      "name": "Adaptation",
+      "purpose": "Update behavior from experience"
+    },
+    {
+      "id": "negotiation",
+      "name": "Negotiation",
+      "purpose": "Evaluate nonviolent agreements"
+    },
+    {
+      "id": "self-preservation",
+      "name": "Self-preservation",
+      "purpose": "Choose survival response"
+    }
+  ],
+  "traits": [
+    {
+      "id": "intelligence",
+      "name": "Intelligence",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "awareness",
+      "name": "Awareness",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "ambition",
+      "name": "Ambition",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "courage",
+      "name": "Courage",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "fear",
+      "name": "Fear",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "aggression",
+      "name": "Aggression",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "patience",
+      "name": "Patience",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "adaptability",
+      "name": "Adaptability",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "loyalty",
+      "name": "Loyalty",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "trust",
+      "name": "Trust",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "empathy",
+      "name": "Empathy",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "independence",
+      "name": "Independence",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "cooperation",
+      "name": "Cooperation",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "creativity",
+      "name": "Creativity",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "determination",
+      "name": "Determination",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "discipline",
+      "name": "Discipline",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "territorial_instinct",
+      "name": "Territorial instinct",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "reproductive_instinct",
+      "name": "Reproductive instinct",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "survival_instinct",
+      "name": "Survival instinct",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "protective_instinct",
+      "name": "Protective instinct",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "risk_tolerance",
+      "name": "Risk tolerance",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "resourcefulness",
+      "name": "Resourcefulness",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "learning_potential",
+      "name": "Learning potential",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "evolutionary_potential",
+      "name": "Evolutionary potential",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "social_intelligence",
+      "name": "Social intelligence",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    },
+    {
+      "id": "self-control",
+      "name": "Self-control",
+      "range": [
+        0,
+        100
+      ],
+      "note": "Shared schema; individual values and applicability vary by species and history."
+    }
+  ],
+  "occupations": {
+    "Alpha": "leadership",
+    "Alpha Female": "leadership",
+    "Alpha Male": "leadership",
+    "Beta": "leadership",
+    "Elder": "leadership",
+    "Commander": "leadership",
+    "Strategist": "leadership",
+    "Territory Governor": "leadership",
+    "Queen": "leadership",
+    "Area Boss": "leadership",
+    "Sovereign": "leadership",
+    "Scout": "intelligence",
+    "Tracker": "intelligence",
+    "Observer": "intelligence",
+    "Pathfinder": "intelligence",
+    "Surveyor": "intelligence",
+    "Messenger": "intelligence",
+    "Analyst": "intelligence",
+    "Research Scout": "intelligence",
+    "Sentinel": "intelligence",
+    "Archivist": "intelligence",
+    "Attacker": "combat",
+    "Defender": "combat",
+    "Hunter": "combat",
+    "Pursuer": "combat",
+    "Ambusher": "combat",
+    "Vanguard": "combat",
+    "Heavy Unit": "combat",
+    "Ranged Unit": "combat",
+    "Aerial Unit": "combat",
+    "Aquatic Unit": "combat",
+    "Guardian": "combat",
+    "Interceptor": "combat",
+    "Elite Warrior": "combat",
+    "Siege Unit": "combat",
+    "Reserve Unit": "combat",
+    "Escort": "combat",
+    "Primary Breeder": "reproduction",
+    "Secondary Breeder": "reproduction",
+    "Bloodline Guardian": "reproduction",
+    "Genetic Archivist": "reproduction",
+    "Mutator": "reproduction",
+    "Evolution Specialist": "reproduction",
+    "Hybridization Specialist": "reproduction",
+    "Incubator": "reproduction",
+    "Nursery Guardian": "reproduction",
+    "Caregiver": "reproduction",
+    "Genetic Healer": "reproduction",
+    "Adaptation Specialist": "reproduction",
+    "Species Researcher": "reproduction",
+    "Bloodline Overseer": "reproduction",
+    "Gatherer": "infrastructure",
+    "Miner": "infrastructure",
+    "Farmer": "infrastructure",
+    "Builder": "infrastructure",
+    "Engineer": "infrastructure",
+    "Repairer": "infrastructure",
+    "Transporter": "infrastructure",
+    "Energy Producer": "infrastructure",
+    "Storage Keeper": "infrastructure",
+    "Manufacturer": "infrastructure",
+    "Healer": "infrastructure",
+    "Decomposer": "infrastructure",
+    "Environmental Engineer": "infrastructure",
+    "Trainer": "infrastructure",
+    "Caretaker": "infrastructure"
+  },
+  "rolePolicy": "Priority bonuses, not hard action permissions; actual execution requires physiology, knowledge, skill, maturity, resources, authority, accessibility and consent as applicable",
+  "initialization": "Every NPC receives all 20 candidate categories and all 30 trait fields when initialized. No forced life story or spawn boundary.",
+  "progression": "Open-ended individual advancement; current shared numeric level/ascension rules retained pending explicit cap revision; no NPC-only occupational ceiling."
+}

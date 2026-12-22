@@ -634,6 +634,6 @@
     "Nursery Slimes": 30,
     "Juvenile Slimes": 50
   },
-  "roleAllocationPolicy": "Illustrative targets only; role changes require eligible living trained individuals, not instant conversion; juveniles not deployable",
+  "roleAllocationPolicy": "Illustrative targets only; role changes require eligible living trained individuals, not instant conversion; juveniles not deployable Primary role is a utility modifier only; any compatible action may be considered independently without changing job.",
   "prototypeScope": "Integer cohort-independent identity, lineage, breeding and development demonstration; no current ecosystem adapter"
 }

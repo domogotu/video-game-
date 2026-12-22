@@ -1227,3 +1227,7 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 ## Specialized occupations and multigenerational bloodlines
 
 [Population organization, reproduction and succession](NPC_OCCUPATIONS_BLOODLINES_AND_SUCCESSION.md) establishes 66 occupational roles, 15 caste concepts, species-specific reproductive leadership and independent lineages. Biological reinforcement requires mature, trained and available individuals. Existing genetic compatibility, identity, permanent defeat, PvP and progression rules take precedence. This is a design plus standalone prototype, not integrated world gameplay; the existing cohort simulator remains unchanged.
+
+## Universal NPC intelligence (governing rule)
+
+[Universal NPC intelligence](UNIVERSAL_NPC_INTELLIGENCE.md) supersedes occupation-restrictive behavior descriptions: one shared brain, 20 decision categories and 30 traits for every NPC. Occupations modify priority, not reasoning access. All actions remain subject to anatomy, maturity, skill, knowledge, resources, consent and authority. No artificial spawn tether; immediate autonomous life and equal viable founding populations. Existing identity, terminal defeat, protected PvP and shared progression gates remain in force. Prototype only, not integrated gameplay.

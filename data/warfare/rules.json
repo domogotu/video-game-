@@ -113,140 +113,140 @@
       "id": "SC-01",
       "name": "Exploration Scout",
       "purpose": "Discovers accessible uncharted regions",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-02",
       "name": "Biological Scout",
       "purpose": "Records observed species and anatomy",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-03",
       "name": "Evolution Scout",
       "purpose": "Records verified transformations",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-04",
       "name": "Resource Scout",
       "purpose": "Finds accessible resource deposits",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-05",
       "name": "Territorial Scout",
       "purpose": "Maps observed boundaries",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-06",
       "name": "Battlefield Scout",
       "purpose": "Observes active conflicts",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-07",
       "name": "Defensive Scout",
       "purpose": "Monitors local friendly approaches",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-08",
       "name": "Environmental Scout",
       "purpose": "Records climate and hazards",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-09",
       "name": "Population Scout",
       "purpose": "Estimates populations with uncertainty",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-10",
       "name": "Predator Scout",
       "purpose": "Records predator activity",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-11",
       "name": "Psychological Scout",
       "purpose": "Records fictional morale cues",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-12",
       "name": "Technological Scout",
       "purpose": "Identifies visible technology",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-13",
       "name": "Aquatic Scout",
       "purpose": "Surveys water using compatible anatomy",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-14",
       "name": "Aerial Scout",
       "purpose": "Surveys from air with flight ability",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-15",
       "name": "Underground Scout",
       "purpose": "Surveys tunnels with compatible anatomy",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-16",
       "name": "Psychic Scout",
       "purpose": "Senses permitted fictional mental signals",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-17",
       "name": "Spiritual Scout",
       "purpose": "Senses permitted spiritual signals",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-18",
       "name": "Dimensional Scout",
       "purpose": "Surveys accessible portals and realms",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-19",
       "name": "Planetary Scout",
       "purpose": "Surveys planets with travel prerequisites",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     },
     {
       "id": "SC-20",
       "name": "Cosmic Scout",
       "purpose": "Surveys exotic phenomena with ascension prerequisites",
-      "combatPolicy": "avoid; defensive escape only",
+      "combatPolicy": "Observation and safe information delivery preferred; compatible independent action permitted under universal brain; combat deployment requires actual eligibility.",
       "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
     }
   ],
