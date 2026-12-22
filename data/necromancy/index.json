@@ -96,34 +96,44 @@
   ],
   "kindDefaults": {
     "damage": {
-      "target": "0.55 × comparable basic attack damage; split among hits unless effect explicitly modifies rather than deals damage"
+      "target": "hostile or explicitly destructible encounter object",
+      "budget": "0.55 × comparable basic attack damage; split among hits unless effect explicitly modifies rather than deals damage"
     },
     "field": {
-      "target": "max 3 hostile targets per tick; damage only if described, max 0.18 × basic damage/s"
+      "target": "visible valid ground, radius 3 m",
+      "budget": "max 3 hostile targets per tick; damage only if described, max 0.18 × basic damage/s"
     },
     "control": {
-      "target": "soft-control only; bosses use stagger/partial effect; stated percentage is cap"
+      "target": "one visible eligible hostile",
+      "budget": "soft-control only; bosses use stagger/partial effect; stated percentage is cap"
     },
     "research": {
-      "target": "evidence only; confidence label, no hidden data or guaranteed conclusions"
+      "target": "observed valid object, signal or record",
+      "budget": "evidence only; confidence label, no hidden data or guaranteed conclusions"
     },
     "utility": {
-      "target": "one item/order/transaction per use; durable effects only via persistent systems"
+      "target": "valid station, target, order or authorized site as described",
+      "budget": "one item/order/transaction per use; durable effects only via persistent systems"
     },
     "restoration": {
-      "target": "restore up to 8% target max HP or named resource; no post-defeat activation"
+      "target": "self or explicitly consenting eligible ally/construct",
+      "budget": "restore up to 8% target max HP or named resource; no post-defeat activation"
     },
     "guard": {
-      "target": "up to 20% reduction or one qualifying light impact; no blanket immunity"
+      "target": "self or named consenting ally",
+      "budget": "up to 20% reduction or one qualifying light impact; no blanket immunity"
     },
     "motion": {
-      "target": "collision, mass, consent and movement checks; no planetary travel"
+      "target": "valid endpoint in same loaded encounter",
+      "budget": "collision, mass, consent and movement checks; no planetary travel"
     },
     "summon": {
-      "target": "one construct unless stated; unit damage capped at 0.25 × basic damage per second"
+      "target": "valid unclaimed stock and free active slots",
+      "budget": "one construct unless stated; unit damage capped at 0.25 × basic damage per second"
     },
     "adaptation": {
-      "target": "permanent equipped module while compatible; explicit stated tradeoff; default one module slot"
+      "target": "self or owned compatible summon at workshop",
+      "budget": "permanent equipped module while compatible; explicit stated tradeoff; default one module slot"
     }
   },
   "sharedRules": "../../docs/NECROMANCY_TO_DIVINITY_SPECIALIZATION.md"
