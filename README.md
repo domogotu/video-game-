@@ -235,3 +235,7 @@ The simulator rejects fractional transaction quantities and boolean/invalid envi
 ## Necromancy-to-divinity specialization
 
 The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATION.md) and [500-ability structured catalogue](data/necromancy/index.json) describe 15 original, cross-linked progression branches, including construct evolution, soul and psychic powers, artifact engineering, military command, territory and conditional ascension. This is proposed design, not implemented gameplay; existing progression, genetic compatibility, permanent death and PvP rules govern it.
+
+## Expanded energy and assimilation proposals
+
+[Unified energy, assimilation and alternate forms](docs/ENERGY_ASSIMILATION_AND_ALTERNATE_FORMS.md) adds 112 individually proposed abilities in four structured catalogues: material weaving, consented skill assimilation, autonomous luminous formations and nocturnal transformation. These share existing anatomy, energy, hybridization, progression and protected multiplayer rules. 112 records are design-only, not implemented gameplay.
