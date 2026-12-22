@@ -280,6 +280,76 @@
       "owner": "world",
       "status": "design",
       "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-41",
+      "name": "Extinction risk detection",
+      "owner": "ecology",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-42",
+      "name": "Emergency bloodline preservation",
+      "owner": "genetics",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-43",
+      "name": "Autonomous evacuation",
+      "owner": "navigation",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-44",
+      "name": "Refugee group formation",
+      "owner": "population",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-45",
+      "name": "Habitat suitability assessment",
+      "owner": "intelligence",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-46",
+      "name": "Reproductive leadership succession",
+      "owner": "population",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-47",
+      "name": "Genetic preservation",
+      "owner": "genetics",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-48",
+      "name": "Colony reconstruction",
+      "owner": "infrastructure",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-49",
+      "name": "Generational recovery and adaptation",
+      "owner": "population",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
+    },
+    {
+      "id": "WORLD-50",
+      "name": "Ancestral territory reclamation",
+      "owner": "diplomacy",
+      "status": "design",
+      "note": "Shared recovery subsystem; actual survival, evidence and resources required."
     }
   ],
   "references": [

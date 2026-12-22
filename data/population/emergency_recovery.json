@@ -1,0 +1,120 @@
+{
+  "status": "PROPOSED_NOT_IMPLEMENTED_IN_WORLD",
+  "systems": [
+    "Extinction risk detection",
+    "Emergency bloodline preservation",
+    "Autonomous evacuation",
+    "Refugee group formation",
+    "Habitat suitability assessment",
+    "Reproductive leadership succession",
+    "Genetic preservation",
+    "Colony reconstruction",
+    "Generational recovery and adaptation",
+    "Ancestral territory reclamation"
+  ],
+  "riskFactors": [
+    "population_loss",
+    "defense_failure",
+    "leadership_loss",
+    "breeder_loss",
+    "nursery_threat",
+    "food_depletion",
+    "escape_constraints",
+    "enemy_pressure",
+    "disease",
+    "imminent_destruction"
+  ],
+  "evacuationRoles": [
+    "Reproductive leader",
+    "Primary Breeder",
+    "Secondary Breeder",
+    "Juvenile",
+    "Scout",
+    "Tracker",
+    "Guardian",
+    "Hunter",
+    "Gatherer",
+    "Mutator",
+    "Healer",
+    "Builder",
+    "Archivist"
+  ],
+  "habitatFactors": [
+    "food",
+    "water",
+    "predator_safety",
+    "enemy_safety",
+    "shelter",
+    "temperature",
+    "resources",
+    "low_competition",
+    "nursery",
+    "expansion",
+    "allies",
+    "concealment"
+  ],
+  "preservationModes": [
+    {
+      "species": "Mammalian",
+      "unit": "Compatible adult family/reproductive members"
+    },
+    {
+      "species": "Insectoid",
+      "unit": "Queen or viable reproductive successors"
+    },
+    {
+      "species": "Slime",
+      "unit": "Viable reproductive organism/core or independently validated fragment"
+    },
+    {
+      "species": "Reptilian",
+      "unit": "Compatible adults or viable eggs"
+    },
+    {
+      "species": "Avian",
+      "unit": "Compatible breeders or viable eggs/offspring"
+    },
+    {
+      "species": "Fungal",
+      "unit": "Viable spores/mycelium"
+    },
+    {
+      "species": "Mechanical",
+      "unit": "Functional fabrication core and blueprint provenance"
+    },
+    {
+      "species": "Undead",
+      "unit": "Eligible surviving creator/anchor; new constructs only, not terminal identity restoration"
+    },
+    {
+      "species": "Elemental",
+      "unit": "Viable seed/core and suitable energy"
+    },
+    {
+      "species": "Psychic",
+      "unit": "Surviving independent consciousness with legitimate manifestation"
+    },
+    {
+      "species": "Cosmic",
+      "unit": "Viable compatible essence under earned progression"
+    }
+  ],
+  "outcomes": [
+    "successful evacuation",
+    "partial evacuation",
+    "separation",
+    "allied integration",
+    "validated hybrid lineage",
+    "succession",
+    "individual survival",
+    "divergence candidate",
+    "extinction"
+  ],
+  "prototypeThresholds": {
+    "monitor": 35,
+    "critical": 60,
+    "habitatMinimum": 60,
+    "essentialHabitatMinimum": 40
+  },
+  "thresholdStatus": "Illustrative and unbalanced; species-specific production rules require calibration."
+}

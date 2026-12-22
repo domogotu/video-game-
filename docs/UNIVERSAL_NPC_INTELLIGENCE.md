@@ -16,3 +16,7 @@ Production plan: bounded scheduling and simulation tiers, persisted decisions, b
 ## Unified autonomous world and persistent relationships
 
 [Unified autonomous world master system](UNIFIED_AUTONOMOUS_WORLD_MASTER.md) consolidates all 40 standing systems and original encounter history/relationship mechanics. All previous compatible designs remain. Persistent relationships apply to individuals and factions, NPC-to-NPC and player-to-NPC; evidence, verified knowledge, earned advancement and terminal defeat rules govern them. The normal 1–1050 band is retained; overall advancement is open-ended and post-1050 numeric progression is not finalized. Standalone prototypes remain unintegrated.
+
+## Emergency bloodline preservation and colony recovery
+
+[Emergency bloodline preservation](EMERGENCY_BLOODLINE_PRESERVATION.md) adds WORLD-41–50 to the cumulative framework (50 systems). Reproductive leaders may independently initiate voluntary evacuation; actual survivors, habitat compatibility, resources and valid reproduction govern recovery. Existing identity/permanent defeat, genetic compatibility, protected PvP and progression rules stand. No automatic reset or resurrection; tested standalone transfer model only, not a live world integration.
