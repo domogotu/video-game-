@@ -1207,3 +1207,7 @@ See [Residue Sovereignty](NECROMANCY_TO_DIVINITY_SPECIALIZATION.md) and [500-abi
 ## Typed energy, external infusion and ability borrowing
 
 The proposed [Unified energy, assimilation and alternate forms](ENERGY_ASSIMILATION_AND_ALTERNATE_FORMS.md) specification expands energy delivery into direct projection, owned material infusion, finite temporary formations and elemental body states. It separates voluntary bounded skill leases from learned knowledge and genetic integration, and distinguishes living supernatural conversion from biological or technological augmentation. Four initial catalogues contain 112 original proposed records. No new class restriction, gameplay implementation, guaranteed hereditary powers, forced player conversion, resurrection, progression bypass or permanent PvP loss. Existing governing rules take precedence.
+
+## Electromagnetic and living-metal specialization
+
+The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) proposal adds 80 structured abilities, a local field-budget quote prototype and candidate mineral lineages. Shared reserves, response, mass, anatomy, ownership, cognitive/command limits and collision govern magnetic effects. Technology and fabricated units are not heritable by default; compatible living lineages use existing reproduction rules. No forced player implant manipulation, asset removal, planetary progression bypass or permanent PvP defeat. Existing canon and frozen vertical slice remain unchanged.

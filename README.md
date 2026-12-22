@@ -239,3 +239,7 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Expanded energy and assimilation proposals
 
 [Unified energy, assimilation and alternate forms](docs/ENERGY_ASSIMILATION_AND_ALTERNATE_FORMS.md) adds 112 individually proposed abilities in four structured catalogues: material weaving, consented skill assimilation, autonomous luminous formations and nocturnal transformation. These share existing anatomy, energy, hybridization, progression and protected multiplayer rules. 112 records are design-only, not implemented gameplay.
+
+## Electromagnetic and living-metal evolution
+
+[Lodestone Weave](docs/ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) introduces 80 original proposed abilities across 20 branches, including mineral assimilation, magnetic sensing, living metallic tissue, modular machinery and authorized habitat engineering. The [catalogue](data/electromagnetic/catalogue.json) has a 1,085-slot planning target. The standalone field-budget quote prototype is not a playable magnetic combat system.
