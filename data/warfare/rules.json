@@ -1,0 +1,493 @@
+{
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "raidTypes": [
+    "resource",
+    "territorial",
+    "evolutionary",
+    "defensive",
+    "revenge",
+    "population_expansion",
+    "predatory",
+    "boss_conquest",
+    "faction_warfare",
+    "rescue",
+    "artifact",
+    "parasitic",
+    "undead",
+    "dimensional",
+    "planetary",
+    "extinction"
+  ],
+  "reinforcementSources": [
+    "biological_hive",
+    "undead_army",
+    "military_civilization",
+    "mechanical_faction",
+    "slime_colony",
+    "dimensional_entity",
+    "psychic_organism",
+    "elemental_boss",
+    "parasitic_colony",
+    "cosmic_entity"
+  ],
+  "bossObjectives": [
+    "survive",
+    "evolve",
+    "expand",
+    "reproduce",
+    "conquer",
+    "dominate",
+    "research",
+    "recover",
+    "retaliate",
+    "ascend",
+    "ally",
+    "migrate"
+  ],
+  "bossRanks": [
+    "nest_guardian",
+    "pack_alpha",
+    "dungeon_boss",
+    "area_boss",
+    "biome_ruler",
+    "regional_overlord",
+    "continental_sovereign",
+    "planetary_ruler",
+    "stellar_sovereign",
+    "galactic_overlord",
+    "dimensional_sovereign"
+  ],
+  "worldEvents": [
+    "monster_migration",
+    "hive_awakening",
+    "boss_evolution",
+    "dungeon_emergence",
+    "resource_discovery",
+    "faction_rebellion",
+    "territorial_collapse",
+    "disease_outbreak",
+    "genetic_mutation",
+    "portal_opening",
+    "undead_awakening",
+    "predator_migration",
+    "natural_disaster",
+    "civilization_expansion",
+    "cosmic_arrival",
+    "mass_invasion",
+    "boss_succession",
+    "alliance_formation",
+    "ecological_recovery",
+    "ancient_entity_awakening"
+  ],
+  "baseSystems": [
+    "central_core",
+    "wall",
+    "watchtower",
+    "sensory_network",
+    "defensive_construct",
+    "barracks",
+    "hatchery",
+    "evolution_chamber",
+    "manufacturing",
+    "storage",
+    "energy_generator",
+    "medical",
+    "research",
+    "tunnel",
+    "dimensional_anchor",
+    "command_center",
+    "refuge",
+    "repair"
+  ],
+  "simulationLayers": [
+    "immediate individual",
+    "nearby simplified individual",
+    "distant squad",
+    "regional army",
+    "continental population",
+    "planetary faction",
+    "unvisited background"
+  ],
+  "scouts": [
+    {
+      "id": "SC-01",
+      "name": "Exploration Scout",
+      "purpose": "Discovers accessible uncharted regions",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-02",
+      "name": "Biological Scout",
+      "purpose": "Records observed species and anatomy",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-03",
+      "name": "Evolution Scout",
+      "purpose": "Records verified transformations",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-04",
+      "name": "Resource Scout",
+      "purpose": "Finds accessible resource deposits",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-05",
+      "name": "Territorial Scout",
+      "purpose": "Maps observed boundaries",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-06",
+      "name": "Battlefield Scout",
+      "purpose": "Observes active conflicts",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-07",
+      "name": "Defensive Scout",
+      "purpose": "Monitors local friendly approaches",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-08",
+      "name": "Environmental Scout",
+      "purpose": "Records climate and hazards",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-09",
+      "name": "Population Scout",
+      "purpose": "Estimates populations with uncertainty",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-10",
+      "name": "Predator Scout",
+      "purpose": "Records predator activity",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-11",
+      "name": "Psychological Scout",
+      "purpose": "Records fictional morale cues",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-12",
+      "name": "Technological Scout",
+      "purpose": "Identifies visible technology",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-13",
+      "name": "Aquatic Scout",
+      "purpose": "Surveys water using compatible anatomy",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-14",
+      "name": "Aerial Scout",
+      "purpose": "Surveys from air with flight ability",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-15",
+      "name": "Underground Scout",
+      "purpose": "Surveys tunnels with compatible anatomy",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-16",
+      "name": "Psychic Scout",
+      "purpose": "Senses permitted fictional mental signals",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-17",
+      "name": "Spiritual Scout",
+      "purpose": "Senses permitted spiritual signals",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-18",
+      "name": "Dimensional Scout",
+      "purpose": "Surveys accessible portals and realms",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-19",
+      "name": "Planetary Scout",
+      "purpose": "Surveys planets with travel prerequisites",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    },
+    {
+      "id": "SC-20",
+      "name": "Cosmic Scout",
+      "purpose": "Surveys exotic phenomena with ascension prerequisites",
+      "combatPolicy": "avoid; defensive escape only",
+      "prerequisite": "compatible habitat, anatomy, senses, knowledge and progression"
+    }
+  ],
+  "communication": [
+    "physical_return",
+    "chemical_trail",
+    "pheromone",
+    "vocal",
+    "visual",
+    "written",
+    "messenger",
+    "radio",
+    "telepathy",
+    "hive",
+    "shared_memory",
+    "genetic_memory",
+    "spiritual",
+    "dimensional",
+    "quantum",
+    "cosmic"
+  ],
+  "knowledge": [
+    "unknown",
+    "suspected",
+    "reported",
+    "observed",
+    "verified",
+    "outdated",
+    "contradicted"
+  ],
+  "reportCategories": [
+    "species",
+    "population",
+    "abilities",
+    "evolution",
+    "resistance",
+    "vulnerability",
+    "movement",
+    "territory",
+    "leadership",
+    "infrastructure",
+    "resources",
+    "psychology",
+    "relationships",
+    "environment",
+    "warfare",
+    "technology",
+    "communication",
+    "reinforcements",
+    "migration",
+    "historical_activity"
+  ],
+  "recipientTiers": [
+    "individual",
+    "squad",
+    "squad_leader",
+    "army_commander",
+    "area_boss",
+    "civilization_leader",
+    "hive_queen",
+    "planetary_ruler",
+    "cosmic_sovereign"
+  ],
+  "playerRoles": [
+    "defender",
+    "invader",
+    "mercenary",
+    "predator",
+    "scavenger",
+    "evolutionary_hunter",
+    "commander",
+    "reinforcement_provider",
+    "diplomat",
+    "rescuer",
+    "opportunist",
+    "observer",
+    "overlord"
+  ],
+  "raidAllocations": [
+    {
+      "category": "Raid generation",
+      "slots": 80
+    },
+    {
+      "category": "Reinforcement production",
+      "slots": 75
+    },
+    {
+      "category": "Boss intelligence",
+      "slots": 100
+    },
+    {
+      "category": "Territorial control",
+      "slots": 90
+    },
+    {
+      "category": "Army command",
+      "slots": 100
+    },
+    {
+      "category": "Siege mechanics",
+      "slots": 80
+    },
+    {
+      "category": "Base construction",
+      "slots": 100
+    },
+    {
+      "category": "Base defense",
+      "slots": 90
+    },
+    {
+      "category": "Faction diplomacy",
+      "slots": 75
+    },
+    {
+      "category": "Military logistics",
+      "slots": 80
+    },
+    {
+      "category": "World events",
+      "slots": 120
+    },
+    {
+      "category": "Population simulation",
+      "slots": 90
+    },
+    {
+      "category": "Evolutionary warfare",
+      "slots": 100
+    },
+    {
+      "category": "Battlefield psychology",
+      "slots": 70
+    },
+    {
+      "category": "Planetary warfare",
+      "slots": 100
+    },
+    {
+      "category": "Dimensional warfare",
+      "slots": 100
+    },
+    {
+      "category": "Strategic intelligence",
+      "slots": 90
+    },
+    {
+      "category": "Ecological recovery",
+      "slots": 65
+    },
+    {
+      "category": "Persistent world state",
+      "slots": 100
+    },
+    {
+      "category": "Cosmic warfare",
+      "slots": 100
+    }
+  ],
+  "intelligenceAllocations": [
+    {
+      "category": "Exploration",
+      "slots": 80
+    },
+    {
+      "category": "Sensory observation",
+      "slots": 90
+    },
+    {
+      "category": "Species identification",
+      "slots": 60
+    },
+    {
+      "category": "Environmental analysis",
+      "slots": 65
+    },
+    {
+      "category": "Territorial mapping",
+      "slots": 70
+    },
+    {
+      "category": "Ability analysis",
+      "slots": 80
+    },
+    {
+      "category": "Intelligence verification",
+      "slots": 50
+    },
+    {
+      "category": "Communication",
+      "slots": 80
+    },
+    {
+      "category": "Information distribution",
+      "slots": 60
+    },
+    {
+      "category": "Memory and archives",
+      "slots": 75
+    },
+    {
+      "category": "Scout survival",
+      "slots": 60
+    },
+    {
+      "category": "Autonomous command",
+      "slots": 100
+    },
+    {
+      "category": "Army adaptation",
+      "slots": 100
+    },
+    {
+      "category": "Counter-intelligence",
+      "slots": 60
+    },
+    {
+      "category": "Hive intelligence",
+      "slots": 80
+    },
+    {
+      "category": "Technological intelligence",
+      "slots": 80
+    },
+    {
+      "category": "Dimensional exploration",
+      "slots": 75
+    },
+    {
+      "category": "Planetary exploration",
+      "slots": 80
+    },
+    {
+      "category": "Cosmic observation",
+      "slots": 85
+    },
+    {
+      "category": "Strategic intelligence",
+      "slots": 100
+    }
+  ],
+  "allocationPolicy": "Overlapping mechanics and content targets, not additive to 916 individual ability proposals."
+}

@@ -1219,3 +1219,7 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 ## Universal emotional, hunting and survival behavior
 
 [Adaptive predator, prey and morale](ADAPTIVE_PREDATOR_PREY_AND_MORALE.md) is a standing requirement across player/NPC, ecology and civilization systems. [Emotional resonance](EMOTIONAL_RESONANCE_AND_MANIFESTATION_EVOLUTION.md) adds 96 individual proposed abilities and six candidate species. Total tracked proposals: 916 (500 prior core plus 416 expansion records). Psychological and hunting allocations are overlap references, not additive. Existing permanent death, protected PvP and ascension rules remain unchanged; no playable implementation claimed.
+
+## Autonomous raids and scout intelligence
+
+[Autonomous warfare and scout intelligence](AUTONOMOUS_WARFARE_AND_SCOUT_INTELLIGENCE.md) is a standing design requirement: resource-backed endless raids, autonomous bosses, persistent disputed territory, dedicated noncombat scouts, separate faction evidence archives, delayed verified reports and mid-raid order changes. The 1,805 warfare and 1,530 intelligence slots are overlap-aware planning targets, not additions to the 916 individual ability proposals. A standalone prototype is not integrated gameplay. Existing world, permanent defeat and PvP protections remain authoritative.

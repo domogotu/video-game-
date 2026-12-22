@@ -25,3 +25,7 @@ Use [resonance evolution](EMOTIONAL_RESONANCE_AND_MANIFESTATION_EVOLUTION.md) fo
 4. Autonomous predator-prey ecological tick and population accounting.
 5. Playable vertical slice with observation, noncombat escape, distinct species reactions, fair counters and accessible cues.
 6. Performance and multiplayer server authority; no permanent PvP loss.
+
+## Autonomous raids and scout intelligence
+
+[Autonomous warfare and scout intelligence](AUTONOMOUS_WARFARE_AND_SCOUT_INTELLIGENCE.md) is a standing design requirement: resource-backed endless raids, autonomous bosses, persistent disputed territory, dedicated noncombat scouts, separate faction evidence archives, delayed verified reports and mid-raid order changes. The 1,805 warfare and 1,530 intelligence slots are overlap-aware planning targets, not additions to the 916 individual ability proposals. A standalone prototype is not integrated gameplay. Existing world, permanent defeat and PvP protections remain authoritative.
