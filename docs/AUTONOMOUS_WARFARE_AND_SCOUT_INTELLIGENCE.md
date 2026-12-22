@@ -22,3 +22,7 @@ Seven simulation tiers from fully rendered individuals to unvisited planet backg
 ## Validation and rollout
 Standalone integer model tests finite production, ongoing waves, disabling source, cumulative casualties, territorial resolution, neutral scouts, report latency, faction isolation, expiration, independent verification, contradiction, and mid-operation changes. It is not wired to the existing world coordinator, actual navigation, combat, live background jobs, multiplayer, or production persistence; detailed delivery validation, aggregate transitions and performance remain future implementation work.
 1,805 warfare plus 1,530 intelligence planning slots are overlap-aware design targets, not extra individually defined abilities and not added to 916. See rules for complete allocations.
+
+## Specialized occupations and multigenerational bloodlines
+
+[Population organization, reproduction and succession](NPC_OCCUPATIONS_BLOODLINES_AND_SUCCESSION.md) establishes 66 occupational roles, 15 caste concepts, species-specific reproductive leadership and independent lineages. Biological reinforcement requires mature, trained and available individuals. Existing genetic compatibility, identity, permanent defeat, PvP and progression rules take precedence. This is a design plus standalone prototype, not integrated world gameplay; the existing cohort simulator remains unchanged.

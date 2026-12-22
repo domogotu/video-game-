@@ -1,0 +1,639 @@
+{
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "occupations": [
+    {
+      "id": "OC-001",
+      "department": "leadership",
+      "name": "Alpha",
+      "responsibility": "Overall leadership",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-002",
+      "department": "leadership",
+      "name": "Alpha Female",
+      "responsibility": "Species-compatible reproductive leadership",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-003",
+      "department": "leadership",
+      "name": "Alpha Male",
+      "responsibility": "Species-compatible leadership or reproductive contribution",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-004",
+      "department": "leadership",
+      "name": "Beta",
+      "responsibility": "Succession",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-005",
+      "department": "leadership",
+      "name": "Elder",
+      "responsibility": "Preserve experience",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-006",
+      "department": "leadership",
+      "name": "Commander",
+      "responsibility": "Coordinate units",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-007",
+      "department": "leadership",
+      "name": "Strategist",
+      "responsibility": "Evaluate intelligence",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-008",
+      "department": "leadership",
+      "name": "Territory Governor",
+      "responsibility": "Manage territories",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-009",
+      "department": "leadership",
+      "name": "Queen",
+      "responsibility": "Colony continuity",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-010",
+      "department": "leadership",
+      "name": "Area Boss",
+      "responsibility": "Regional advancement",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-011",
+      "department": "leadership",
+      "name": "Sovereign",
+      "responsibility": "Multi-territory coordination",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-012",
+      "department": "intelligence",
+      "name": "Scout",
+      "responsibility": "Explore",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-013",
+      "department": "intelligence",
+      "name": "Tracker",
+      "responsibility": "Track signatures",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-014",
+      "department": "intelligence",
+      "name": "Observer",
+      "responsibility": "Monitor creatures",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-015",
+      "department": "intelligence",
+      "name": "Pathfinder",
+      "responsibility": "Find accessible paths",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-016",
+      "department": "intelligence",
+      "name": "Surveyor",
+      "responsibility": "Map resources",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-017",
+      "department": "intelligence",
+      "name": "Messenger",
+      "responsibility": "Deliver reports",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-018",
+      "department": "intelligence",
+      "name": "Analyst",
+      "responsibility": "Interpret observations",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-019",
+      "department": "intelligence",
+      "name": "Research Scout",
+      "responsibility": "Identify developmental opportunities",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-020",
+      "department": "intelligence",
+      "name": "Sentinel",
+      "responsibility": "Warn group",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-021",
+      "department": "intelligence",
+      "name": "Archivist",
+      "responsibility": "Archive knowledge",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-022",
+      "department": "combat",
+      "name": "Attacker",
+      "responsibility": "Offensive role",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-023",
+      "department": "combat",
+      "name": "Defender",
+      "responsibility": "Protect territory",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-024",
+      "department": "combat",
+      "name": "Hunter",
+      "responsibility": "Acquire food",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-025",
+      "department": "combat",
+      "name": "Pursuer",
+      "responsibility": "Pursue prey",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-026",
+      "department": "combat",
+      "name": "Ambusher",
+      "responsibility": "Concealed encounters",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-027",
+      "department": "combat",
+      "name": "Vanguard",
+      "responsibility": "Advance",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-028",
+      "department": "combat",
+      "name": "Heavy Unit",
+      "responsibility": "Heavy support",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-029",
+      "department": "combat",
+      "name": "Ranged Unit",
+      "responsibility": "Ranged combat",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-030",
+      "department": "combat",
+      "name": "Aerial Unit",
+      "responsibility": "Aerial operations",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-031",
+      "department": "combat",
+      "name": "Aquatic Unit",
+      "responsibility": "Aquatic operations",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-032",
+      "department": "combat",
+      "name": "Guardian",
+      "responsibility": "Protect critical members",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-033",
+      "department": "combat",
+      "name": "Interceptor",
+      "responsibility": "Intercept threats",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-034",
+      "department": "combat",
+      "name": "Elite Warrior",
+      "responsibility": "Advanced opposition",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-035",
+      "department": "combat",
+      "name": "Siege Unit",
+      "responsibility": "Sieges",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-036",
+      "department": "combat",
+      "name": "Reserve Unit",
+      "responsibility": "Replenish combat groups",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-037",
+      "department": "combat",
+      "name": "Escort",
+      "responsibility": "Protect specialists",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-038",
+      "department": "reproduction",
+      "name": "Primary Breeder",
+      "responsibility": "Produce eligible offspring",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-039",
+      "department": "reproduction",
+      "name": "Secondary Breeder",
+      "responsibility": "Maintain diversity",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-040",
+      "department": "reproduction",
+      "name": "Bloodline Guardian",
+      "responsibility": "Preserve hereditary traits",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-041",
+      "department": "reproduction",
+      "name": "Genetic Archivist",
+      "responsibility": "Archive genomes",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-042",
+      "department": "reproduction",
+      "name": "Mutator",
+      "responsibility": "Research variation",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-043",
+      "department": "reproduction",
+      "name": "Evolution Specialist",
+      "responsibility": "Evaluate advancement",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-044",
+      "department": "reproduction",
+      "name": "Hybridization Specialist",
+      "responsibility": "Study compatible hybridization",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-045",
+      "department": "reproduction",
+      "name": "Incubator",
+      "responsibility": "Maintain developing offspring",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-046",
+      "department": "reproduction",
+      "name": "Nursery Guardian",
+      "responsibility": "Protect juveniles",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-047",
+      "department": "reproduction",
+      "name": "Caregiver",
+      "responsibility": "Support development",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-048",
+      "department": "reproduction",
+      "name": "Genetic Healer",
+      "responsibility": "Fictional genetic repair",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-049",
+      "department": "reproduction",
+      "name": "Adaptation Specialist",
+      "responsibility": "Research resistance",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-050",
+      "department": "reproduction",
+      "name": "Species Researcher",
+      "responsibility": "Study compatibility",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-051",
+      "department": "reproduction",
+      "name": "Bloodline Overseer",
+      "responsibility": "Coordinate lineage continuity",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-052",
+      "department": "infrastructure",
+      "name": "Gatherer",
+      "responsibility": "Collect resources",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-053",
+      "department": "infrastructure",
+      "name": "Miner",
+      "responsibility": "Extract minerals",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-054",
+      "department": "infrastructure",
+      "name": "Farmer",
+      "responsibility": "Grow food",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-055",
+      "department": "infrastructure",
+      "name": "Builder",
+      "responsibility": "Build shelters",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-056",
+      "department": "infrastructure",
+      "name": "Engineer",
+      "responsibility": "Engineer infrastructure",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-057",
+      "department": "infrastructure",
+      "name": "Repairer",
+      "responsibility": "Repair",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-058",
+      "department": "infrastructure",
+      "name": "Transporter",
+      "responsibility": "Transport",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-059",
+      "department": "infrastructure",
+      "name": "Energy Producer",
+      "responsibility": "Generate energy",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-060",
+      "department": "infrastructure",
+      "name": "Storage Keeper",
+      "responsibility": "Manage reserves",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-061",
+      "department": "infrastructure",
+      "name": "Manufacturer",
+      "responsibility": "Manufacture",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-062",
+      "department": "infrastructure",
+      "name": "Healer",
+      "responsibility": "Treat injury",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-063",
+      "department": "infrastructure",
+      "name": "Decomposer",
+      "responsibility": "Recycle materials",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-064",
+      "department": "infrastructure",
+      "name": "Environmental Engineer",
+      "responsibility": "Restore habitats",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-065",
+      "department": "infrastructure",
+      "name": "Trainer",
+      "responsibility": "Train",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    },
+    {
+      "id": "OC-066",
+      "department": "infrastructure",
+      "name": "Caretaker",
+      "responsibility": "Maintain infrastructure",
+      "requirements": "Compatible anatomy, maturity, training and authorization; no automatic power grants",
+      "assignment": "Primary role or eligible secondary responsibility"
+    }
+  ],
+  "reproductionModes": [
+    "mammalian",
+    "reptilian",
+    "avian",
+    "insectoid",
+    "slime",
+    "fungal",
+    "plant",
+    "aquatic",
+    "parasitic",
+    "elemental",
+    "mechanical",
+    "undead",
+    "psychic",
+    "spiritual",
+    "dimensional",
+    "cosmic"
+  ],
+  "reproductiveLeadership": [
+    "alpha_female_if_compatible",
+    "alpha_male_if_compatible",
+    "queen_if_compatible",
+    "reproductive_core",
+    "breeding_cooperative",
+    "seed_bank",
+    "blueprint_custodian",
+    "formation_steward"
+  ],
+  "castes": [
+    "scout",
+    "tracker",
+    "hunter",
+    "warrior",
+    "defender",
+    "guardian",
+    "worker",
+    "breeder",
+    "mutator",
+    "healer",
+    "transport",
+    "messenger",
+    "commander",
+    "royal",
+    "royal_successor"
+  ],
+  "genomeCategories": [
+    "anatomy",
+    "sensory_organs",
+    "natural_weapons",
+    "physical_attributes",
+    "regeneration",
+    "environmental_resistance",
+    "energy_organs",
+    "intelligence",
+    "instincts",
+    "reproduction",
+    "longevity",
+    "mutation_potential",
+    "supernatural_affinity",
+    "hereditary_memory",
+    "evolutionary_compatibility"
+  ],
+  "lifeStages": [
+    "conception_or_creation",
+    "embryonic",
+    "birth_or_hatching",
+    "infant",
+    "juvenile",
+    "adolescent",
+    "young_adult",
+    "mature_adult",
+    "advanced_adult",
+    "elder",
+    "death"
+  ],
+  "lineageStages": [
+    "founding",
+    "inheritance",
+    "variation",
+    "environmental_adaptation",
+    "specialization",
+    "advanced_lineage",
+    "divergence_candidate",
+    "independent_species_candidate"
+  ],
+  "exampleColony": {
+    "Alpha Slime": 1,
+    "Reproductive Core Slime": 1,
+    "Successor Slimes": 3,
+    "Breeder Slimes": 20,
+    "Genetic Archive Slimes": 5,
+    "Mutation Slimes": 15,
+    "Scout Slimes": 30,
+    "Tracker Slimes": 40,
+    "Hunter Slimes": 100,
+    "Assault Slimes": 200,
+    "Armored Slimes": 150,
+    "Guardian Slimes": 25,
+    "Worker Slimes": 250,
+    "Healer Slimes": 30,
+    "Transport Slimes": 50,
+    "Nursery Slimes": 30,
+    "Juvenile Slimes": 50
+  },
+  "roleAllocationPolicy": "Illustrative targets only; role changes require eligible living trained individuals, not instant conversion; juveniles not deployable",
+  "prototypeScope": "Integer cohort-independent identity, lineage, breeding and development demonstration; no current ecosystem adapter"
+}
