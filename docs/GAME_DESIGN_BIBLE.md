@@ -1239,3 +1239,7 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 ## Emergency bloodline preservation and colony recovery
 
 [Emergency bloodline preservation](EMERGENCY_BLOODLINE_PRESERVATION.md) adds WORLD-41–50 to the cumulative framework (50 systems). Reproductive leaders may independently initiate voluntary evacuation; actual survivors, habitat compatibility, resources and valid reproduction govern recovery. Existing identity/permanent defeat, genetic compatibility, protected PvP and progression rules stand. No automatic reset or resurrection; tested standalone transfer model only, not a live world integration.
+
+## Cumulative overview and continuation index
+
+[Complete design overview](COMPLETE_DESIGN_OVERVIEW.md) preserves the cumulative design inventory as of 2026-12-22. Continue adding compatible requirements to the existing master registry and detailed specifications without removing prior concepts.

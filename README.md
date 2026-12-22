@@ -271,3 +271,7 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Emergency bloodline preservation and colony recovery
 
 [Emergency bloodline preservation](docs/EMERGENCY_BLOODLINE_PRESERVATION.md) adds WORLD-41–50 to the cumulative framework (50 systems). Reproductive leaders may independently initiate voluntary evacuation; actual survivors, habitat compatibility, resources and valid reproduction govern recovery. Existing identity/permanent defeat, genetic compatibility, protected PvP and progression rules stand. No automatic reset or resurrection; tested standalone transfer model only, not a live world integration.
+
+## Cumulative design overview
+
+[Complete design overview](docs/COMPLETE_DESIGN_OVERVIEW.md) is the retained 2026-12-22 design snapshot and continuation index. It supplements, not replaces, the master registry and detailed specifications.
