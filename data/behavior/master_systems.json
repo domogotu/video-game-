@@ -1,0 +1,436 @@
+{
+  "status": "DESIGN_AND_STANDALONE_PROTOTYPES_NOT_INTEGRATED",
+  "systems": [
+    {
+      "id": "WORLD-01",
+      "name": "Universal NPC intelligence",
+      "owner": "brain",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-02",
+      "name": "Autonomous existence",
+      "owner": "world",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-03",
+      "name": "Equal founding colonies",
+      "owner": "world",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-04",
+      "name": "Unrestricted movement",
+      "owner": "navigation",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-05",
+      "name": "Independent occupations",
+      "owner": "population",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-06",
+      "name": "Personal ambitions",
+      "owner": "brain",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-07",
+      "name": "Specialized scouts",
+      "owner": "intelligence",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-08",
+      "name": "Tracking",
+      "owner": "perception",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-09",
+      "name": "Predator and prey",
+      "owner": "ecology",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-10",
+      "name": "Fear and morale",
+      "owner": "behavior",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-11",
+      "name": "Persistent encounter and relationship history",
+      "owner": "relationships",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-12",
+      "name": "Individual memory",
+      "owner": "memory",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-13",
+      "name": "Collective knowledge",
+      "owner": "intelligence",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-14",
+      "name": "Reputation",
+      "owner": "relationships",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-15",
+      "name": "Social relationships",
+      "owner": "relationships",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-16",
+      "name": "Breeding",
+      "owner": "population",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-17",
+      "name": "Bloodline advancement",
+      "owner": "genetics",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-18",
+      "name": "Genetics",
+      "owner": "genetics",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-19",
+      "name": "Mutation",
+      "owner": "genetics",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-20",
+      "name": "Absorption",
+      "owner": "abilities",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-21",
+      "name": "Evolution",
+      "owner": "progression",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-22",
+      "name": "Leadership",
+      "owner": "population",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-23",
+      "name": "Group formation",
+      "owner": "population",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-24",
+      "name": "Colony development",
+      "owner": "population",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-25",
+      "name": "Kingdom development",
+      "owner": "civilization",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-26",
+      "name": "Civilization development",
+      "owner": "civilization",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-27",
+      "name": "Territorial warfare",
+      "owner": "warfare",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-28",
+      "name": "Infinite raids",
+      "owner": "warfare",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-29",
+      "name": "Adaptive armies",
+      "owner": "warfare",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-30",
+      "name": "Autonomous bosses",
+      "owner": "warfare",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-31",
+      "name": "Resource management",
+      "owner": "economy",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-32",
+      "name": "Construction",
+      "owner": "infrastructure",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-33",
+      "name": "Research",
+      "owner": "research",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-34",
+      "name": "Diplomacy",
+      "owner": "diplomacy",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-35",
+      "name": "Dynamic world events",
+      "owner": "world",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-36",
+      "name": "Ecological simulation",
+      "owner": "ecology",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-37",
+      "name": "Persistent world history",
+      "owner": "history",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-38",
+      "name": "Planetary exploration",
+      "owner": "navigation",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-39",
+      "name": "Cosmic and dimensional expansion",
+      "owner": "progression",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    },
+    {
+      "id": "WORLD-40",
+      "name": "Continuous world simulation",
+      "owner": "world",
+      "status": "design",
+      "note": "Shared system, not independently duplicated ability."
+    }
+  ],
+  "references": [
+    {
+      "title": "Dwarf Fortress",
+      "study": "Individual life, anatomy, history",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Kenshi",
+      "study": "Autonomous movement and factions",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Rain World",
+      "study": "Ecological independence",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "RimWorld",
+      "study": "Needs, roles and personality",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Middle-earth: Shadow of Mordor / Shadow of War",
+      "study": "Broad persistent relationships and progression concepts; original implementation only",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "X4: Foundations",
+      "study": "Economy and production",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Crusader Kings III",
+      "study": "Bloodlines and succession",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Mount & Blade II: Bannerlord",
+      "study": "Territorial competition",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "study": "Background world activity",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "The Sims 4",
+      "study": "Needs and social decisions",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "study": "Daily routines and reactions",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Alien: Isolation",
+      "study": "Adaptive predator behavior",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Alien vs. Predator",
+      "study": "Asymmetric hunting and biological castes",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Batman: Arkham Knight",
+      "study": "Fear and morale",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "F.E.A.R.",
+      "study": "Goal-oriented planning",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Creatures 3",
+      "study": "Genetics and learning",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "WorldBox",
+      "study": "Kingdom development",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Species: Artificial Life, Real Evolution",
+      "study": "Natural selection",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Caves of Qud",
+      "study": "Mutations and procedural organisms",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "Black & White",
+      "study": "Behavioral learning",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    },
+    {
+      "title": "The Elder Scrolls IV: Oblivion",
+      "study": "Needs-based routines",
+      "scope": "User-supplied design inspiration; not independently audited and no copied assets, code, UI or proprietary mechanics."
+    }
+  ],
+  "architecture": [
+    "utility scoring",
+    "goal-oriented action planning",
+    "behavior tree execution",
+    "hierarchical task planning",
+    "multi-agent coordination",
+    "genetic variation and selection",
+    "knowledge graphs",
+    "episodic memory",
+    "semantic memory",
+    "social simulation",
+    "shared blackboards",
+    "dynamic pathfinding",
+    "procedural generation",
+    "simulation LOD",
+    "optional bounded advanced reasoning"
+  ],
+  "relationships": {
+    "dimensions": [
+      "trust",
+      "affinity",
+      "respect",
+      "fear",
+      "grievance"
+    ],
+    "events": [
+      "aid",
+      "cooperate",
+      "promise_kept",
+      "promise_broken",
+      "conflict",
+      "escape",
+      "reconcile",
+      "betrayal",
+      "achievement"
+    ],
+    "memoryTypes": [
+      "direct",
+      "reported",
+      "historical"
+    ],
+    "noAutomaticEnemyHierarchy": true
+  },
+  "progression": "No arbitrary total progression ceiling; current normal numeric 1–1050 band remains existing milestone; post-1050 numerical curves unspecified."
+}

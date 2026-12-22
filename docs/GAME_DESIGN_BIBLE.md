@@ -1231,3 +1231,7 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 ## Universal NPC intelligence (governing rule)
 
 [Universal NPC intelligence](UNIVERSAL_NPC_INTELLIGENCE.md) supersedes occupation-restrictive behavior descriptions: one shared brain, 20 decision categories and 30 traits for every NPC. Occupations modify priority, not reasoning access. All actions remain subject to anatomy, maturity, skill, knowledge, resources, consent and authority. No artificial spawn tether; immediate autonomous life and equal viable founding populations. Existing identity, terminal defeat, protected PvP and shared progression gates remain in force. Prototype only, not integrated gameplay.
+
+## Unified autonomous world and persistent relationships
+
+[Unified autonomous world master system](UNIFIED_AUTONOMOUS_WORLD_MASTER.md) consolidates all 40 standing systems and original encounter history/relationship mechanics. All previous compatible designs remain. Persistent relationships apply to individuals and factions, NPC-to-NPC and player-to-NPC; evidence, verified knowledge, earned advancement and terminal defeat rules govern them. The normal 1–1050 band is retained; overall advancement is open-ended and post-1050 numeric progression is not finalized. Standalone prototypes remain unintegrated.

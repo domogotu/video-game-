@@ -12,3 +12,7 @@ Use existing adaptive fear/morale and prey perception; scouts and witness record
 
 ## Performance and validation
 Production plan: bounded scheduling and simulation tiers, persisted decisions, belief/evidence ledger, delayed messages, resource reservation, anti-duplication, accessibility, event-based interruption and deterministic background catch-up. No per-frame reasoning for millions of NPCs. Prototype is a deterministic 20-category scoring and eligibility model only, not a live AI, navigation, personality evolution, full knowledge transfer, autonomous population scheduler, or production save integration. Existing world coordinator remains unchanged pending integration. All new rules are original game mechanics.
+
+## Unified autonomous world and persistent relationships
+
+[Unified autonomous world master system](UNIFIED_AUTONOMOUS_WORLD_MASTER.md) consolidates all 40 standing systems and original encounter history/relationship mechanics. All previous compatible designs remain. Persistent relationships apply to individuals and factions, NPC-to-NPC and player-to-NPC; evidence, verified knowledge, earned advancement and terminal defeat rules govern them. The normal 1–1050 band is retained; overall advancement is open-ended and post-1050 numeric progression is not finalized. Standalone prototypes remain unintegrated.
