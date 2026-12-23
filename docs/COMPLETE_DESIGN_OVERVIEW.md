@@ -77,3 +77,8 @@ Preserve all earlier compatible decisions; add future references to the shared a
 ## Adaptive biomass and living anatomy expansion
 
 [Adaptive biomass and living anatomy](ADAPTIVE_BIOMASS_AND_LIVING_ANATOMY.md) adds 68 individually proposed records across 17 branches and 1,675 preliminary planning slots. Current tracked proposals: 984 (500 core + 484 expansion records). Shared absorption, genetics, anatomy, resource and identity rules remain; all 50 world systems and 100 original base species concepts remain. This expansion is design only, not tested gameplay. The earlier dated overview/counts remain historical snapshots.
+
+
+## Environmental energy and solar expansion
+
+[Environmental energy and solar evolution](ENVIRONMENTAL_ENERGY_AND_SOLAR_EVOLUTION.md) adds 68 individually proposed records across 17 branches and 1,700 planning slots. Current tracked proposals: 1,052 (500 core + 552 expansion records across 194 branches in ten expansion packages, with 12,265 expansion planning slots). Previous dated counts are historical snapshots. All established 50 world systems and 100 original base species concepts remain. Shared power cycles, temporary form and NPC psychology modifiers, energy reserves, environmental and anatomical compatibility and fictional vitality overdrive apply to player and NPC evolution. Design only; no gameplay implementation or balancing tested.

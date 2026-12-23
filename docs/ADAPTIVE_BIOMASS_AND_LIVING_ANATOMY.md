@@ -18,3 +18,8 @@ Universal 20-way decision architecture, 30 traits and occupational priorities go
 
 ## Balancing and future acceptance
 Author per ability costs/limits by form; numbers in catalogue are proposals to calibrate, not verified balance. Prohibit over-allocation, duplicate resource claims, incompatible modules, illegal state changes, arbitrary invulnerability, free mass, free offspring and replay. Validate ledger conservation with detached structures, wound loss, storage and retraction; test body limits, multiple concurrent allocations, failure/rollback, recovery vs death, constrained and evolving NPC behavior, honest observable signatures, family lineage and resource logistics. The new design records are not implementation, prototypes or tested gameplay.
+
+
+## Environmental energy and solar expansion
+
+[Environmental energy and solar evolution](ENVIRONMENTAL_ENERGY_AND_SOLAR_EVOLUTION.md) adds 68 individually proposed records across 17 branches and 1,700 planning slots. Current tracked proposals: 1,052 (500 core + 552 expansion records across 194 branches in ten expansion packages, with 12,265 expansion planning slots). Previous dated counts are historical snapshots. All established 50 world systems and 100 original base species concepts remain. Shared power cycles, temporary form and NPC psychology modifiers, energy reserves, environmental and anatomical compatibility and fictional vitality overdrive apply to player and NPC evolution. Design only; no gameplay implementation or balancing tested.
