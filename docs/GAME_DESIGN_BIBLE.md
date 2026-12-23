@@ -1257,3 +1257,8 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 ## Velocity, form archive, spiritual, stellar and covenant expansion
 
 [Combined evolution specification](VELOCITY_FORMS_SPIRITUAL_STELLAR_AND_COVENANT_EVOLUTION.md) adds 428 design records across 107 branches and 13,900 planning slots. Current tracked proposals: 1,480 (500 core + 980 expansion records across 301 branches in 15 packages, 26,165 expansion planning slots). Prior counts remain historical. All 50 world systems, 100 base species concepts and existing rules remain. Design only; no gameplay implementation or balance testing.
+
+
+## Biological symbiosis and hive expansion
+
+[Biological symbiosis and hive evolution](BIOLOGICAL_SYMBIOSIS_AND_HIVE_EVOLUTION.md) adds 100 defined proposals across 25 branches and 3,900 planning slots. Current tracked proposals: 1,580 (500 core + 1,080 expansion records across 326 branches in 16 packages, 30,065 expansion planning slots). Prior counts are historical snapshots. Independent biological partners, voluntary links, bounded NPC parasitism, resource conservation, host support, hereditary traits, autonomous hives and living infrastructure share the established 50 world systems and 100 original base species concepts. Existing gates, protected PvP and identity/defeat rules remain. Design only; no gameplay implementation or balancing tested.

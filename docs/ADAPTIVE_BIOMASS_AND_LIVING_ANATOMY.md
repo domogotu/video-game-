@@ -23,3 +23,8 @@ Author per ability costs/limits by form; numbers in catalogue are proposals to c
 ## Environmental energy and solar expansion
 
 [Environmental energy and solar evolution](ENVIRONMENTAL_ENERGY_AND_SOLAR_EVOLUTION.md) adds 68 individually proposed records across 17 branches and 1,700 planning slots. Current tracked proposals: 1,052 (500 core + 552 expansion records across 194 branches in ten expansion packages, with 12,265 expansion planning slots). Previous dated counts are historical snapshots. All established 50 world systems and 100 original base species concepts remain. Shared power cycles, temporary form and NPC psychology modifiers, energy reserves, environmental and anatomical compatibility and fictional vitality overdrive apply to player and NPC evolution. Design only; no gameplay implementation or balancing tested.
+
+
+## Biological symbiosis and hive expansion
+
+[Biological symbiosis and hive evolution](BIOLOGICAL_SYMBIOSIS_AND_HIVE_EVOLUTION.md) adds 100 defined proposals across 25 branches and 3,900 planning slots. Current tracked proposals: 1,580 (500 core + 1,080 expansion records across 326 branches in 16 packages, 30,065 expansion planning slots). Prior counts are historical snapshots. Independent biological partners, voluntary links, bounded NPC parasitism, resource conservation, host support, hereditary traits, autonomous hives and living infrastructure share the established 50 world systems and 100 original base species concepts. Existing gates, protected PvP and identity/defeat rules remain. Design only; no gameplay implementation or balancing tested.
