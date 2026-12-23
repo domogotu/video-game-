@@ -1262,3 +1262,8 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 ## Biological symbiosis and hive expansion
 
 [Biological symbiosis and hive evolution](BIOLOGICAL_SYMBIOSIS_AND_HIVE_EVOLUTION.md) adds 100 defined proposals across 25 branches and 3,900 planning slots. Current tracked proposals: 1,580 (500 core + 1,080 expansion records across 326 branches in 16 packages, 30,065 expansion planning slots). Prior counts are historical snapshots. Independent biological partners, voluntary links, bounded NPC parasitism, resource conservation, host support, hereditary traits, autonomous hives and living infrastructure share the established 50 world systems and 100 original base species concepts. Existing gates, protected PvP and identity/defeat rules remain. Design only; no gameplay implementation or balancing tested.
+
+
+## Stress adaptation and titan evolution expansion
+
+[Stress adaptation and titan evolution](STRESS_ADAPTATION_AND_TITAN_EVOLUTION.md) adds 104 individually defined proposals across 26 branches and 4,350 preliminary planning slots. Current tracked proposals: 1,684 (500 core + 1,184 expansion records across 352 branches in 17 packages, 34,415 expansion planning slots). Prior counts remain historical snapshots. Shared affect empowerment, fictional gamma metabolism, adaptive stress, body mass conservation, consciousness aspects, local persistent physical damage and conditional anchored recovery integrate existing rules. All 50 world systems and 100 original base species concepts remain. Design only, not implemented or gameplay-tested.

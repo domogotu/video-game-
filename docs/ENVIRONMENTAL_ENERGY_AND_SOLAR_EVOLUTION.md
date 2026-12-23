@@ -23,3 +23,8 @@ Biomass fuels living weapons but stays separate from solar charge; regenerative 
 ## Velocity, form archive, spiritual, stellar and covenant expansion
 
 [Combined evolution specification](VELOCITY_FORMS_SPIRITUAL_STELLAR_AND_COVENANT_EVOLUTION.md) adds 428 design records across 107 branches and 13,900 planning slots. Current tracked proposals: 1,480 (500 core + 980 expansion records across 301 branches in 15 packages, 26,165 expansion planning slots). Prior counts remain historical. All 50 world systems, 100 base species concepts and existing rules remain. Design only; no gameplay implementation or balance testing.
+
+
+## Stress adaptation and titan evolution expansion
+
+[Stress adaptation and titan evolution](STRESS_ADAPTATION_AND_TITAN_EVOLUTION.md) adds 104 individually defined proposals across 26 branches and 4,350 preliminary planning slots. Current tracked proposals: 1,684 (500 core + 1,184 expansion records across 352 branches in 17 packages, 34,415 expansion planning slots). Prior counts remain historical snapshots. Shared affect empowerment, fictional gamma metabolism, adaptive stress, body mass conservation, consciousness aspects, local persistent physical damage and conditional anchored recovery integrate existing rules. All 50 world systems and 100 original base species concepts remain. Design only, not implemented or gameplay-tested.
