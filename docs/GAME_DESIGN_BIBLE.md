@@ -1243,3 +1243,7 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 ## Cumulative overview and continuation index
 
 [Complete design overview](COMPLETE_DESIGN_OVERVIEW.md) preserves the cumulative design inventory as of 2026-12-22. Continue adding compatible requirements to the existing master registry and detailed specifications without removing prior concepts.
+
+## Adaptive biomass and living anatomy expansion
+
+[Adaptive biomass and living anatomy](ADAPTIVE_BIOMASS_AND_LIVING_ANATOMY.md) adds 68 individually proposed records across 17 branches and 1,675 preliminary planning slots. Current tracked proposals: 984 (500 core + 484 expansion records). Shared absorption, genetics, anatomy, resource and identity rules remain; all 50 world systems and 100 original base species concepts remain. This expansion is design only, not tested gameplay. The earlier dated overview/counts remain historical snapshots.

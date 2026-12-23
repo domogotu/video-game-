@@ -73,3 +73,7 @@ One brain for all NPCs, 20 decision categories, 30 traits, 66 duties and 15 cast
 
 ## Continuation rules
 Preserve all earlier compatible decisions; add future references to the shared architecture, deduplicate overlapping mechanics, distinguish species anatomy from learned specialization and acquired power from inherited traits. Use first planet as reusable base before cosmic expansion. This overview is design-only; repository also contains separately tracked standalone prototypes whose integration and scale remain outstanding. See detailed specifications for open decisions and implementation acceptance criteria.
+
+## Adaptive biomass and living anatomy expansion
+
+[Adaptive biomass and living anatomy](ADAPTIVE_BIOMASS_AND_LIVING_ANATOMY.md) adds 68 individually proposed records across 17 branches and 1,675 preliminary planning slots. Current tracked proposals: 984 (500 core + 484 expansion records). Shared absorption, genetics, anatomy, resource and identity rules remain; all 50 world systems and 100 original base species concepts remain. This expansion is design only, not tested gameplay. The earlier dated overview/counts remain historical snapshots.

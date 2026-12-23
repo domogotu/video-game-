@@ -275,3 +275,7 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Cumulative design overview
 
 [Complete design overview](docs/COMPLETE_DESIGN_OVERVIEW.md) is the retained 2026-12-22 design snapshot and continuation index. It supplements, not replaces, the master registry and detailed specifications.
+
+## Adaptive biomass and living anatomy expansion
+
+[Adaptive biomass and living anatomy](docs/ADAPTIVE_BIOMASS_AND_LIVING_ANATOMY.md) adds 68 individually proposed records across 17 branches and 1,675 preliminary planning slots. Current tracked proposals: 984 (500 core + 484 expansion records). Shared absorption, genetics, anatomy, resource and identity rules remain; all 50 world systems and 100 original base species concepts remain. This expansion is design only, not tested gameplay. The earlier dated overview/counts remain historical snapshots.
