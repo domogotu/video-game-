@@ -155,3 +155,8 @@ The [Expanded Ability Coverage Matrix](EXPANDED_ABILITY_COVERAGE_MATRIX.md) is t
 Each distinct power must be recorded separately rather than treating a family label as implementation. For every record, include prerequisites/action gates, body compatibility, resource/upkeep, range/area/duration, startup/recovery/interruptibility, evolution/mastery, counters/failure states, interactions, NPC/ecology effects, PvP/server validation, accessibility/readability, and tests. Hybrid combinations are conditional on compatibility and must be checked for exploits.
 
 This baseline seeks broad ability-family coverage across the referenced media, expressed through original mechanics, names, art, animation, lore, and effects. It is not an exact licensed move list. Listing a power here does not mean it is implemented or tested.
+
+
+## Cross-catalogue taxonomy and individual review
+
+[Master taxonomy and detail contract](EVOLUTION_ATLAS_TAXONOMY_AND_ABILITY_REVIEW.md) and [branch crosswalk](../data/evolution-atlas/branch-taxonomy-v1.json) organize existing source catalogues without changing identifiers or slot counts. Source branches map provisionally to 15 master families and 84 subcategories; individual duplicate/upgrade review remains separate. [First detailed review](../data/evolution-atlas/ability-reviews/biomass-consumption-v1.json) contains four existing records and sixteen proposed upgrade milestones; these are not sixteen new canonical abilities.
