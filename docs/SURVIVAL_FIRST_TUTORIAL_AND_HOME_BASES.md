@@ -40,3 +40,8 @@ Secondary homes are vulnerable through actual discovery, not arbitrary waves tri
 - Scout evidence, server authority, protected PvP, resources, independent NPC choices, failure/retry, save/load, and concurrent interactions must be tested. No live/physical controller/mobile verification is claimed.
 
 No individually defined abilities or planning slots are added by this specification.
+
+
+## Survival-system integration
+
+The [universal survival, metabolism and crafting specification](UNIVERSAL_SURVIVAL_METABOLISM_AND_CRAFTING.md) details species-specific sustenance, moisture/hydration, fatigue, stamina, energy, wounds, resource gathering, processing, storage, construction and ecological persistence. Tutorial teaches these through native capabilities, not a human-only diet or anatomy. First-home establishment remains free/protected; secondary placement and raid requirements remain. Numeric drain rates and severe scarcity outcomes are open.
