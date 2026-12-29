@@ -172,3 +172,8 @@ Do not silently promote these roles into established canon. Specify mechanism, c
 - [ ] UI distinguishes observations, hypotheses, specified mechanics, implementation, and tests.
 
 **Evidence status:** Design-only. No landscape-restoration behavior, ecosystem transfer, or counter-restoration simulation is claimed implemented or tested.
+
+
+## Genetic custodians and missing lineages
+
+[Genetic Custodian and Species Recovery](GENETIC_CUSTODIAN_AND_SPECIES_RECOVERY.md) adds dedicated preservation work: archived viable samples, qualified reproduction and habitat suitability enable conditional recovery of lost populations. Restore sustainable food-web functions in stages; no instant ecosystem reset or guaranteed exact revival. Preserve extinction histories and autonomy. Design only.
