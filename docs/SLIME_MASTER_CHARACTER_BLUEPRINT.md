@@ -76,6 +76,9 @@ These choices define the intended starting experience and supersede any earlier 
 - Senses provide evidence, not omniscient identification. The player must infer what is nearby; walls and opaque objects block direct visual sight, and sensing through them is limited to physically plausible transmitted cues.
 
 ### Manual sensory-view switching
+
+**Locked presentation refinement (2026-12-29):** [Universal sensory vision and context controls](UNIVERSAL_SENSORY_VISION_AND_CONTEXT_CONTROLS.md) requires trail-only chemical vision with no creature bodies, silhouettes, nameplates or live source markers, and vibration echo/frequency cues without ordinary optical images. Heartbeat, breathing and motion are resolvable only with compatible sensitivity, propagation and evidence. Ordinary thermal, optical, electrical, spiritual and spatial displays require actual acquisition; spatial changes to an overhead/oblique sensed map rather than an optical view. R3 selection and L2 inspection preserve manual switching, anatomy gating and partial knowledge. Energy presentation remains open. R1 is dedicated grab outside R2-wheel mode, using available anatomy (including slime adhesion/tendrils when evolved).
+
 - The player manually switches between available sensory interpretations using dedicated controls.
 - At the start, available views emphasize chemical traces and vibration/contact information; the presentation should communicate what each cue means and its confidence.
 - A selected sensory view changes the information emphasized, not the underlying world or the creature's actual location. It must not reveal hidden entities without a valid sensory path.
