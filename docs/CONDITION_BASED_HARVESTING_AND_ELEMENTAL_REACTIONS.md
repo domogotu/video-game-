@@ -72,3 +72,8 @@ Acceptance cases: verify a preserved versus ruined source gives different output
 ## Conservation collectors
 
 [Genetic Custodian and Species Recovery](GENETIC_CUSTODIAN_AND_SPECIES_RECOVERY.md) adds a dedicated NPC conservation role that competes for lawful remaining sample material and proactively preserves rare lineages. Damage and phase changes determine actual sample viability; no duplicate stock after consumption. Earlier maintained archives may provide recovery paths even when a later battle destroys all local material. Preserve protected player assets and terminal individual identity.
+
+
+## Galactic robotic ecological backbone — owner clarification
+
+[Galactic robotic ecological backbone](GALACTIC_ROBOTIC_ECOLOGICAL_BACKBONE.md) establishes a dedicated galaxy-wide robot species as a last-resort ecological safety net when native NPCs and restoration processes are absent or unable to recover. Its sole mission is habitat/world reconstruction, plant-life restoration and sustainable ecological population recovery, not recreation of individual NPCs or civilizations. Ordinary genetic custodians, NPC bloodline preservation, and local restoration guilds remain independent and unchanged; the robotic system supplements rather than replaces them. Robots prioritize plants, soil, water and ecological foundations, use actual archived resources and viable technology, and do not erase encounter history or guarantee instant respawns. Final species name, deployment density and balancing remain open. Design only; no additional canonical records or slots counted.
