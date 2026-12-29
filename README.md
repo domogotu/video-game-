@@ -335,3 +335,8 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Anatomy and physical development — organs and structures
 
 [Anatomy review progress](docs/EVOLUTION_ATLAS_ANATOMY_REVIEW_PROGRESS.md) records 33/151 existing anatomy proposals reviewed, with [33 anatomical organ and structure dossiers](data/evolution-atlas/ability-reviews/anatomical-organs-structures-v1.json) and 132 proposed upgrades. Overall: 96/2,112 existing first-pass dossiers, 13 separate survival foundation candidates and 436 proposed milestones (384 existing, 52 candidate). No canonical count or expansion allocation changes. Design only; individual approval, missing functional gates, intermediate ranks and gameplay testing remain pending.
+
+
+## Damage-dependent harvesting and consumption
+
+[Condition-based harvesting and elemental reactions](docs/CONDITION_BASED_HARVESTING_AND_ELEMENTAL_REACTIONS.md) records the owner's requirement that defeated-organism consumption yields experience, genetic information and resources according to actual component condition, damage types, anatomical properties, phase transitions, environmental decay and compatibility. Preserve finite resource ledgers, non-duplicated XP, legitimate ability acquisition and existing protected-PvP rules. Apply this rule across all ability dossiers. No new canonical abilities or slots; design only.
