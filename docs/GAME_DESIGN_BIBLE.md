@@ -847,6 +847,9 @@ Support applicable locomotion modes: walk/run/sprint, crouch/crawl, jump, dodge/
 Movement is compositional: wings plus tendril anchors can support dive-grapple-release-flight; claws plus extra limbs can support climbing while carrying eligible objects; a heavy body may break fragile terrain but turns more slowly; aquatic anatomy can swim efficiently while being less agile on dry land. These outcomes use data-driven properties and interaction rules, not bespoke scripts for every combination. Preserve accessibility and input consistency across body plans.
 
 ### Adaptive camera
+
+**Owner-approved sensory update (2026-12-29):** [Universal sensory vision and context controls](UNIVERSAL_SENSORY_VISION_AND_CONTEXT_CONTROLS.md) governs camera and perception. Optical, thermal, trail-only chemical, vibration echoes, electrical and spiritual signature views use actual acquired sensory information. Spatial mode is an overhead/oblique tactical camera showing only sensed or legitimately remembered geometry, not omniscient vision. Energy presentation remains open. L2 focuses during exploration and blocks during combat; R3 selects sensory modes outside combat and retains target/cast functions by context. This refines, not replaces, the adaptive third-person baseline.
+
 Use third-person as the baseline with camera framing that adapts to the active body, movement mode, and encounter. Pull back or shift framing for large forms, wide wings, long tails, aerial flight, fast traversal, and Titan-scale encounters; move closer for precision inspection, tight spaces, and detailed interactions. Keep the target and movement direction readable, reduce obstruction and clipping, and avoid sudden camera motion that causes discomfort. Provide player options for sensitivity, camera distance, shake, motion effects, target framing, and manual override. Camera changes must not secretly change hitboxes, grant information through walls, or alter gameplay collision.
 
 ### Hybrid contextual and physical interaction
@@ -886,6 +889,9 @@ Each interactable target exposes data-driven properties rather than a fixed univ
 The interface offers only actions supported by these properties. If an action is unavailable, explain the main reason when useful—insufficient reach, incompatible grip, excessive mass, protected target, dangerous condition, or missing ability—rather than displaying a misleading prompt.
 
 ### Grab, carry, drag, and throw
+
+**Dedicated input:** R1 is the grab/physical interaction control in ordinary exploration and combat. While R2 holds the ability wheel, R1 cycles to the next wheel instead of issuing a grab; existing held objects remain attached if valid. Actual grab, carry, release, grapple and throw require valid anatomy, reach, strength, resources, target permissions and world state. See [Universal sensory vision and context controls](UNIVERSAL_SENSORY_VISION_AND_CONTEXT_CONTROLS.md) for the approved context mapping and open tap/hold details.
+
 
 Direct physical controls should let the player intentionally reach for, grab, release, push, pull, drag, carry, place, and throw supported objects. Contextual prompts provide an accessible alternative to precise manual targeting. Both paths resolve through the same rules and world state.
 
