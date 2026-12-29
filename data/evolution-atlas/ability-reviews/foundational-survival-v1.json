@@ -1,0 +1,853 @@
+{
+  "schemaVersion": 1,
+  "status": "PROPOSED_FOUNDATIONAL_REVIEW_NOT_CANONICAL",
+  "source": "docs/UNIVERSAL_SURVIVAL_METABOLISM_AND_CRAFTING.md",
+  "note": "Separate candidate IDs; do not add to existing 2112 until individual approval and catalogue deduplication. Native actions are available with required biology, no purchase or fixed arbitrary level. Exact numeric quotes are provisional game values. Existing 26+ advanced branch IDs preserved.",
+  "records": [
+    {
+      "candidateId": "FND-SUR-FEED",
+      "category": "SUR.feed",
+      "name": "Native Feeding",
+      "type": "native active",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Compatible feeding surface, jaws, roots or equivalent; accessible compatible nutrient source.",
+      "input": "Hold R1 on eligible nearby food, or use context Feed; confirm consumption of finite sample.",
+      "effect": "Transfer an eligible portion from world/inventory into digestive input; not direct absorption of powers. Reject incompatible items, no free food.",
+      "acquisition": "Demonstrate collecting and consuming compatible food within tutorial; native if anatomy already supports it.",
+      "cost": "Finite food mass, actual effort and time; portion size determined by anatomy.",
+      "counter": "Distance/permission, blocked contact, incompatible food or interrupted intake.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-FEED-U1",
+          "name": "Measured Portion",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Select one smaller or larger safe portion within actual feeding capacity instead of the default portion.",
+          "requirement": "Feed on two different compatible portion sizes.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No excess intake beyond capacity, cost proportional to portion."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-FEED-U2",
+          "name": "Selective Feeding",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Extract a verified edible fraction from an otherwise compatible mixed resource instead of taking the whole item.",
+          "requirement": "Identify edible versus inert fraction through observation.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Not advanced Nutrient Sieve; no fine molecular separation or unidentified toxin bypass."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-FEED-U3",
+          "name": "Efficient Intake",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Reduce intake handling time by a proposed 10% for a practiced food type.",
+          "requirement": "Repeat safe feeding and demonstrate stable feeding anatomy.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Does not improve digestive yield or enable incompatible food."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-FEED-U4",
+          "name": "Mobile Feeding",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Permit feeding on carried eligible food during slow compatible movement.",
+          "requirement": "Practice carrying and feeding together with compatible anatomy.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No feeding while sprinting, attacking or if the body cannot perform both."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-DIG",
+      "category": "SUR.feed",
+      "name": "Basic Digestion",
+      "type": "native passive",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Functional digestive membrane, organ or equivalent compatible metabolic system.",
+      "input": "Automatically process eligible ingested material over elapsed world time; show intake and reserve status.",
+      "effect": "Move finite nutrient input into nourishment/reserve feedstock and waste while obeying capacity and efficiency. Not instant genetic assimilation.",
+      "acquisition": "Demonstrate measurable resource transfer and digestion from a legitimate sample.",
+      "cost": "Consumes ingested material, metabolic energy and actual processing time.",
+      "counter": "Incompatible input, injury, blocked pathway or full reservoir.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-DIG-U1",
+          "name": "Portion Buffer",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Store one additional eligible small intake portion for later sequential digestion, if physical storage exists.",
+          "requirement": "Demonstrate a safe buffered portion and actual capacity.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No simultaneous digestion or free biomass."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-DIG-U2",
+          "name": "Digestive Precision",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Reduce waste fraction by a proposed 5 percentage points on a verified diet only, bounded by material and energy accounting.",
+          "requirement": "Compare reconciled equal input batches.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No new food compatibility; no >100% yield."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-DIG-U3",
+          "name": "Regulated Processing",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Pause processing when reserve is full and resume only when capacity is genuinely available.",
+          "requirement": "Demonstrate reserve overflow prevention.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Idle upkeep persists; no output while paused."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-DIG-U4",
+          "name": "Diet Diversification",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Unlock processing for one newly validated compatible food class using a missing acquired adaptation.",
+          "requirement": "Study the sample and demonstrate a compatible viable digestive change.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No universal diet; each further class requires separate evidence."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-WATER",
+      "category": "SUR.feed",
+      "name": "Fluid Replenishment",
+      "type": "native active",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Compatible external water or moisture source and fluid-uptake anatomy; alternatively an eligible fluid substitute.",
+      "input": "Approach and inspect source using available perception; hold contextual drink/absorb action.",
+      "effect": "Debit available source fluid and raise hydration/moisture within capacity. Fluid quality and compatibility affect success.",
+      "acquisition": "Find and replenish from a known compatible source during tutorial where hydration applies.",
+      "cost": "Actual source fluid and uptake time; effort according to mechanism.",
+      "counter": "Source depleted, unsuitable fluid, contamination, or absorption surface damage.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-WATER-U1",
+          "name": "Flow Regulation",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Select a lower uptake rate for precision or standard rate for speed, using the actual source stock.",
+          "requirement": "Demonstrate controlled replenishment at both settings.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No reduction in required fluid volume."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-WATER-U2",
+          "name": "Moisture Collection",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Collect a viable small amount from compatible wet surfaces when no standing pool is available.",
+          "requirement": "Demonstrate usable moisture with appropriate membrane or collection tool.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Dry surfaces provide none; rate limited by moisture."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-WATER-U3",
+          "name": "Fluid Retention",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Reduce baseline passive fluid loss by a proposed 10% through a compatible evolved storage/barrier module.",
+          "requirement": "Verify reduced loss under comparable conditions.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Does not prevent heat, strenuous exertion or environmental dehydration."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-WATER-U4",
+          "name": "Quality Screening",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Flag detected incompatible fluid contamination before uptake with a compatible sensor.",
+          "requirement": "Compare verified clean and contaminated samples.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Does not identify unknown hazards or purify source fluid."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-BREATH",
+      "category": "SUR.env",
+      "name": "Native Respiration",
+      "type": "native passive",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Compatible respiratory surface, gas exchange organ or existing justified biological alternative.",
+      "input": "Automatic while the actual environmental supply and compatible pathways are available.",
+      "effect": "Convert available compatible respiratory input into normal living respiration; oxygen/other gas debt rises when input fails.",
+      "acquisition": "Recognize safe respiration conditions and return to compatible medium during tutorial where relevant.",
+      "cost": "Ambient gas/other respiratory substrate and metabolic upkeep.",
+      "counter": "Incompatible atmosphere, occlusion, damage, submersion without aquatic adaptation.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-BREATH-U1",
+          "name": "Controlled Breathing",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Temporarily reduce respiratory draw during stationary low-exertion rest by a proposed 10%.",
+          "requirement": "Demonstrate controlled rest without respiratory debt.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Unavailable in high exertion; still requires compatible environment."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-BREATH-U2",
+          "name": "Air Reserve",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Access a finite separately developed internal gas reserve during temporary supply interruption.",
+          "requirement": "Acquire compatible storage and demonstrate timed reserve depletion.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Not infinite breath or aquatic/vacuum survival."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-BREATH-U3",
+          "name": "Efficient Exchange",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Increase usable gas extraction from a supported medium by a proposed 5 percentage points where the organ is compatible.",
+          "requirement": "Demonstrate viable exchange under a verified lower concentration.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No new medium compatibility or universal toxin resistance."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-BREATH-U4",
+          "name": "Emergency Withdrawal",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Provide an actionable low-reserve alert and enable native conscious withdrawal from an incompatible medium.",
+          "requirement": "Recognize and escape a controlled low-supply situation.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No automatic teleport, invulnerability or omniscient route."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-REST",
+      "category": "SUR.reserve",
+      "name": "Controlled Rest",
+      "type": "native state",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Compatible resting posture, accessible safe site, viable condition and energy/nutrition.",
+      "input": "Select rest action in context; deliberate movement or damage interrupts.",
+      "effect": "Reduce exertion and permit ordinary resource-bounded stamina/fatigue recovery. Does not inherently repair wounds, slow aging or grant dormancy.",
+      "acquisition": "Demonstrate pausing activity and recuperating in suitable shelter.",
+      "cost": "Actual elapsed time, baseline living upkeep and viable surroundings.",
+      "counter": "Threat, damage, movement, incompatible site, or unmet needs.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-REST-U1",
+          "name": "Settled Rest",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Shorten proposed ordinary post-exertion stamina recovery delay by 10% while in an eligible resting state.",
+          "requirement": "Rest after controlled exertion and compare recovery.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Not instant recovery; injury and starvation still limit benefit."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-REST-U2",
+          "name": "Supported Posture",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Permit a body-compatible resting position using an existing nest, burrow, ledge or bedding.",
+          "requirement": "Build or find a verified support suited to anatomy.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Support cannot be used by an incompatible or too-large body."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-REST-U3",
+          "name": "Rest Scheduling",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Allow a planned rest interval with a visible wake trigger or leader instruction for eligible NPCs.",
+          "requirement": "Demonstrate ending and resuming rest without skipping world time.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Danger can interrupt; no offline free progress."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-REST-U4",
+          "name": "Rest Readiness",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Improve fatigue recovery rate by a proposed 10% at a validated sheltered site, not general combat regeneration.",
+          "requirement": "Verify recoveries in matching environmental conditions.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Only fatigue recovery, not wound repair, aging or invulnerability."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-THERM",
+      "category": "SUR.resist",
+      "name": "Basic Thermal Regulation",
+      "type": "native passive/behavior",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Temperature-sensitive physiology or equivalent sensor/thermal control mechanism.",
+      "input": "Automatic compatible regulation; L2 inspection may indicate detectable conditions and contextual actions for shade/refuge.",
+      "effect": "Track thermal load relative to evolved tolerance and allow existing body regulation/shelter behavior to reduce exposure.",
+      "acquisition": "Identify compatible refuge or cooling/warming behavior during safe tutorial demonstration.",
+      "cost": "Actual power, moisture or other thermal regulation resources and suitable conditions.",
+      "counter": "Extreme temperatures, insufficient reserves, impaired regulator, or unsuitable refuge.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-THERM-U1",
+          "name": "Thermal Warning",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Indicate approaching the organism's own heat/cold tolerance threshold through valid sensory cues.",
+          "requirement": "Observe one safe temperature gradient and confirm threshold response.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Does not grant thermal vision or wider tolerance."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-THERM-U2",
+          "name": "Shade-Seeking",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Use verified shade or shelter to reduce actual incident thermal load while present.",
+          "requirement": "Compare equivalent exposed and sheltered conditions.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No universal temperature immunity; ambient heat may remain high."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-THERM-U3",
+          "name": "Regulation Efficiency",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Reduce baseline regulator energy cost by a proposed 10% for a mastered compatible temperature range.",
+          "requirement": "Test a compatible organ under matched conditions.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No automatic tolerance outside the tested range."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-THERM-U4",
+          "name": "Adaptive Insulation",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Select a compatible acquired insulating covering that reduces exposure in one verified cold or heat context.",
+          "requirement": "Acquire material or biological adaptation and validate trade-offs.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "May increase mass or impair heat shedding; incompatible covering rejected."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-GATHER",
+      "category": "SUR.gather",
+      "name": "Resource Gathering",
+      "type": "native active/learned",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Compatible collecting appendage, tool or membrane; actual accessible natural stock.",
+      "input": "R1 grab or contextual gather on sensed reachable resource; supported hold repeats only while valid.",
+      "effect": "Remove actual finite resource units from source and place them in compatible carry/storage. Natural recovery follows ecosystem rules.",
+      "acquisition": "Collect one compatible natural resource and store it during tutorial.",
+      "cost": "Actual stock, effort/time, tool wear and carry capacity.",
+      "counter": "Out of reach, unauthorized source, depletion, incompatible tool or overload.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-GATHER-U1",
+          "name": "Targeted Collection",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Select a verified useful material rather than gathering a mixed batch indiscriminately.",
+          "requirement": "Identify a material using available sensory evidence.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No invisible resource marker or unknown-material guarantee."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-GATHER-U2",
+          "name": "Careful Harvest",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Preserve an eligible renewable source's viable remainder, reducing destruction when compatible.",
+          "requirement": "Demonstrate collecting without killing a regenerative resource.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Yield may be lower than destructive gathering."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-GATHER-U3",
+          "name": "Larger Collection Grip",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Collect up to two eligible small units in one action if actual anatomy and carry capacity permit.",
+          "requirement": "Develop compatible grip and demonstrate safe dual collection.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Debit both units from source; effort and load remain."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-GATHER-U4",
+          "name": "Gathering Efficiency",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Reduce handling time by a proposed 10% on practiced source/tool combinations.",
+          "requirement": "Repeat gathering from verified equivalent sources.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No extra material creation; wear and depletion continue."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-HARVEST",
+      "category": "SUR.gather",
+      "name": "Material Harvesting",
+      "type": "learned active",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "A valid secured carcass, shed tissue, plant or other harvestable source; compatible tool or anatomy.",
+      "input": "R1 secure where allowed; select harvest action and target component.",
+      "effect": "Separate a known compatible material from the source; account for remaining material, wear, deterioration and lawful/eligible access. Not genetic absorption.",
+      "acquisition": "Demonstrate a harvest from a permitted tutorial source without consuming the entire organism.",
+      "cost": "Actual component mass, effort, tool wear and time.",
+      "counter": "Inaccessible component, spoiled material, active threat, or access restrictions.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-HARVEST-U1",
+          "name": "Component Recognition",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Distinguish two verified harvestable component types so the player can choose rather than take a generic resource.",
+          "requirement": "Inspect and correctly identify components in a permitted sample.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Does not expose hidden anatomy without valid analysis."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-HARVEST-U2",
+          "name": "Precise Extraction",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Preserve an eligible fragile component when a compatible precision tool is used.",
+          "requirement": "Demonstrate intact extraction and reconcile source mass.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Slower action and tool requirement; no guaranteed intact sample."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-HARVEST-U3",
+          "name": "Field Processing",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Convert one verified harvested component into a portable compatible material at the site.",
+          "requirement": "Learn a legitimate simple recipe and bring necessary tools.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No free recipe, storage or energy."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-HARVEST-U4",
+          "name": "Selective Preservation",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Prioritize one identified specimen for preservation instead of using it as food or ordinary crafting stock.",
+          "requirement": "Demonstrate an intact sample transferred to compatible storage.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Research access still requires proper preservation, compatibility and later analysis."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-STORE",
+      "category": "SUR.gather",
+      "name": "Resource Handling and Storage",
+      "type": "native active/learned",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Compatible grip or equivalent movement and accessible authorized container/storage capacity.",
+      "input": "R1 grab/transport or context transfer; confirm quantity and eligible destination.",
+      "effect": "Move actual owned/authorized items between world, carry space and storage with no duplicate stock. Account for mass and capacity.",
+      "acquisition": "Gather and deposit a legitimate material into a usable tutorial storage location.",
+      "cost": "Time, stamina/load, actual container capacity.",
+      "counter": "No access, obstruction, full storage or incompatible item.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-STORE-U1",
+          "name": "Sorted Storage",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Assign separate labeled bins for food, materials or preserved samples if real compartments exist.",
+          "requirement": "Build or identify distinct compatible compartments.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No automatic enlargement or spoilage immunity."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-STORE-U2",
+          "name": "Partial Transfer",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Transfer a selected finite portion of a stack rather than the whole stack.",
+          "requirement": "Demonstrate matched source and destination ledger.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No negative quantities or duplicate items."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-STORE-U3",
+          "name": "Load Distribution",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Permit compatible multi-grip or multiple storage carriers to distribute physical burden.",
+          "requirement": "Demonstrate improved balance using actual compatible anatomy.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Total mass and carrying capacity still apply."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-STORE-U4",
+          "name": "Stock Threshold",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Display a low-stock alert for a counted known storage category using actual received inventory records.",
+          "requirement": "Set and verify a legitimate threshold against storage contents.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No omniscient remote knowledge beyond active communication or valid access."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-PRES",
+      "category": "SUR.gather",
+      "name": "Basic Material Preservation",
+      "type": "learned active/maintained",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Known perishable material, compatible preservation method and suitable storage site.",
+      "input": "Select known preservation action at compatible shelter or station; assign actual reserve materials.",
+      "effect": "Reduce eligible decay rate while required conditions hold; does not reverse existing spoilage or indefinitely preserve all material.",
+      "acquisition": "Recognize decaying material, learn a valid species-appropriate process, demonstrate conserved sample.",
+      "cost": "Time, material/energy input and successful storage conditions.",
+      "counter": "Temperature failure, depleted upkeep, unsuitable material or interference.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-PRES-U1",
+          "name": "Drying Treatment",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Unlock one verified drying-compatible material type with lower decay where humidity and structure allow.",
+          "requirement": "Research type and demonstrate safe fictional process under suitable conditions.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Not universal; may change mass and other properties."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-PRES-U2",
+          "name": "Insulated Storage",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Reduce exposure-driven decay of compatible contents by using acquired insulated container or shelter.",
+          "requirement": "Craft or obtain insulation and test against equivalent exposure.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Does not provide active cooling or eliminate microbial/other decay."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-PRES-U3",
+          "name": "Condition Monitoring",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Warn when measured storage conditions leave the validated preservation interval.",
+          "requirement": "Acquire usable temperature/moisture or equivalent sensing.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No automatic correction or omniscient contamination detection."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-PRES-U4",
+          "name": "Preservation Efficiency",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Reduce upkeep cost by a proposed 10% for a mastered method while maintaining its validated decay effect.",
+          "requirement": "Verify same effect under equivalent conditions with lower actual cost.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No zero-cost perpetual preservation; method still fails if conditions are unmet."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-CRAFT",
+      "category": "SUR.craft",
+      "name": "Primitive Crafting",
+      "type": "learned active",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Known original recipe, compatible manipulation/tool anatomy and actual materials.",
+      "input": "Open context craft or utility wheel; select a known recipe and validate before committing.",
+      "effect": "Consume listed finite inputs, perform timed work, deliver one compatible output or account for cancellation. Native tool-less crafting depends on anatomy.",
+      "acquisition": "Complete one suitable tutorial recipe with gathered materials.",
+      "cost": "Recipe-specific materials, effort, time, tool wear.",
+      "counter": "Missing inputs, station requirement, invalid anatomy or interrupted work.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-CRAFT-U1",
+          "name": "Material Substitution",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Allow one independently verified equivalent ingredient to replace a recipe input without claiming arbitrary substitutions.",
+          "requirement": "Test and register a genuinely equivalent material.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Recalculate strength/cost; reject incompatible alternatives."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-CRAFT-U2",
+          "name": "Reliable Assembly",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Reduce avoidable waste for mastered recipe by a proposed 5 percentage points where the recipe has an explicit waste fraction.",
+          "requirement": "Complete repeated builds and verify resource ledger.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No change to required structural inputs or minimum output mass."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-CRAFT-U3",
+          "name": "Sequential Work Queue",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Reserve inputs for up to two valid known recipes and execute sequentially.",
+          "requirement": "Demonstrate source reservations and cancellation accounting.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No parallel free crafting; outputs appear only after real processing."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-CRAFT-U4",
+          "name": "Portable Technique",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Perform one previously station-dependent simple recipe using a verified portable equivalent tool.",
+          "requirement": "Acquire portable tool and confirm recipe feasibility.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Only that recipe class becomes portable; no universal station bypass."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-SHELTER",
+      "category": "SUR.craft",
+      "name": "Primitive Shelter Construction",
+      "type": "learned active",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "A species-compatible site, geometry, original construction recipe and actual available materials or free tutorial establishment grant.",
+      "input": "Context build preview, select eligible placement then confirm. Existing protected first-home grant honored.",
+      "effect": "Construct a usable shelter component or nest/burrow; validate support, permissions, environmental fit and actual material ledger. First home retains permanent property protection.",
+      "acquisition": "Demonstrate a functional first home appropriate to organism and learn resource/storage placement.",
+      "cost": "Actual material, effort and time or specifically granted first-home establishment subsidy.",
+      "counter": "Invalid support, obstruction, access failure, insufficient stock or habitat mismatch.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-SHELTER-U1",
+          "name": "Stable Placement",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Preview valid material support and orientation before placing a shelter component.",
+          "requirement": "Demonstrate supported and rejected placement attempts.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Preview reveals only authorized/sensed geometry."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-SHELTER-U2",
+          "name": "Weather Shedding",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Add one verified protective covering or lining that reduces relevant rain/wind/thermal exposure.",
+          "requirement": "Learn suitable covering recipe and place with actual materials.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No immunity to all hazards; shelter must be maintained."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-SHELTER-U3",
+          "name": "Repair Access",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Repair one damaged compatible component rather than replacing the whole eligible structure.",
+          "requirement": "Learn repair technique and identify real damage.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Debit repair materials/time. First-home protection remains and secondary structures may be damaged."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-SHELTER-U4",
+          "name": "Modular Extension",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Attach an eligible extra room, nest chamber or storage component to existing compatible structure.",
+          "requirement": "Research a compatible modular connection and validate placement/support.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "Counts toward actual capacity/ownership; no automatic additional home or spacing bypass."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    },
+    {
+      "candidateId": "FND-SUR-COOK",
+      "category": "SUR.craft",
+      "name": "Basic Food Processing",
+      "type": "learned active",
+      "minimumCharacterLevelProposal": 1,
+      "eligibility": "Native only where already supported; learned techniques require listed action, knowledge and equipment. Not universally granted.",
+      "anatomyAndRequirements": "Species-compatible recipe, ingredients, preparation organs/tools, station or justified portable alternative.",
+      "input": "Select learned processing recipe; validate ingredients, method and finite outputs.",
+      "effect": "Transform actual ingredients into compatible nourishment with known optional timed effects. Separate from feeding, genetic absorption and permanent evolution.",
+      "acquisition": "Demonstrate a valid species-appropriate tutorial preparation if the organism uses such processing.",
+      "cost": "Ingredient stocks, preparation time, energy/heat source where relevant.",
+      "counter": "Incompatible diet, insufficient ingredients, unsafe method, or depleted energy.",
+      "range": "Actual reach/eligible site or passive body state; exact numeric range not finalized.",
+      "timing": "Actual elapsed time / action state; exact timings not finalized.",
+      "npc": "Same capability, environment, finite resources and evidence rules; chooses by actual needs and goals.",
+      "multiplayer": "Respect protected PvP, authorization, custody and server-authoritative resource ledger; no permanent loss or involuntary theft.",
+      "inheritance": "Only independently validated compatible germline anatomy; learned behavior/recipes and acquired mastery not automatically inherited.",
+      "upgrades": [
+        {
+          "candidateUpgradeId": "FND-SUR-COOK-U1",
+          "name": "Ingredient Preparation",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Apply a verified wash, separation or size reduction step that makes one compatible known ingredient eligible for processing.",
+          "requirement": "Learn preparation and reconcile discarded material.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No universal toxin removal or human food assumptions."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-COOK-U2",
+          "name": "Measured Serving",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Divide a processed batch into actual finite serving portions while preserving total nutrition and mass ledger.",
+          "requirement": "Show all portions and total reconciled output.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No extra servings from rounding or duplication."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-COOK-U3",
+          "name": "Known Meal Effect",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Unlock one verified timed food effect through a legitimate recipe and supporting metabolism.",
+          "requirement": "Study and prepare verified meal with observed effects.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No permanent mutations, copied abilities or uncapped stacking."
+        },
+        {
+          "candidateUpgradeId": "FND-SUR-COOK-U4",
+          "name": "Cooking Efficiency",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Reduce processing energy/fuel by a proposed 10% for a mastered eligible recipe without reducing required safe fictional processing conditions.",
+          "requirement": "Compare matched preparation outcomes.",
+          "cost": "Actual appropriate practice/research/materials or energy; exact unlock quantities pending.",
+          "limitation": "No free heat or processing; exact rates remain balancing proposals."
+        }
+      ],
+      "acceptance": [
+        "Perform with compatible anatomy and finite input",
+        "Reject invalid anatomy/resource/site/permissions",
+        "Verify resource accounting and failure/interruption",
+        "Repeat before/after each upgrade and verify limitation",
+        "NPC uses equivalent constraints",
+        "No acquisition of unrelated powers"
+      ]
+    }
+  ]
+}
