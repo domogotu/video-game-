@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "status": "PROPOSED_DETAILED_REVIEW_NOT_IMPLEMENTED",
+  "counts": {
+    "existingAbilityDossiers": 5,
+    "proposedUpgradeMilestones": 20,
+    "newCanonicalAbilities": 0
+  },
+  "reviews": [
+    {
+      "id": "NV-LON-001",
+      "name": "Dormant Rest",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "sourceRecord": {
+        "id": "NV-LON-001",
+        "branch": "LON",
+        "name": "Dormant Rest",
+        "status": "PROPOSED_NOT_IMPLEMENTED",
+        "minimumCharacterLevel": 26,
+        "requiredPlanets": 0,
+        "requiresLivingShip": false,
+        "anatomy": "qualified living nocturnal transformation and compatible nutrient metabolism",
+        "acquisition": "Study verified longevity and immortality evidence; demonstrate Reduce fictional aging hazard temporarily while inactive, no death reversal in a valid training trial and verify counter: interrupt rest.",
+        "effect": "Reduce fictional aging hazard temporarily while inactive, no death reversal",
+        "counter": "interrupt rest",
+        "energyCost": 6,
+        "rangeMetres": 3,
+        "durationSeconds": 8,
+        "cooldownSeconds": 12,
+        "genetics": "not automatically heritable; verified living germline modules only",
+        "telegraph": "Visible bounded target, charge state and effect cue; accessible nonflashing signal",
+        "pvp": "Protected mode only; no player asset loss, forced conversion, hidden memory or permanent death"
+      },
+      "category": "SUR.reserve",
+      "status": "PROPOSED_DETAILED_REVIEW",
+      "summary": "Temporarily reduce fictional aging hazard during a qualified inactive nocturnal rest; never restore a dead organism or extend life at zero cost.",
+      "mechanic": "Qualified living nocturnal form; use rest-compatible dormant action at safe site; inspect aging hazard reduction. Existing 8-second duration/6 energy remain provisional. Inactivity ends on disruption.",
+      "activation": "Rest/dormancy utility or NPC decision as appropriate; source eligibility, resource requirements and input constraints preserved.",
+      "target": "Qualified living organism / eligible autonomous NPC according to source effect; not unconsented player control.",
+      "failure": "Invalid site, interruption, insufficient stock, incompatible physiology or changed conditions ends or rejects effect. Preserve resource ledger; cannot bypass permanent death, PvP or identity rules.",
+      "upgrades": [
+        {
+          "upgradeId": "NV-LON-001-U1",
+          "name": "Sheltered Rest",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Activate only within a known viable dark/sheltered site to reduce external interruption exposure; the base aging effect is unchanged.",
+          "prerequisite": "Verify actual shelter and qualified physiology.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Shelter cannot make aging reduction permanent or remove valid threats."
+        },
+        {
+          "upgradeId": "NV-LON-001-U2",
+          "name": "Measured Aging Window",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Display bounded elapsed effective aging hazard and its remaining duration, not an immortality claim.",
+          "prerequisite": "Verify baseline and reduced hazard during comparable intervals.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No retroactive age reversal or extra time."
+        },
+        {
+          "upgradeId": "NV-LON-001-U3",
+          "name": "Efficient Dormant Maintenance",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Proposed reduce activation energy from 6 to 5 on a mastered qualified form while preserving existing bounded window.",
+          "prerequisite": "Demonstrate stable effect under equivalent paid conditions.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Does not eliminate life upkeep or permit active use."
+        },
+        {
+          "upgradeId": "NV-LON-001-U4",
+          "name": "Extended Dormant Window",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Increase nominal effect duration from 8 to 10 seconds in a qualified safe inactive state, with proportional maintenance requirement.",
+          "prerequisite": "Demonstrate controlled longer inactivity and valid reserve.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Interruptions end effect; no unconditional longevity or resurrection."
+        }
+      ],
+      "npc": "Equivalent independent decision, resources, anatomy and actual world time.",
+      "acceptance": [
+        "Verify source effect and prerequisite",
+        "Check interruption/unsafe conditions and cost accounting",
+        "Compare before and after for each upgrade",
+        "Reject PvP bypass, immortality/free resources and unqualified control"
+      ],
+      "remainingReview": "Exact quantities, source timing reconciliation, balance, control implementation and tests pending."
+    },
+    {
+      "id": "ER-DOR-001",
+      "name": "Slow Cycle",
+      "sourcePath": "data/emotional/catalogue.json",
+      "sourceRecord": {
+        "id": "ER-DOR-001",
+        "branch": "DOR",
+        "name": "Slow Cycle",
+        "status": "PROPOSED_NOT_IMPLEMENTED",
+        "minimumCharacterLevel": 26,
+        "requiresLivingShip": false,
+        "requiredPlanets": 0,
+        "prerequisite": null,
+        "prerequisiteRank": 0,
+        "anatomy": "living rest and repair pathway",
+        "acquisition": "Observe eligible fictional dormancy and survival evidence and demonstrate Slow Cycle and interrupt in permitted controlled trial.",
+        "effect": "Reduce idle resource use by 10% while stationary; slower response",
+        "counter": "interrupt",
+        "energyCost": 5,
+        "materialCost": 1,
+        "rangeMetres": 3,
+        "durationSeconds": 0,
+        "effectTiming": "Named effect duration is authoritative; zero default denotes instantaneous transaction, not indefinite duration.",
+        "cooldownSeconds": 8,
+        "startupSeconds": 0.6,
+        "recoverySeconds": 0.4,
+        "genetics": "Fictional living receptor or module requires separate germline validation; cosmetic projections, learned powers, emotions and archives are not inherited.",
+        "telegraph": "Readable boundary, source, cue, counter and affected target; non-flashing accessible option; true exit remains visible.",
+        "pvp": "Match-authorized soft effects only. No private information, actual fear measurement, forced input, identity impersonation, involuntary resource drain, permanent death or asset loss."
+      },
+      "category": "SUR.reserve",
+      "status": "PROPOSED_DETAILED_REVIEW",
+      "summary": "Enter low-output stationary dormancy to reduce idle resource use by source-proposed 10%, with slower response.",
+      "mechanic": "Requires functioning living rest and repair pathway, measured idle upkeep and deliberate activation. Source zero duration means immediate state transition, not indefinite immunity; ongoing state ends on interruption, movement or invalid resource conditions.",
+      "activation": "Rest/dormancy utility or NPC decision as appropriate; source eligibility, resource requirements and input constraints preserved.",
+      "target": "Qualified living organism / eligible autonomous NPC according to source effect; not unconsented player control.",
+      "failure": "Invalid site, interruption, insufficient stock, incompatible physiology or changed conditions ends or rejects effect. Preserve resource ledger; cannot bypass permanent death, PvP or identity rules.",
+      "upgrades": [
+        {
+          "upgradeId": "ER-DOR-001-U1",
+          "name": "Idle Baseline Meter",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Track actual idle resource draw and reduction while state is active.",
+          "prerequisite": "Compare equal stationary intervals in matched conditions.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No output creation or unmeasured reduction."
+        },
+        {
+          "upgradeId": "ER-DOR-001-U2",
+          "name": "Controlled Exit",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Allow deliberate queued wake action that restores normal response only after real recovery delay.",
+          "prerequisite": "Demonstrate state exit under a controlled interruption.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No instantaneous reaction or immunity during wake."
+        },
+        {
+          "upgradeId": "ER-DOR-001-U3",
+          "name": "Refined Slow Cycle",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Proposed deepen idle reduction from 10% to 15% in validated stationary conditions at the cost of greater response delay.",
+          "prerequisite": "Test viable metabolism at both rates.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "State never eliminates basic upkeep or operates while moving."
+        },
+        {
+          "upgradeId": "ER-DOR-001-U4",
+          "name": "Habitat-linked Dormancy",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Permit qualified stationary dormancy in one separately verified sheltered habitat using a compatible living pathway.",
+          "prerequisite": "Verify the habitat and required protection.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Habitat failure cancels benefits; no automatic protection."
+        }
+      ],
+      "npc": "Equivalent independent decision, resources, anatomy and actual world time.",
+      "acceptance": [
+        "Verify source effect and prerequisite",
+        "Check interruption/unsafe conditions and cost accounting",
+        "Compare before and after for each upgrade",
+        "Reject PvP bypass, immortality/free resources and unqualified control"
+      ],
+      "remainingReview": "Exact quantities, source timing reconciliation, balance, control implementation and tests pending."
+    },
+    {
+      "id": "ER-DOR-002",
+      "name": "Rest Cocoon",
+      "sourcePath": "data/emotional/catalogue.json",
+      "sourceRecord": {
+        "id": "ER-DOR-002",
+        "branch": "DOR",
+        "name": "Rest Cocoon",
+        "status": "PROPOSED_NOT_IMPLEMENTED",
+        "minimumCharacterLevel": 101,
+        "requiresLivingShip": false,
+        "requiredPlanets": 0,
+        "prerequisite": "ER-DOR-001",
+        "prerequisiteRank": 5,
+        "anatomy": "living rest and repair pathway",
+        "acquisition": "Observe eligible fictional dormancy and survival evidence and demonstrate Rest Cocoon and stock shortage in permitted controlled trial.",
+        "effect": "Restore up to 5% current living health with actual stock in safe site",
+        "counter": "stock shortage",
+        "energyCost": 10,
+        "materialCost": 2,
+        "rangeMetres": 6,
+        "durationSeconds": 0,
+        "effectTiming": "Named effect duration is authoritative; zero default denotes instantaneous transaction, not indefinite duration.",
+        "cooldownSeconds": 14,
+        "startupSeconds": 0.9,
+        "recoverySeconds": 0.6,
+        "genetics": "Fictional living receptor or module requires separate germline validation; cosmetic projections, learned powers, emotions and archives are not inherited.",
+        "telegraph": "Readable boundary, source, cue, counter and affected target; non-flashing accessible option; true exit remains visible.",
+        "pvp": "Match-authorized soft effects only. No private information, actual fear measurement, forced input, identity impersonation, involuntary resource drain, permanent death or asset loss."
+      },
+      "category": "SUR.reserve",
+      "status": "PROPOSED_DETAILED_REVIEW",
+      "summary": "Create or use a compatible temporary resting enclosure to repair up to source-proposed 5% of current living health using actual available stock.",
+      "mechanic": "Requires Slow Cycle prerequisite rank 5, functioning rest/repair pathway and suitable safe site. Activation is bounded healing transaction, not sustained automatic regeneration. Source costs and range provisional; self or eligible target only.",
+      "activation": "Rest/dormancy utility or NPC decision as appropriate; source eligibility, resource requirements and input constraints preserved.",
+      "target": "Qualified living organism / eligible autonomous NPC according to source effect; not unconsented player control.",
+      "failure": "Invalid site, interruption, insufficient stock, incompatible physiology or changed conditions ends or rejects effect. Preserve resource ledger; cannot bypass permanent death, PvP or identity rules.",
+      "upgrades": [
+        {
+          "upgradeId": "ER-DOR-002-U1",
+          "name": "Stock Preview",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Show available eligible repair stock and maximum recoverable current vitality before activation.",
+          "prerequisite": "Account for measured stock and repair yield.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No additional healing or unverified target condition."
+        },
+        {
+          "upgradeId": "ER-DOR-002-U2",
+          "name": "Stable Enclosure",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Use compatible structural material for a resting enclosure that reduces one verified environmental exposure during recovery.",
+          "prerequisite": "Demonstrate site and enclosure cost.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No damage immunity, threat bypass or unconditional repair."
+        },
+        {
+          "upgradeId": "ER-DOR-002-U3",
+          "name": "Efficient Repair",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Proposed reduce stock needed per valid repaired vitality by 10% on studied compatible tissue, subject to actual minimum material requirements.",
+          "prerequisite": "Reconcile equal repair output and input.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Cannot exceed the base 5% bounded heal or repair without real stock."
+        },
+        {
+          "upgradeId": "ER-DOR-002-U4",
+          "name": "Controlled Recovery Window",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Schedule the single bounded repair at a verified stationary rest checkpoint rather than immediately, with revalidation before commit.",
+          "prerequisite": "Demonstrate cancel/resume before checkpoint without duplication.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No periodic free regeneration; threat or shortage cancels pending repair."
+        }
+      ],
+      "npc": "Equivalent independent decision, resources, anatomy and actual world time.",
+      "acceptance": [
+        "Verify source effect and prerequisite",
+        "Check interruption/unsafe conditions and cost accounting",
+        "Compare before and after for each upgrade",
+        "Reject PvP bypass, immortality/free resources and unqualified control"
+      ],
+      "remainingReview": "Exact quantities, source timing reconciliation, balance, control implementation and tests pending."
+    },
+    {
+      "id": "ER-DOR-003",
+      "name": "Dormant Filter",
+      "sourcePath": "data/emotional/catalogue.json",
+      "sourceRecord": {
+        "id": "ER-DOR-003",
+        "branch": "DOR",
+        "name": "Dormant Filter",
+        "status": "PROPOSED_NOT_IMPLEMENTED",
+        "minimumCharacterLevel": 351,
+        "requiresLivingShip": false,
+        "requiredPlanets": 0,
+        "prerequisite": "ER-DOR-002",
+        "prerequisiteRank": 5,
+        "anatomy": "living rest and repair pathway",
+        "acquisition": "Observe eligible fictional dormancy and survival evidence and demonstrate Dormant Filter and active threat in permitted controlled trial.",
+        "effect": "Remove up to 5 fictional resonance strain while resting",
+        "counter": "active threat",
+        "energyCost": 16,
+        "materialCost": 3,
+        "rangeMetres": 8,
+        "durationSeconds": 0,
+        "effectTiming": "Named effect duration is authoritative; zero default denotes instantaneous transaction, not indefinite duration.",
+        "cooldownSeconds": 20,
+        "startupSeconds": 1.2,
+        "recoverySeconds": 0.9,
+        "genetics": "Fictional living receptor or module requires separate germline validation; cosmetic projections, learned powers, emotions and archives are not inherited.",
+        "telegraph": "Readable boundary, source, cue, counter and affected target; non-flashing accessible option; true exit remains visible.",
+        "pvp": "Match-authorized soft effects only. No private information, actual fear measurement, forced input, identity impersonation, involuntary resource drain, permanent death or asset loss."
+      },
+      "category": "SUR.reserve",
+      "status": "PROPOSED_DETAILED_REVIEW",
+      "summary": "While resting, remove up to five units of eligible fictional resonance strain, not real psychological distress or general disease.",
+      "mechanic": "Requires Rest Cocoon prerequisite rank 5, known fictional strain channel and valid safe rest. Activation is one bounded transaction; source energy and material quote remains provisional.",
+      "activation": "Rest/dormancy utility or NPC decision as appropriate; source eligibility, resource requirements and input constraints preserved.",
+      "target": "Qualified living organism / eligible autonomous NPC according to source effect; not unconsented player control.",
+      "failure": "Invalid site, interruption, insufficient stock, incompatible physiology or changed conditions ends or rejects effect. Preserve resource ledger; cannot bypass permanent death, PvP or identity rules.",
+      "upgrades": [
+        {
+          "upgradeId": "ER-DOR-003-U1",
+          "name": "Strain Identification",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Distinguish one known fictional resonance strain and show measured eligible amount.",
+          "prerequisite": "Study a validated strain signature using compatible sensor.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No real emotional assessment or omniscient detection."
+        },
+        {
+          "upgradeId": "ER-DOR-003-U2",
+          "name": "Selective Filtering",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Choose one independently detected eligible strain type when multiple effects coexist; do not remove unrelated effects.",
+          "prerequisite": "Verify two independently tracked types.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Total removal remains capped at five units per activation."
+        },
+        {
+          "upgradeId": "ER-DOR-003-U3",
+          "name": "Efficient Resonance Filter",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Proposed increase bounded removal from five to six eligible units after successful validation, with increased actual conversion burden.",
+          "prerequisite": "Measure conserved reserve/waste changes under comparable conditions.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Cannot cleanse disease, unknown curses or unrelated damage."
+        },
+        {
+          "upgradeId": "ER-DOR-003-U4",
+          "name": "Protected Rest Check",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Revalidate absence of active threat at commitment and cancel if new danger interrupts.",
+          "prerequisite": "Demonstrate a safe rest and interrupted attempt.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Cannot forcibly pause combat or guarantee safety."
+        }
+      ],
+      "npc": "Equivalent independent decision, resources, anatomy and actual world time.",
+      "acceptance": [
+        "Verify source effect and prerequisite",
+        "Check interruption/unsafe conditions and cost accounting",
+        "Compare before and after for each upgrade",
+        "Reject PvP bypass, immortality/free resources and unqualified control"
+      ],
+      "remainingReview": "Exact quantities, source timing reconciliation, balance, control implementation and tests pending."
+    },
+    {
+      "id": "ER-DOR-004",
+      "name": "Seasonal Pause",
+      "sourcePath": "data/emotional/catalogue.json",
+      "sourceRecord": {
+        "id": "ER-DOR-004",
+        "branch": "DOR",
+        "name": "Seasonal Pause",
+        "status": "PROPOSED_NOT_IMPLEMENTED",
+        "minimumCharacterLevel": 651,
+        "requiresLivingShip": false,
+        "requiredPlanets": 0,
+        "prerequisite": "ER-DOR-003",
+        "prerequisiteRank": 5,
+        "anatomy": "living rest and repair pathway",
+        "acquisition": "Observe eligible fictional dormancy and survival evidence and demonstrate Seasonal Pause and habitat change in permitted controlled trial.",
+        "effect": "Schedule NPC dormancy state subject to habitat resources and elapsed world time",
+        "counter": "habitat change",
+        "energyCost": 24,
+        "materialCost": 4,
+        "rangeMetres": 12,
+        "durationSeconds": 0,
+        "effectTiming": "Named effect duration is authoritative; zero default denotes instantaneous transaction, not indefinite duration.",
+        "cooldownSeconds": 30,
+        "startupSeconds": 1.5,
+        "recoverySeconds": 1.2,
+        "genetics": "Fictional living receptor or module requires separate germline validation; cosmetic projections, learned powers, emotions and archives are not inherited.",
+        "telegraph": "Readable boundary, source, cue, counter and affected target; non-flashing accessible option; true exit remains visible.",
+        "pvp": "Match-authorized soft effects only. No private information, actual fear measurement, forced input, identity impersonation, involuntary resource drain, permanent death or asset loss."
+      },
+      "category": "SUR.reserve",
+      "status": "PROPOSED_DETAILED_REVIEW",
+      "summary": "Schedule a seasonal dormancy state for an eligible autonomous NPC subject to actual habitat stock and elapsed world time.",
+      "mechanic": "Requires Dormant Filter prerequisite rank 5, compatible dormancy biology, adequate supplies and voluntary/eligible agent decision. Existing zero duration is scheduling transaction, not unlimited suspended survival. World continues.",
+      "activation": "Rest/dormancy utility or NPC decision as appropriate; source eligibility, resource requirements and input constraints preserved.",
+      "target": "Qualified living organism / eligible autonomous NPC according to source effect; not unconsented player control.",
+      "failure": "Invalid site, interruption, insufficient stock, incompatible physiology or changed conditions ends or rejects effect. Preserve resource ledger; cannot bypass permanent death, PvP or identity rules.",
+      "upgrades": [
+        {
+          "upgradeId": "ER-DOR-004-U1",
+          "name": "Seasonal Readiness",
+          "proposedMasteryMilestone": 5,
+          "mechanicalChange": "Evaluate actual known habitat, reserve and seasonal evidence before scheduling dormancy.",
+          "prerequisite": "Verify a suitable and unsuitable season/location.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No omniscient weather prediction or guaranteed survival."
+        },
+        {
+          "upgradeId": "ER-DOR-004-U2",
+          "name": "Reserve Budgeting",
+          "proposedMasteryMilestone": 10,
+          "mechanicalChange": "Reserve a finite calculated stock for a planned dormancy interval; prevent other tasks from claiming the same stock unless legitimately released.",
+          "prerequisite": "Reconcile allocation and depletion over elapsed world time.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "Cannot create stock or force unrelated NPC participation."
+        },
+        {
+          "upgradeId": "ER-DOR-004-U3",
+          "name": "Wake Conditions",
+          "proposedMasteryMilestone": 15,
+          "mechanicalChange": "Define eligible wake conditions (elapsed interval, observed danger, or resource threshold) and re-evaluate on actual evidence.",
+          "prerequisite": "Test one normal and one emergency wake condition.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No instant teleport, no knowledge beyond actual sensed signals."
+        },
+        {
+          "upgradeId": "ER-DOR-004-U4",
+          "name": "Staggered Dormancy",
+          "proposedMasteryMilestone": 20,
+          "mechanicalChange": "Coordinate two willing compatible NPCs with non-overlapping rest plans while maintaining independent needs and reserves.",
+          "prerequisite": "Demonstrate two legitimate independent schedules and actual supply.",
+          "cost": "Actual resource, research and mastery requirements; numeric unlock prices pending.",
+          "limitation": "No group mind-control, skipped ecological time or frozen external threats."
+        }
+      ],
+      "npc": "Equivalent independent decision, resources, anatomy and actual world time.",
+      "acceptance": [
+        "Verify source effect and prerequisite",
+        "Check interruption/unsafe conditions and cost accounting",
+        "Compare before and after for each upgrade",
+        "Reject PvP bypass, immortality/free resources and unqualified control"
+      ],
+      "remainingReview": "Exact quantities, source timing reconciliation, balance, control implementation and tests pending."
+    }
+  ]
+}
