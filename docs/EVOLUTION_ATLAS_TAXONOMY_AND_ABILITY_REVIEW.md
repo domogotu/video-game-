@@ -165,3 +165,8 @@ Repository status is design only. No playable skill tree, actual stat balance or
 ## Survival foundation review continuation
 
 [Review progress](EVOLUTION_ATLAS_SURVIVAL_REVIEW_PROGRESS.md) adds 13 early foundational candidate records with 52 milestone upgrades, plus detailed dossiers for 5 existing rest and dormancy abilities with 20 milestone upgrades; previous 4 consumption dossiers and 16 milestones preserved. Total 9/63 existing survival proposals have detailed dossiers. Candidate IDs remain separate pending individual approval and duplicate checks; no canonical record or planning-slot counts change. Native functions require compatible biology, not mandatory purchases. Intermediate mastery ranks, numeric costs and gameplay testing remain open; no live implementation is claimed.
+
+
+## Survival first dossier pass complete
+
+[Progress tracker](EVOLUTION_ATLAS_SURVIVAL_REVIEW_PROGRESS.md): 63/63 existing Survival & Metabolism proposals have initial detailed dossiers, including [36 environmental adaptation records](../data/evolution-atlas/ability-reviews/survival-environmental-adaptation-v1.json) and [18 resistance records](../data/evolution-atlas/ability-reviews/survival-biological-resistance-v1.json). Total 252 milestone upgrade proposals for existing records and 52 for 13 unapproved foundation candidates (304 combined). Original canonical source IDs, fields and allocation counts remain unchanged. Design review only; intermediate ranks, unresolved gates, balance, duplicates and engine testing pending.
