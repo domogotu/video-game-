@@ -13,6 +13,9 @@ The player must be able to understand why the enemy reacted, mislead it, break c
 
 ## 2. Perception channels
 
+**Universal presentation/evidence contract:** [Universal sensory vision and context controls](UNIVERSAL_SENSORY_VISION_AND_CONTEXT_CONTROLS.md) applies equally to player and NPC sensory evidence. Chemical-only sensing supplies trails/gradients, not source bodies or exact live positions. Vibration supplies detectable wave/frequency events, including eligible heartbeats and breathing only where sensitivity and propagation allow. Electrical and spiritual signatures remain independent. Spatial perception provides sensed overhead geometry, not a camera-based omniscience advantage. Energy presentation remains pending review. Player accessibility and focused inspection may represent but never manufacture evidence.
+
+
 Each species receives only sensors justified by its biology, technology, mutations, and current condition.
 
 - **Vision:** line of sight, range, lighting, movement, silhouette, contrast, obstruction, and whether the target is actually visible. Darkness may reduce detection without automatically making a visible target invisible.
