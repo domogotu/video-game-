@@ -32,3 +32,8 @@ Standalone deterministic same-species test harness demonstrates mature parents, 
 ## Emergency bloodline preservation and colony recovery
 
 [Emergency bloodline preservation](EMERGENCY_BLOODLINE_PRESERVATION.md) adds WORLD-41–50 to the cumulative framework (50 systems). Reproductive leaders may independently initiate voluntary evacuation; actual survivors, habitat compatibility, resources and valid reproduction govern recovery. Existing identity/permanent defeat, genetic compatibility, protected PvP and progression rules stand. No automatic reset or resurrection; tested standalone transfer model only, not a live world integration.
+
+
+## Dedicated Genetic Custodian specialization
+
+[Genetic Custodian and Species Recovery](GENETIC_CUSTODIAN_AND_SPECIES_RECOVERY.md) is the owner-directed conservation occupation: prioritize collecting, documenting, storing and delivering viable genetic/lineage samples, especially unique and declining species and subspecies; assist qualified habitat/lineage restoration. Primary duty is preservation, not routine hunting or combat. NPCs retain autonomous self-preservation and actual functional capabilities. Existing role registry count remains unchanged pending deduplication and formal record approval; no automatic power grant or individual resurrection.
