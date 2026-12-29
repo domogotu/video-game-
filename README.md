@@ -319,3 +319,8 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Universal survival, metabolism and crafting
 
 [Universal survival, metabolism and crafting](docs/UNIVERSAL_SURVIVAL_METABOLISM_AND_CRAFTING.md) specifies the survival-first loop: species-compatible nourishment, hydration/moisture, stamina, energy, thermal condition, respiration, fatigue, wounds and biomass; gather, harvest, process, consume, craft, build, store, defend and recover. Player and autonomous NPC needs share evidence and resource rules. The original protected first home remains, while secondary homes use existing discovery and raid rules. Advanced organisms earn alternate sustainable metabolism, not automatic immunity. Design only; exact rates, offline rules and gameplay implementation remain open.
+
+
+## Master Evolution Atlas taxonomy and individual ability review
+
+[Master taxonomy and ability review](docs/EVOLUTION_ATLAS_TAXONOMY_AND_ABILITY_REVIEW.md) organizes all 474 existing source branches and 2,112 distinct proposals into 15 proposed master families and 84 subcategories. [Machine-readable crosswalk](data/evolution-atlas/branch-taxonomy-v1.json) retains every original branch, record ID and 58,365 expansion-slot allocation. Classification is provisional; no deletion, duplicate merger, level change or new count. All 2,112 recorded ability minima are >=26; early survival coverage needs individual records. [First review batch](data/evolution-atlas/ability-reviews/biomass-consumption-v1.json) details four existing biomass-consumption abilities and sixteen proposed upgrade milestones, without adding canonical abilities. The remaining individual reviews and playable implementation are pending.
