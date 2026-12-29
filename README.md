@@ -330,3 +330,8 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 
 [Survival review progress](docs/EVOLUTION_ATLAS_SURVIVAL_REVIEW_PROGRESS.md) tracks 63/63 existing Survival & Metabolism proposals with first-pass detailed dossiers, 13 separate foundational candidates and 304 proposed upgrade milestones (252 existing-ability, 52 candidate). Latest pass adds 54 detailed dossiers and 216 milestones across [environmental adaptation](data/evolution-atlas/ability-reviews/survival-environmental-adaptation-v1.json) and [biological resistance](data/evolution-atlas/ability-reviews/survival-biological-resistance-v1.json). The canonical 2,112 proposals and 58,365 expansion slots remain unchanged. Individual approval, unresolved functional gates, intermediate mastery ranks, duplicates, balancing and engine tests remain pending. No gameplay implementation claimed.
 
+
+
+## Anatomy and physical development — organs and structures
+
+[Anatomy review progress](docs/EVOLUTION_ATLAS_ANATOMY_REVIEW_PROGRESS.md) records 33/151 existing anatomy proposals reviewed, with [33 anatomical organ and structure dossiers](data/evolution-atlas/ability-reviews/anatomical-organs-structures-v1.json) and 132 proposed upgrades. Overall: 96/2,112 existing first-pass dossiers, 13 separate survival foundation candidates and 436 proposed milestones (384 existing, 52 candidate). No canonical count or expansion allocation changes. Design only; individual approval, missing functional gates, intermediate ranks and gameplay testing remain pending.
