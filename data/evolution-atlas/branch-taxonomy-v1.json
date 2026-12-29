@@ -1,0 +1,7293 @@
+{
+  "schemaVersion": 1,
+  "status": "PROPOSED_TAXONOMY_REVIEW",
+  "source": "Original core/expansion branch records preserved; one primary review category per source branch and provisional inheritance by its existing abilities. Not a duplicate merger, implementation, or exhaustive individual classification audit.",
+  "families": [
+    {
+      "id": "SUR",
+      "label": "Survival & metabolism",
+      "subcategories": [
+        {
+          "id": "SUR.feed",
+          "label": "Nutrition, digestion & feeding"
+        },
+        {
+          "id": "SUR.reserve",
+          "label": "Vitality, rest & reserves"
+        },
+        {
+          "id": "SUR.env",
+          "label": "Environmental & stress adaptation"
+        },
+        {
+          "id": "SUR.resist",
+          "label": "Resistances, tolerance & weaknesses"
+        },
+        {
+          "id": "SUR.gather",
+          "label": "Gathering, harvesting & preservation"
+        },
+        {
+          "id": "SUR.craft",
+          "label": "Cooking, shelter & survival crafting"
+        }
+      ]
+    },
+    {
+      "id": "BIO",
+      "label": "Anatomy & physical development",
+      "subcategories": [
+        {
+          "id": "BIO.body",
+          "label": "Anatomical organs & structures"
+        },
+        {
+          "id": "BIO.strength",
+          "label": "Strength, density & physical enhancement"
+        },
+        {
+          "id": "BIO.repair",
+          "label": "Regeneration & reconstruction"
+        },
+        {
+          "id": "BIO.mass",
+          "label": "Biomass, growth & distribution"
+        },
+        {
+          "id": "BIO.adapt",
+          "label": "Specialized adaptive tissues"
+        }
+      ]
+    },
+    {
+      "id": "ABS",
+      "label": "Absorption, research & learning",
+      "subcategories": [
+        {
+          "id": "ABS.acquire",
+          "label": "Consumption, absorption & transfer"
+        },
+        {
+          "id": "ABS.assim",
+          "label": "Assimilation, integration & compatibility"
+        },
+        {
+          "id": "ABS.copy",
+          "label": "Technique and power replication"
+        },
+        {
+          "id": "ABS.memory",
+          "label": "Memory & knowledge acquisition"
+        },
+        {
+          "id": "ABS.analysis",
+          "label": "Analysis, research & synthesis"
+        }
+      ]
+    },
+    {
+      "id": "SEN",
+      "label": "Sensory perception & detection",
+      "subcategories": [
+        {
+          "id": "SEN.optical",
+          "label": "Optical, ocular & specialized receptors"
+        },
+        {
+          "id": "SEN.trace",
+          "label": "Chemical, thermal, vibration & tracking"
+        },
+        {
+          "id": "SEN.field",
+          "label": "Electrical, energy & cosmic sensing"
+        },
+        {
+          "id": "SEN.predict",
+          "label": "Prediction, perception speed & verification"
+        },
+        {
+          "id": "SEN.spirit",
+          "label": "Spiritual & empathic sensing"
+        },
+        {
+          "id": "SEN.spatial",
+          "label": "Spatial perception & mapping"
+        }
+      ]
+    },
+    {
+      "id": "MOV",
+      "label": "Locomotion & traversal",
+      "subcategories": [
+        {
+          "id": "MOV.ground",
+          "label": "Ground movement, sprinting & parkour"
+        },
+        {
+          "id": "MOV.aerial",
+          "label": "Flight & propulsion"
+        },
+        {
+          "id": "MOV.water",
+          "label": "Swimming, diving & aquatic movement"
+        },
+        {
+          "id": "MOV.subsurface",
+          "label": "Burrowing, adhesion & climbing"
+        },
+        {
+          "id": "MOV.speed",
+          "label": "Speed, acceleration & reaction"
+        },
+        {
+          "id": "MOV.stealth",
+          "label": "Stealth, concealment & camouflage"
+        },
+        {
+          "id": "MOV.transport",
+          "label": "Mounts, vessels & transportation"
+        }
+      ]
+    },
+    {
+      "id": "COM",
+      "label": "Combat, defense & weapons",
+      "subcategories": [
+        {
+          "id": "COM.melee",
+          "label": "Physical combat, techniques & natural weapons"
+        },
+        {
+          "id": "COM.range",
+          "label": "Ranged attacks & projectile mastery"
+        },
+        {
+          "id": "COM.guard",
+          "label": "Armor, shields & countermeasures"
+        },
+        {
+          "id": "COM.infuse",
+          "label": "Weapon and attack imbuement"
+        },
+        {
+          "id": "COM.construct",
+          "label": "Combat constructs, clones & avatars"
+        },
+        {
+          "id": "COM.control",
+          "label": "Restraint, containment & suppression"
+        }
+      ]
+    },
+    {
+      "id": "ENE",
+      "label": "Elemental & energy manipulation",
+      "subcategories": [
+        {
+          "id": "ENE.source",
+          "label": "Energy absorption, conversion & generation"
+        },
+        {
+          "id": "ENE.store",
+          "label": "Energy storage, circulation & stabilization"
+        },
+        {
+          "id": "ENE.shape",
+          "label": "Energy shaping, projection & guidance"
+        },
+        {
+          "id": "ENE.thermal",
+          "label": "Fire, heat, cold & plasma"
+        },
+        {
+          "id": "ENE.electric",
+          "label": "Electricity, magnetism & electromagnetism"
+        },
+        {
+          "id": "ENE.kinetic",
+          "label": "Kinetic energy, motion & force"
+        },
+        {
+          "id": "ENE.light",
+          "label": "Light, solar & radiation"
+        },
+        {
+          "id": "ENE.nature",
+          "label": "Water, air, earth & biological elements"
+        },
+        {
+          "id": "ENE.synth",
+          "label": "Elemental or energy synthesis"
+        }
+      ]
+    },
+    {
+      "id": "MAT",
+      "label": "Matter, equipment & technology",
+      "subcategories": [
+        {
+          "id": "MAT.material",
+          "label": "Matter, molecular & atomic manipulation"
+        },
+        {
+          "id": "MAT.synthesis",
+          "label": "Material synthesis, transmutation & stabilization"
+        },
+        {
+          "id": "MAT.artifact",
+          "label": "Equipment, artifacts & enchantments"
+        },
+        {
+          "id": "MAT.machines",
+          "label": "Mechanisms, automation & mechanical integration"
+        }
+      ]
+    },
+    {
+      "id": "MND",
+      "label": "Mind, cognition & emotion",
+      "subcategories": [
+        {
+          "id": "MND.cognition",
+          "label": "Intelligence, cognition & processing"
+        },
+        {
+          "id": "MND.emotion",
+          "label": "Emotion, fear & empowerment"
+        },
+        {
+          "id": "MND.influence",
+          "label": "Mental influence, intent & manipulation"
+        },
+        {
+          "id": "MND.illusion",
+          "label": "Illusion, deception & subjective experience"
+        },
+        {
+          "id": "MND.identity",
+          "label": "Identity, consciousness & protection"
+        },
+        {
+          "id": "MND.network",
+          "label": "Mental communication & distributed cognition"
+        }
+      ]
+    },
+    {
+      "id": "SPI",
+      "label": "Spiritual abilities & magic",
+      "subcategories": [
+        {
+          "id": "SPI.soul",
+          "label": "Soul, life-force & spiritual interaction"
+        },
+        {
+          "id": "SPI.astral",
+          "label": "Astral projection & spiritual manifestations"
+        },
+        {
+          "id": "SPI.magic",
+          "label": "Arcane magic, ritual & curses"
+        },
+        {
+          "id": "SPI.nec",
+          "label": "Necromancy, undead & summoning"
+        },
+        {
+          "id": "SPI.guard",
+          "label": "Spiritual protection, purification & recovery"
+        },
+        {
+          "id": "SPI.bond",
+          "label": "Spiritual bonding, contracts & possession"
+        },
+        {
+          "id": "SPI.domain",
+          "label": "Spiritual domains & sealing"
+        }
+      ]
+    },
+    {
+      "id": "SPA",
+      "label": "Space, time & gravity",
+      "subcategories": [
+        {
+          "id": "SPA.space",
+          "label": "Spatial exchange, anchoring & manipulation"
+        },
+        {
+          "id": "SPA.portal",
+          "label": "Portals & dimensional traversal"
+        },
+        {
+          "id": "SPA.gravity",
+          "label": "Gravity, containment & inertia"
+        },
+        {
+          "id": "SPA.time",
+          "label": "Temporal manipulation & protection"
+        },
+        {
+          "id": "SPA.phase",
+          "label": "Vibration, phasing & intangible movement"
+        }
+      ]
+    },
+    {
+      "id": "GEN",
+      "label": "Genetics, forms & reproduction",
+      "subcategories": [
+        {
+          "id": "GEN.archive",
+          "label": "Genetic analysis, archive & identification"
+        },
+        {
+          "id": "GEN.form",
+          "label": "Full and partial species transformation"
+        },
+        {
+          "id": "GEN.hybrid",
+          "label": "Hybrid synthesis & species creation"
+        },
+        {
+          "id": "GEN.stability",
+          "label": "Genetic repair, stability & engineering"
+        },
+        {
+          "id": "GEN.inherit",
+          "label": "Reproduction, inheritance & bloodlines"
+        },
+        {
+          "id": "GEN.control",
+          "label": "Transformation speed, control & stability"
+        }
+      ]
+    },
+    {
+      "id": "SYM",
+      "label": "Symbiosis & distributed organisms",
+      "subcategories": [
+        {
+          "id": "SYM.bond",
+          "label": "Biological bonding, host support & compatibility"
+        },
+        {
+          "id": "SYM.hive",
+          "label": "Hive networks, shared identity & autonomy"
+        },
+        {
+          "id": "SYM.distributed",
+          "label": "Multi-host, distributed organisms & colonies"
+        }
+      ]
+    },
+    {
+      "id": "WOR",
+      "label": "World, infrastructure & civilization",
+      "subcategories": [
+        {
+          "id": "WOR.build",
+          "label": "Building, infrastructure & engineering"
+        },
+        {
+          "id": "WOR.ecology",
+          "label": "Ecological interaction, restoration & terraforming"
+        },
+        {
+          "id": "WOR.colony",
+          "label": "Colonization, civilization & migration"
+        },
+        {
+          "id": "WOR.command",
+          "label": "Military command, territory & heralds"
+        },
+        {
+          "id": "WOR.social",
+          "label": "Communication, diplomacy & cooperation"
+        }
+      ]
+    },
+    {
+      "id": "COS",
+      "label": "Cosmic, reality & ascension",
+      "subcategories": [
+        {
+          "id": "COS.stellar",
+          "label": "Stellar & cosmic metabolism and power"
+        },
+        {
+          "id": "COS.travel",
+          "label": "Interstellar and cosmic traversal"
+        },
+        {
+          "id": "COS.reality",
+          "label": "Reality, existence & divine ascension"
+        },
+        {
+          "id": "COS.sovereign",
+          "label": "Advanced synthesis & sovereignty"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "sourceBranches": 474,
+    "definedRecords": 2112,
+    "uniqueAbilityIds": 2112,
+    "expansionPlannedSlots": 58365
+  },
+  "branches": [
+    {
+      "sourceBranch": "infusion/CHG",
+      "sourceLabel": "Kinetic charging",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 3,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "MI-CHG-001",
+        "MI-CHG-002",
+        "MI-CHG-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/MOL",
+      "sourceLabel": "Molecular manipulation",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "MAT.material",
+      "defined": 3,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "MI-MOL-001",
+        "MI-MOL-002",
+        "MI-MOL-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/CON",
+      "sourceLabel": "Potential energy conversion",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 3,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "MI-CON-001",
+        "MI-CON-002",
+        "MI-CON-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/INF",
+      "sourceLabel": "Energy infusion",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "COM.infuse",
+      "defined": 3,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "MI-INF-001",
+        "MI-INF-002",
+        "MI-INF-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/ANA",
+      "sourceLabel": "Material analysis",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "ABS.analysis",
+      "defined": 3,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "MI-ANA-001",
+        "MI-ANA-002",
+        "MI-ANA-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/STO",
+      "sourceLabel": "Energy storage",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 3,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "MI-STO-001",
+        "MI-STO-002",
+        "MI-STO-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/REL",
+      "sourceLabel": "Controlled energy release",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 3,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "MI-REL-001",
+        "MI-REL-002",
+        "MI-REL-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/PRJ",
+      "sourceLabel": "Projectile mastery",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "COM.range",
+      "defined": 3,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "MI-PRJ-001",
+        "MI-PRJ-002",
+        "MI-PRJ-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/WPN",
+      "sourceLabel": "Weapon enhancement",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "COM.infuse",
+      "defined": 3,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "MI-WPN-001",
+        "MI-WPN-002",
+        "MI-WPN-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/ARM",
+      "sourceLabel": "Armor enhancement",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "COM.guard",
+      "defined": 3,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "MI-ARM-001",
+        "MI-ARM-002",
+        "MI-ARM-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/ELM",
+      "sourceLabel": "Elemental infusion",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "COM.infuse",
+      "defined": 3,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "MI-ELM-001",
+        "MI-ELM-002",
+        "MI-ELM-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/REM",
+      "sourceLabel": "Remote energy manipulation",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 3,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "MI-REM-001",
+        "MI-REM-002",
+        "MI-REM-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/SNS",
+      "sourceLabel": "Energy sensing",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "SEN.field",
+      "defined": 3,
+      "plannedSlots": 35,
+      "abilityIds": [
+        "MI-SNS-001",
+        "MI-SNS-002",
+        "MI-SNS-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/MAT",
+      "sourceLabel": "Matter transformation",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "MAT.synthesis",
+      "defined": 3,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "MI-MAT-001",
+        "MI-MAT-002",
+        "MI-MAT-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/ACR",
+      "sourceLabel": "Acrobatic combat",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "COM.melee",
+      "defined": 3,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "MI-ACR-001",
+        "MI-ACR-002",
+        "MI-ACR-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/STA",
+      "sourceLabel": "Staff combat",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "COM.melee",
+      "defined": 3,
+      "plannedSlots": 35,
+      "abilityIds": [
+        "MI-STA-001",
+        "MI-STA-002",
+        "MI-STA-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/STL",
+      "sourceLabel": "Stealth and dexterity",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "MOV.stealth",
+      "defined": 3,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "MI-STL-001",
+        "MI-STL-002",
+        "MI-STL-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/STB",
+      "sourceLabel": "Energy stabilization",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 3,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "MI-STB-001",
+        "MI-STB-002",
+        "MI-STB-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/SELF",
+      "sourceLabel": "Self-molecular evolution",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "BIO.adapt",
+      "defined": 3,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "MI-SELF-001",
+        "MI-SELF-002",
+        "MI-SELF-003"
+      ]
+    },
+    {
+      "sourceBranch": "infusion/SOV",
+      "sourceLabel": "Molecular sovereignty",
+      "sourcePath": "data/infusion/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 3,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "MI-SOV-001",
+        "MI-SOV-002",
+        "MI-SOV-003"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/VIT",
+      "sourceLabel": "Life-force absorption",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 1,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "AS-VIT-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/REP",
+      "sourceLabel": "Power replication",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.copy",
+      "defined": 1,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "AS-REP-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/MEM",
+      "sourceLabel": "Memory extraction",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.memory",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "AS-MEM-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/KNW",
+      "sourceLabel": "Knowledge assimilation",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.memory",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "AS-KNW-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/PER",
+      "sourceLabel": "Personality integration",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "AS-PER-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/GEN",
+      "sourceLabel": "Genetic absorption",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 1,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "AS-GEN-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/SKL",
+      "sourceLabel": "Skill replication",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.copy",
+      "defined": 1,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "AS-SKL-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/RET",
+      "sourceLabel": "Temporary retention",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.assim",
+      "defined": 1,
+      "plannedSlots": 35,
+      "abilityIds": [
+        "AS-RET-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/INT",
+      "sourceLabel": "Permanent integration",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.assim",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "AS-INT-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/MGT",
+      "sourceLabel": "Multiple-power management",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.assim",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "AS-MGT-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/REM",
+      "sourceLabel": "Remote absorption",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "AS-REM-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/SEL",
+      "sourceLabel": "Selective absorption",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "AS-SEL-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/RES",
+      "sourceLabel": "Mental resistance",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "AS-RES-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/COG",
+      "sourceLabel": "Consciousness management",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "AS-COG-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/BIO",
+      "sourceLabel": "Biological compatibility",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.assim",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "AS-BIO-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/HER",
+      "sourceLabel": "Hereditary assimilation",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "AS-HER-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/ENG",
+      "sourceLabel": "Energy transfer",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "AS-ENG-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/SYM",
+      "sourceLabel": "Symbiotic skill exchange",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "SYM.bond",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "AS-SYM-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/ADP",
+      "sourceLabel": "Adaptive combat",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "COM.melee",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "AS-ADP-001"
+      ]
+    },
+    {
+      "sourceBranch": "assimilation/SOV",
+      "sourceLabel": "Assimilation sovereignty",
+      "sourcePath": "data/assimilation/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 1,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "AS-SOV-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/GEN",
+      "sourceLabel": "Plasmoid generation",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 1,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PL-GEN-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/SHP",
+      "sourceLabel": "Energy shaping",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "PL-SHP-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/GDE",
+      "sourceLabel": "Energy guidance",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "PL-GDE-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/REL",
+      "sourceLabel": "Controlled energy release",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "PL-REL-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/LGT",
+      "sourceLabel": "Light generation",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.light",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "PL-LGT-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/PHO",
+      "sourceLabel": "Photonic manipulation",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.light",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "PL-PHO-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/FRG",
+      "sourceLabel": "Energy fragmentation",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 1,
+      "plannedSlots": 35,
+      "abilityIds": [
+        "PL-FRG-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/MLT",
+      "sourceLabel": "Multi-projectile control",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "COM.range",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "PL-MLT-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/CST",
+      "sourceLabel": "Energy constructs",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "PL-CST-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/STB",
+      "sourceLabel": "Energy stabilization",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "PL-STB-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/MOL",
+      "sourceLabel": "Molecular disruption",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "MAT.material",
+      "defined": 1,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "PL-MOL-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/RES",
+      "sourceLabel": "Energy resistance",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "SUR.resist",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "PL-RES-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/BIO",
+      "sourceLabel": "Biological energy generation",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "PL-BIO-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/MOV",
+      "sourceLabel": "Energy-based movement",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "MOV.aerial",
+      "defined": 1,
+      "plannedSlots": 35,
+      "abilityIds": [
+        "PL-MOV-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/SNS",
+      "sourceLabel": "Sensory disruption",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "PL-SNS-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/STO",
+      "sourceLabel": "Energy storage",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "PL-STO-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/SYN",
+      "sourceLabel": "Energy synthesis",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.synth",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "PL-SYN-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/AUT",
+      "sourceLabel": "Autonomous plasmoids",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "PL-AUT-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/ENV",
+      "sourceLabel": "Environmental energy manipulation",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "PL-ENV-001"
+      ]
+    },
+    {
+      "sourceBranch": "plasmoid/SOV",
+      "sourceLabel": "Plasmoid sovereignty",
+      "sourcePath": "data/plasmoid/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 1,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "PL-SOV-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/VIT",
+      "sourceLabel": "Blood and vitality assimilation",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "NV-VIT-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/REG",
+      "sourceLabel": "Supernatural regeneration",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "NV-REG-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/SNS",
+      "sourceLabel": "Nocturnal perception",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "SEN.trace",
+      "defined": 1,
+      "plannedSlots": 35,
+      "abilityIds": [
+        "NV-SNS-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/ANA",
+      "sourceLabel": "Predatory anatomy",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "NV-ANA-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/PHY",
+      "sourceLabel": "Supernatural physical enhancement",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "BIO.strength",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "NV-PHY-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/MST",
+      "sourceLabel": "Mist and ethereal transformation",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "NV-MST-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/REP",
+      "sourceLabel": "Vampiric reproduction",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 1,
+      "plannedSlots": 35,
+      "abilityIds": [
+        "NV-REP-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/MAG",
+      "sourceLabel": "Blood-based magic",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "SPI.magic",
+      "defined": 1,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "NV-MAG-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/UND",
+      "sourceLabel": "Undead resistance",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "SPI.guard",
+      "defined": 1,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "NV-UND-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/LON",
+      "sourceLabel": "Longevity and immortality",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "SUR.reserve",
+      "defined": 1,
+      "plannedSlots": 30,
+      "abilityIds": [
+        "NV-LON-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/WEK",
+      "sourceLabel": "Supernatural weaknesses and adaptation",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "SUR.resist",
+      "defined": 1,
+      "plannedSlots": 35,
+      "abilityIds": [
+        "NV-WEK-001"
+      ]
+    },
+    {
+      "sourceBranch": "nocturnal/SOV",
+      "sourceLabel": "Vampiric sovereignty",
+      "sourcePath": "data/nocturnal/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 1,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "NV-SOV-001"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/FLD",
+      "sourceLabel": "Magnetic field generation",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "ENE.electric",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "EM-FLD-001",
+        "EM-FLD-002",
+        "EM-FLD-003",
+        "EM-FLD-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/MET",
+      "sourceLabel": "Metal manipulation",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "MAT.material",
+      "defined": 4,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "EM-MET-001",
+        "EM-MET-002",
+        "EM-MET-003",
+        "EM-MET-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/SNS",
+      "sourceLabel": "Electromagnetic perception",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "SEN.field",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "EM-SNS-001",
+        "EM-SNS-002",
+        "EM-SNS-003",
+        "EM-SNS-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/POL",
+      "sourceLabel": "Magnetic attraction and repulsion",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "ENE.electric",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "EM-POL-001",
+        "EM-POL-002",
+        "EM-POL-003",
+        "EM-POL-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/ELE",
+      "sourceLabel": "Electrical manipulation",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "ENE.electric",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "EM-ELE-001",
+        "EM-ELE-002",
+        "EM-ELE-003",
+        "EM-ELE-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/PRJ",
+      "sourceLabel": "Electromagnetic projection",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 4,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "EM-PRJ-001",
+        "EM-PRJ-002",
+        "EM-PRJ-003",
+        "EM-PRJ-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/FLY",
+      "sourceLabel": "Magnetic flight",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "MOV.aerial",
+      "defined": 4,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "EM-FLY-001",
+        "EM-FLY-002",
+        "EM-FLY-003",
+        "EM-FLY-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/GRD",
+      "sourceLabel": "Force-field generation",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "COM.guard",
+      "defined": 4,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "EM-GRD-001",
+        "EM-GRD-002",
+        "EM-GRD-003",
+        "EM-GRD-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/MIN",
+      "sourceLabel": "Mineral absorption",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "EM-MIN-001",
+        "EM-MIN-002",
+        "EM-MIN-003",
+        "EM-MIN-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/BIO",
+      "sourceLabel": "Metallic biological evolution",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "BIO.adapt",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "EM-BIO-001",
+        "EM-BIO-002",
+        "EM-BIO-003",
+        "EM-BIO-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/ALY",
+      "sourceLabel": "Alloy synthesis",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "MAT.synthesis",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "EM-ALY-001",
+        "EM-ALY-002",
+        "EM-ALY-003",
+        "EM-ALY-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/MEC",
+      "sourceLabel": "Mechanical manipulation",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "MAT.machines",
+      "defined": 4,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "EM-MEC-001",
+        "EM-MEC-002",
+        "EM-MEC-003",
+        "EM-MEC-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/ROB",
+      "sourceLabel": "Robotics and automation",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "MAT.machines",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "EM-ROB-001",
+        "EM-ROB-002",
+        "EM-ROB-003",
+        "EM-ROB-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/SHD",
+      "sourceLabel": "Electromagnetic shielding",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "COM.guard",
+      "defined": 4,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "EM-SHD-001",
+        "EM-SHD-002",
+        "EM-SHD-003",
+        "EM-SHD-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/CNV",
+      "sourceLabel": "Energy conversion",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "EM-CNV-001",
+        "EM-CNV-002",
+        "EM-CNV-003",
+        "EM-CNV-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/PRE",
+      "sourceLabel": "Molecular precision",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "MAT.material",
+      "defined": 4,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "EM-PRE-001",
+        "EM-PRE-002",
+        "EM-PRE-003",
+        "EM-PRE-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/PLAN",
+      "sourceLabel": "Planetary magnetic control",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "ENE.electric",
+      "defined": 4,
+      "plannedSlots": 45,
+      "abilityIds": [
+        "EM-PLAN-001",
+        "EM-PLAN-002",
+        "EM-PLAN-003",
+        "EM-PLAN-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/SPC",
+      "sourceLabel": "Electromagnetic spectrum control",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "ENE.electric",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "EM-SPC-001",
+        "EM-SPC-002",
+        "EM-SPC-003",
+        "EM-SPC-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/ENV",
+      "sourceLabel": "Environmental engineering",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "WOR.build",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "EM-ENV-001",
+        "EM-ENV-002",
+        "EM-ENV-003",
+        "EM-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "electromagnetic/SOV",
+      "sourceLabel": "Electromagnetic sovereignty",
+      "sourcePath": "data/electromagnetic/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "EM-SOV-001",
+        "EM-SOV-002",
+        "EM-SOV-003",
+        "EM-SOV-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/SCN",
+      "sourceLabel": "Genetic scanning",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.archive",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "GE-SCN-001",
+        "GE-SCN-002",
+        "GE-SCN-003",
+        "GE-SCN-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/SEQ",
+      "sourceLabel": "DNA sequencing",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.archive",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "GE-SEQ-001",
+        "GE-SEQ-002",
+        "GE-SEQ-003",
+        "GE-SEQ-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/IDN",
+      "sourceLabel": "Species identification",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.archive",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "GE-IDN-001",
+        "GE-IDN-002",
+        "GE-IDN-003",
+        "GE-IDN-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/ARC",
+      "sourceLabel": "Genetic storage",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.archive",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "GE-ARC-001",
+        "GE-ARC-002",
+        "GE-ARC-003",
+        "GE-ARC-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/ANA",
+      "sourceLabel": "Anatomical reconstruction",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "GE-ANA-001",
+        "GE-ANA-002",
+        "GE-ANA-003",
+        "GE-ANA-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/PAR",
+      "sourceLabel": "Partial transformation",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "GE-PAR-001",
+        "GE-PAR-002",
+        "GE-PAR-003",
+        "GE-PAR-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/FUL",
+      "sourceLabel": "Complete transformation",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "GE-FUL-001",
+        "GE-FUL-002",
+        "GE-FUL-003",
+        "GE-FUL-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/ORG",
+      "sourceLabel": "Organ replication",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "GE-ORG-001",
+        "GE-ORG-002",
+        "GE-ORG-003",
+        "GE-ORG-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/REP",
+      "sourceLabel": "Genetic repair",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.stability",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "GE-REP-001",
+        "GE-REP-002",
+        "GE-REP-003",
+        "GE-REP-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/SIM",
+      "sourceLabel": "Evolution simulation",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "ABS.analysis",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "GE-SIM-001",
+        "GE-SIM-002",
+        "GE-SIM-003",
+        "GE-SIM-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/ENV",
+      "sourceLabel": "Environmental adaptation",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "GE-ENV-001",
+        "GE-ENV-002",
+        "GE-ENV-003",
+        "GE-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/HYB",
+      "sourceLabel": "Hybridization",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.hybrid",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "GE-HYB-001",
+        "GE-HYB-002",
+        "GE-HYB-003",
+        "GE-HYB-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/MUL",
+      "sourceLabel": "Multi-species integration",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.hybrid",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "GE-MUL-001",
+        "GE-MUL-002",
+        "GE-MUL-003",
+        "GE-MUL-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/STB",
+      "sourceLabel": "Genetic stabilization",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.stability",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "GE-STB-001",
+        "GE-STB-002",
+        "GE-STB-003",
+        "GE-STB-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/HER",
+      "sourceLabel": "Hereditary development",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "GE-HER-001",
+        "GE-HER-002",
+        "GE-HER-003",
+        "GE-HER-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/PRD",
+      "sourceLabel": "Predator adaptation",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "GE-PRD-001",
+        "GE-PRD-002",
+        "GE-PRD-003",
+        "GE-PRD-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/PRS",
+      "sourceLabel": "Species preservation",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "GE-PRS-001",
+        "GE-PRS-002",
+        "GE-PRS-003",
+        "GE-PRS-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/ART",
+      "sourceLabel": "Artificial evolution",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.stability",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "GE-ART-001",
+        "GE-ART-002",
+        "GE-ART-003",
+        "GE-ART-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/ENG",
+      "sourceLabel": "Genetic engineering",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "GEN.stability",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "GE-ENG-001",
+        "GE-ENG-002",
+        "GE-ENG-003",
+        "GE-ENG-004"
+      ]
+    },
+    {
+      "sourceBranch": "genome/SOV",
+      "sourceLabel": "Genome sovereignty",
+      "sourcePath": "data/genome/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "GE-SOV-001",
+        "GE-SOV-002",
+        "GE-SOV-003",
+        "GE-SOV-004"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/COM",
+      "sourceLabel": "Telepathic communication",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.network",
+      "defined": 2,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PS-COM-001",
+        "PS-COM-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/MND",
+      "sourceLabel": "Mind reading",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 2,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "PS-MND-001",
+        "PS-MND-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/MEM",
+      "sourceLabel": "Memory manipulation",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 2,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PS-MEM-001",
+        "PS-MEM-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/EMO",
+      "sourceLabel": "Emotional manipulation",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.emotion",
+      "defined": 2,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "PS-EMO-001",
+        "PS-EMO-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/CMB",
+      "sourceLabel": "Psychic combat",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 2,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "PS-CMB-001",
+        "PS-CMB-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/DEF",
+      "sourceLabel": "Mental defenses",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 2,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PS-DEF-001",
+        "PS-DEF-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/ILL",
+      "sourceLabel": "Sensory illusions",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 2,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "PS-ILL-001",
+        "PS-ILL-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/CON",
+      "sourceLabel": "Consciousness manipulation",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 2,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "PS-CON-001",
+        "PS-CON-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/TKF",
+      "sourceLabel": "Telekinetic force",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 2,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "PS-TKF-001",
+        "PS-TKF-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/MOL",
+      "sourceLabel": "Molecular manipulation",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MAT.material",
+      "defined": 2,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "PS-MOL-001",
+        "PS-MOL-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/PSI",
+      "sourceLabel": "Psionic energy generation",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 2,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PS-PSI-001",
+        "PS-PSI-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/CST",
+      "sourceLabel": "Psychic constructs",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 2,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "PS-CST-001",
+        "PS-CST-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/AST",
+      "sourceLabel": "Astral projection",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "SPI.astral",
+      "defined": 2,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PS-AST-001",
+        "PS-AST-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/ACB",
+      "sourceLabel": "Astral combat",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "SPI.astral",
+      "defined": 2,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "PS-ACB-001",
+        "PS-ACB-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/NET",
+      "sourceLabel": "Mental networks",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.network",
+      "defined": 2,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PS-NET-001",
+        "PS-NET-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/DST",
+      "sourceLabel": "Distributed consciousness",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "MND.network",
+      "defined": 2,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "PS-DST-001",
+        "PS-DST-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/VIT",
+      "sourceLabel": "Life-force manipulation",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "SPI.soul",
+      "defined": 2,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "PS-VIT-001",
+        "PS-VIT-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/REB",
+      "sourceLabel": "Resurrection (canon-constrained)",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "SPI.guard",
+      "defined": 2,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PS-REB-001",
+        "PS-REB-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/REG",
+      "sourceLabel": "Cosmic regeneration",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 2,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "PS-REG-001",
+        "PS-REG-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/COS",
+      "sourceLabel": "Cosmic energy manipulation",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 2,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "PS-COS-001",
+        "PS-COS-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/REA",
+      "sourceLabel": "Reality manipulation",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "COS.reality",
+      "defined": 2,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "PS-REA-001",
+        "PS-REA-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/BIO",
+      "sourceLabel": "Psychic biological evolution",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "BIO.adapt",
+      "defined": 2,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "PS-BIO-001",
+        "PS-BIO-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/SYN",
+      "sourceLabel": "Psychic skill synthesis",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "ABS.analysis",
+      "defined": 2,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "PS-SYN-001",
+        "PS-SYN-002"
+      ]
+    },
+    {
+      "sourceBranch": "psionic/SOV",
+      "sourceLabel": "Psionic sovereignty",
+      "sourcePath": "data/psionic/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 2,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "PS-SOV-001",
+        "PS-SOV-002"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/EMS",
+      "sourceLabel": "Emotional perception",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "SEN.spirit",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "ER-EMS-001",
+        "ER-EMS-002",
+        "ER-EMS-003",
+        "ER-EMS-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/FER",
+      "sourceLabel": "Fear detection",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "SEN.spirit",
+      "defined": 4,
+      "plannedSlots": 50,
+      "abilityIds": [
+        "ER-FER-001",
+        "ER-FER-002",
+        "ER-FER-003",
+        "ER-FER-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/MAN",
+      "sourceLabel": "Fear manipulation",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.emotion",
+      "defined": 4,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "ER-MAN-001",
+        "ER-MAN-002",
+        "ER-MAN-003",
+        "ER-MAN-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/ABS",
+      "sourceLabel": "Emotional absorption",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 4,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "ER-ABS-001",
+        "ER-ABS-002",
+        "ER-ABS-003",
+        "ER-ABS-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/CNV",
+      "sourceLabel": "Emotional energy conversion",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "ER-CNV-001",
+        "ER-CNV-002",
+        "ER-CNV-003",
+        "ER-CNV-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/CMB",
+      "sourceLabel": "Psychological combat",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.emotion",
+      "defined": 4,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "ER-CMB-001",
+        "ER-CMB-002",
+        "ER-CMB-003",
+        "ER-CMB-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/ILL",
+      "sourceLabel": "Illusion generation",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "ER-ILL-001",
+        "ER-ILL-002",
+        "ER-ILL-003",
+        "ER-ILL-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/SNS",
+      "sourceLabel": "Sensory manipulation",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 4,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "ER-SNS-001",
+        "ER-SNS-002",
+        "ER-SNS-003",
+        "ER-SNS-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/DRM",
+      "sourceLabel": "Dream interaction",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "ER-DRM-001",
+        "ER-DRM-002",
+        "ER-DRM-003",
+        "ER-DRM-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/NMF",
+      "sourceLabel": "Nightmare manifestation",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "ER-NMF-001",
+        "ER-NMF-002",
+        "ER-NMF-003",
+        "ER-NMF-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/SHP",
+      "sourceLabel": "Physical shapeshifting",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "ER-SHP-001",
+        "ER-SHP-002",
+        "ER-SHP-003",
+        "ER-SHP-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/PRD",
+      "sourceLabel": "Adaptive predatory anatomy",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 4,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "ER-PRD-001",
+        "ER-PRD-002",
+        "ER-PRD-003",
+        "ER-PRD-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/IDN",
+      "sourceLabel": "Identity mimicry",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MOV.stealth",
+      "defined": 4,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "ER-IDN-001",
+        "ER-IDN-002",
+        "ER-IDN-003",
+        "ER-IDN-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/MEM",
+      "sourceLabel": "Memory interaction",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "ER-MEM-001",
+        "ER-MEM-002",
+        "ER-MEM-003",
+        "ER-MEM-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/TER",
+      "sourceLabel": "Territorial manipulation",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "WOR.command",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "ER-TER-001",
+        "ER-TER-002",
+        "ER-TER-003",
+        "ER-TER-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/ENV",
+      "sourceLabel": "Environmental manifestation",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "WOR.ecology",
+      "defined": 4,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "ER-ENV-001",
+        "ER-ENV-002",
+        "ER-ENV-003",
+        "ER-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/PCN",
+      "sourceLabel": "Psychic concealment",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MOV.stealth",
+      "defined": 4,
+      "plannedSlots": 55,
+      "abilityIds": [
+        "ER-PCN-001",
+        "ER-PCN-002",
+        "ER-PCN-003",
+        "ER-PCN-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/DOR",
+      "sourceLabel": "Dormancy and survival",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "SUR.reserve",
+      "defined": 4,
+      "plannedSlots": 40,
+      "abilityIds": [
+        "ER-DOR-001",
+        "ER-DOR-002",
+        "ER-DOR-003",
+        "ER-DOR-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/XDA",
+      "sourceLabel": "Extradimensional anatomy",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "ER-XDA-001",
+        "ER-XDA-002",
+        "ER-XDA-003",
+        "ER-XDA-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/COS",
+      "sourceLabel": "Cosmic consciousness",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 70,
+      "abilityIds": [
+        "ER-COS-001",
+        "ER-COS-002",
+        "ER-COS-003",
+        "ER-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/RES",
+      "sourceLabel": "Mental resistance",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 60,
+      "abilityIds": [
+        "ER-RES-001",
+        "ER-RES-002",
+        "ER-RES-003",
+        "ER-RES-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/BEL",
+      "sourceLabel": "Belief manipulation",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 4,
+      "plannedSlots": 65,
+      "abilityIds": [
+        "ER-BEL-001",
+        "ER-BEL-002",
+        "ER-BEL-003",
+        "ER-BEL-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/SYN",
+      "sourceLabel": "Emotional skill synthesis",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "ABS.analysis",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "ER-SYN-001",
+        "ER-SYN-002",
+        "ER-SYN-003",
+        "ER-SYN-004"
+      ]
+    },
+    {
+      "sourceBranch": "emotional/SOV",
+      "sourceLabel": "Nightmare sovereignty",
+      "sourcePath": "data/emotional/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 80,
+      "abilityIds": [
+        "ER-SOV-001",
+        "ER-SOV-002",
+        "ER-SOV-003",
+        "ER-SOV-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/CON",
+      "sourceLabel": "Biomass consumption",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "SUR.feed",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-CON-001",
+        "BM-CON-002",
+        "BM-CON-003",
+        "BM-CON-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/ASM",
+      "sourceLabel": "Biological assimilation",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "ABS.assim",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-ASM-001",
+        "BM-ASM-002",
+        "BM-ASM-003",
+        "BM-ASM-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/GEN",
+      "sourceLabel": "Genetic replication",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "GEN.stability",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-GEN-001",
+        "BM-GEN-002",
+        "BM-GEN-003",
+        "BM-GEN-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/MEM",
+      "sourceLabel": "Memory absorption",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "ABS.memory",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "BM-MEM-001",
+        "BM-MEM-002",
+        "BM-MEM-003",
+        "BM-MEM-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/SHP",
+      "sourceLabel": "Shapeshifting",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-SHP-001",
+        "BM-SHP-002",
+        "BM-SHP-003",
+        "BM-SHP-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/WPN",
+      "sourceLabel": "Biological weapons",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "COM.melee",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "BM-WPN-001",
+        "BM-WPN-002",
+        "BM-WPN-003",
+        "BM-WPN-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/ARM",
+      "sourceLabel": "Armor and shields",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "COM.guard",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-ARM-001",
+        "BM-ARM-002",
+        "BM-ARM-003",
+        "BM-ARM-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/REG",
+      "sourceLabel": "Regeneration",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-REG-001",
+        "BM-REG-002",
+        "BM-REG-003",
+        "BM-REG-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/PHY",
+      "sourceLabel": "Physical enhancement",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "BIO.strength",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-PHY-001",
+        "BM-PHY-002",
+        "BM-PHY-003",
+        "BM-PHY-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/TEN",
+      "sourceLabel": "Tendril manipulation",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-TEN-001",
+        "BM-TEN-002",
+        "BM-TEN-003",
+        "BM-TEN-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/SNS",
+      "sourceLabel": "Sensory evolution",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "SEN.trace",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "BM-SNS-001",
+        "BM-SNS-002",
+        "BM-SNS-003",
+        "BM-SNS-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/STL",
+      "sourceLabel": "Stealth and mimicry",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "MOV.stealth",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "BM-STL-001",
+        "BM-STL-002",
+        "BM-STL-003",
+        "BM-STL-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/VIR",
+      "sourceLabel": "Fictional symbiont evolution",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "SYM.bond",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-VIR-001",
+        "BM-VIR-002",
+        "BM-VIR-003",
+        "BM-VIR-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/CST",
+      "sourceLabel": "Biological constructs",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-CST-001",
+        "BM-CST-002",
+        "BM-CST-003",
+        "BM-CST-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/DST",
+      "sourceLabel": "Distributed biomass",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "BIO.mass",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-DST-001",
+        "BM-DST-002",
+        "BM-DST-003",
+        "BM-DST-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/COL",
+      "sourceLabel": "Colony integration",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "SYM.distributed",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-COL-001",
+        "BM-COL-002",
+        "BM-COL-003",
+        "BM-COL-004"
+      ]
+    },
+    {
+      "sourceBranch": "biomass/COS",
+      "sourceLabel": "Cosmic biomass evolution",
+      "sourcePath": "data/biomass/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "BM-COS-001",
+        "BM-COS-002",
+        "BM-COS-003",
+        "BM-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/ABS",
+      "sourceLabel": "Solar absorption",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "ENE.light",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-ABS-001",
+        "SO-ABS-002",
+        "SO-ABS-003",
+        "SO-ABS-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/THM",
+      "sourceLabel": "Thermal manipulation",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-THM-001",
+        "SO-THM-002",
+        "SO-THM-003",
+        "SO-THM-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/PRJ",
+      "sourceLabel": "Solar projectiles",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-PRJ-001",
+        "SO-PRJ-002",
+        "SO-PRJ-003",
+        "SO-PRJ-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/PLS",
+      "sourceLabel": "Plasma manipulation",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-PLS-001",
+        "SO-PLS-002",
+        "SO-PLS-003",
+        "SO-PLS-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/PHY",
+      "sourceLabel": "Physical enhancement",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "BIO.strength",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-PHY-001",
+        "SO-PHY-002",
+        "SO-PHY-003",
+        "SO-PHY-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/WPN",
+      "sourceLabel": "Solar weapons",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "COM.infuse",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-WPN-001",
+        "SO-WPN-002",
+        "SO-WPN-003",
+        "SO-WPN-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/DEF",
+      "sourceLabel": "Radiant defense",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "COM.guard",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-DEF-001",
+        "SO-DEF-002",
+        "SO-DEF-003",
+        "SO-DEF-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/STO",
+      "sourceLabel": "Energy storage",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-STO-001",
+        "SO-STO-002",
+        "SO-STO-003",
+        "SO-STO-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/ENV",
+      "sourceLabel": "Environmental adaptation",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-ENV-001",
+        "SO-ENV-002",
+        "SO-ENV-003",
+        "SO-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/REG",
+      "sourceLabel": "Solar regeneration",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "SO-REG-001",
+        "SO-REG-002",
+        "SO-REG-003",
+        "SO-REG-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/MOB",
+      "sourceLabel": "Solar mobility",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "MOV.aerial",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "SO-MOB-001",
+        "SO-MOB-002",
+        "SO-MOB-003",
+        "SO-MOB-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/ORG",
+      "sourceLabel": "Biological energy organs",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-ORG-001",
+        "SO-ORG-002",
+        "SO-ORG-003",
+        "SO-ORG-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/TRN",
+      "sourceLabel": "Transformation",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SO-TRN-001",
+        "SO-TRN-002",
+        "SO-TRN-003",
+        "SO-TRN-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/LIF",
+      "sourceLabel": "Vitality conversion",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "SO-LIF-001",
+        "SO-LIF-002",
+        "SO-LIF-003",
+        "SO-LIF-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/PSY",
+      "sourceLabel": "Psychological transformation",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "MND.emotion",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "SO-PSY-001",
+        "SO-PSY-002",
+        "SO-PSY-003",
+        "SO-PSY-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/STE",
+      "sourceLabel": "Stellar evolution",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SO-STE-001",
+        "SO-STE-002",
+        "SO-STE-003",
+        "SO-STE-004"
+      ]
+    },
+    {
+      "sourceBranch": "solar/COS",
+      "sourceLabel": "Cosmic energy manipulation",
+      "sourcePath": "data/solar/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SO-COS-001",
+        "SO-COS-002",
+        "SO-COS-003",
+        "SO-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/MOV",
+      "sourceLabel": "Movement speed",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "MOV.speed",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-MOV-001",
+        "VE-MOV-002",
+        "VE-MOV-003",
+        "VE-MOV-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/ACC",
+      "sourceLabel": "Acceleration and deceleration",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "MOV.speed",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "VE-ACC-001",
+        "VE-ACC-002",
+        "VE-ACC-003",
+        "VE-ACC-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/REA",
+      "sourceLabel": "Reaction speed",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "MOV.speed",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-REA-001",
+        "VE-REA-002",
+        "VE-REA-003",
+        "VE-REA-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/PER",
+      "sourceLabel": "Perception speed",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "SEN.predict",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-PER-001",
+        "VE-PER-002",
+        "VE-PER-003",
+        "VE-PER-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/COG",
+      "sourceLabel": "Cognitive acceleration",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "MND.cognition",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-COG-001",
+        "VE-COG-002",
+        "VE-COG-003",
+        "VE-COG-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/ABS",
+      "sourceLabel": "Kinetic absorption",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-ABS-001",
+        "VE-ABS-002",
+        "VE-ABS-003",
+        "VE-ABS-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/PRO",
+      "sourceLabel": "Kinetic projection",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-PRO-001",
+        "VE-PRO-002",
+        "VE-PRO-003",
+        "VE-PRO-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/TRN",
+      "sourceLabel": "Speed transfer",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "VE-TRN-001",
+        "VE-TRN-002",
+        "VE-TRN-003",
+        "VE-TRN-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/SUP",
+      "sourceLabel": "Speed suppression",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "VE-SUP-001",
+        "VE-SUP-002",
+        "VE-SUP-003",
+        "VE-SUP-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/VIB",
+      "sourceLabel": "Molecular vibration",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "SPA.phase",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-VIB-001",
+        "VE-VIB-002",
+        "VE-VIB-003",
+        "VE-VIB-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/PHA",
+      "sourceLabel": "Phasing",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "SPA.phase",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-PHA-001",
+        "VE-PHA-002",
+        "VE-PHA-003",
+        "VE-PHA-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/BIO",
+      "sourceLabel": "Biological acceleration",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "BIO.adapt",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-BIO-001",
+        "VE-BIO-002",
+        "VE-BIO-003",
+        "VE-BIO-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/REG",
+      "sourceLabel": "Accelerated regeneration",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-REG-001",
+        "VE-REG-002",
+        "VE-REG-003",
+        "VE-REG-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/NRG",
+      "sourceLabel": "Energy management",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-NRG-001",
+        "VE-NRG-002",
+        "VE-NRG-003",
+        "VE-NRG-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/DEF",
+      "sourceLabel": "Speed-based defenses",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "COM.guard",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-DEF-001",
+        "VE-DEF-002",
+        "VE-DEF-003",
+        "VE-DEF-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/ENV",
+      "sourceLabel": "Environmental adaptation",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 75,
+      "abilityIds": [
+        "VE-ENV-001",
+        "VE-ENV-002",
+        "VE-ENV-003",
+        "VE-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/TMP",
+      "sourceLabel": "Temporal manipulation",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "SPA.time",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "VE-TMP-001",
+        "VE-TMP-002",
+        "VE-TMP-003",
+        "VE-TMP-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/DIM",
+      "sourceLabel": "Dimensional traversal",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "SPA.portal",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "VE-DIM-001",
+        "VE-DIM-002",
+        "VE-DIM-003",
+        "VE-DIM-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/CON",
+      "sourceLabel": "Speed-based constructs",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "VE-CON-001",
+        "VE-CON-002",
+        "VE-CON-003",
+        "VE-CON-004"
+      ]
+    },
+    {
+      "sourceBranch": "velocity/COS",
+      "sourceLabel": "Cosmic velocity evolution",
+      "sourcePath": "data/velocity/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "VE-COS-001",
+        "VE-COS-002",
+        "VE-COS-003",
+        "VE-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/MAM",
+      "sourceLabel": "Mammalian transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-MAM-001",
+        "FM-MAM-002",
+        "FM-MAM-003",
+        "FM-MAM-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/AVI",
+      "sourceLabel": "Avian transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "FM-AVI-001",
+        "FM-AVI-002",
+        "FM-AVI-003",
+        "FM-AVI-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/AQU",
+      "sourceLabel": "Aquatic transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-AQU-001",
+        "FM-AQU-002",
+        "FM-AQU-003",
+        "FM-AQU-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/REP",
+      "sourceLabel": "Reptilian transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "FM-REP-001",
+        "FM-REP-002",
+        "FM-REP-003",
+        "FM-REP-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/AMP",
+      "sourceLabel": "Amphibian transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "FM-AMP-001",
+        "FM-AMP-002",
+        "FM-AMP-003",
+        "FM-AMP-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/INS",
+      "sourceLabel": "Insect transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-INS-001",
+        "FM-INS-002",
+        "FM-INS-003",
+        "FM-INS-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/INV",
+      "sourceLabel": "Other invertebrate transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "FM-INV-001",
+        "FM-INV-002",
+        "FM-INV-003",
+        "FM-INV-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/PRE",
+      "sourceLabel": "Prehistoric transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-PRE-001",
+        "FM-PRE-002",
+        "FM-PRE-003",
+        "FM-PRE-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/ALI",
+      "sourceLabel": "Extraterrestrial transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-ALI-001",
+        "FM-ALI-002",
+        "FM-ALI-003",
+        "FM-ALI-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/MYT",
+      "sourceLabel": "Mythical creature transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "FM-MYT-001",
+        "FM-MYT-002",
+        "FM-MYT-003",
+        "FM-MYT-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/PAR",
+      "sourceLabel": "Partial anatomical transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-PAR-001",
+        "FM-PAR-002",
+        "FM-PAR-003",
+        "FM-PAR-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/HYB",
+      "sourceLabel": "Hybrid synthesis",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.hybrid",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-HYB-001",
+        "FM-HYB-002",
+        "FM-HYB-003",
+        "FM-HYB-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/ARC",
+      "sourceLabel": "Genetic archive management",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.archive",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "FM-ARC-001",
+        "FM-ARC-002",
+        "FM-ARC-003",
+        "FM-ARC-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/SPD",
+      "sourceLabel": "Transformation speed",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.control",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "FM-SPD-001",
+        "FM-SPD-002",
+        "FM-SPD-003",
+        "FM-SPD-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/ENV",
+      "sourceLabel": "Environmental adaptation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "FM-ENV-001",
+        "FM-ENV-002",
+        "FM-ENV-003",
+        "FM-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/MASS",
+      "sourceLabel": "Biological mass management",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "BIO.mass",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "FM-MASS-001",
+        "FM-MASS-002",
+        "FM-MASS-003",
+        "FM-MASS-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/STB",
+      "sourceLabel": "Genetic stability",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.stability",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "FM-STB-001",
+        "FM-STB-002",
+        "FM-STB-003",
+        "FM-STB-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/CRE",
+      "sourceLabel": "Original species creation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.hybrid",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-CRE-001",
+        "FM-CRE-002",
+        "FM-CRE-003",
+        "FM-CRE-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/DIM",
+      "sourceLabel": "Dimensional transformation",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "FM-DIM-001",
+        "FM-DIM-002",
+        "FM-DIM-003",
+        "FM-DIM-004"
+      ]
+    },
+    {
+      "sourceBranch": "forms/COS",
+      "sourceLabel": "Cosmic biological evolution",
+      "sourcePath": "data/forms/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "FM-COS-001",
+        "FM-COS-002",
+        "FM-COS-003",
+        "FM-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/EMP",
+      "sourceLabel": "Empathic perception",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SEN.spirit",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-EMP-001",
+        "SP-EMP-002",
+        "SP-EMP-003",
+        "SP-EMP-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/ABS",
+      "sourceLabel": "Emotional absorption",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "ABS.acquire",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-ABS-001",
+        "SP-ABS-002",
+        "SP-ABS-003",
+        "SP-ABS-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/EMO",
+      "sourceLabel": "Emotional manipulation",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "MND.emotion",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-EMO-001",
+        "SP-EMO-002",
+        "SP-EMO-003",
+        "SP-EMO-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/HEA",
+      "sourceLabel": "Empathic healing",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.guard",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-HEA-001",
+        "SP-HEA-002",
+        "SP-HEA-003",
+        "SP-HEA-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/RES",
+      "sourceLabel": "Psychological resistance",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-RES-001",
+        "SP-RES-002",
+        "SP-RES-003",
+        "SP-RES-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/SEN",
+      "sourceLabel": "Soul perception",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SEN.spirit",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-SEN-001",
+        "SP-SEN-002",
+        "SP-SEN-003",
+        "SP-SEN-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/SOU",
+      "sourceLabel": "Soul manipulation",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.soul",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-SOU-001",
+        "SP-SOU-002",
+        "SP-SOU-003",
+        "SP-SOU-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/AST",
+      "sourceLabel": "Astral projection",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.astral",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-AST-001",
+        "SP-AST-002",
+        "SP-AST-003",
+        "SP-AST-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/AVA",
+      "sourceLabel": "Spiritual avatars",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.astral",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-AVA-001",
+        "SP-AVA-002",
+        "SP-AVA-003",
+        "SP-AVA-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/COM",
+      "sourceLabel": "Spiritual combat",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.soul",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-COM-001",
+        "SP-COM-002",
+        "SP-COM-003",
+        "SP-COM-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/TK",
+      "sourceLabel": "Telekinesis",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-TK-001",
+        "SP-TK-002",
+        "SP-TK-003",
+        "SP-TK-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/MAG",
+      "sourceLabel": "Dark magic",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.magic",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-MAG-001",
+        "SP-MAG-002",
+        "SP-MAG-003",
+        "SP-MAG-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/CON",
+      "sourceLabel": "Magical constructs",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-CON-001",
+        "SP-CON-002",
+        "SP-CON-003",
+        "SP-CON-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/PRO",
+      "sourceLabel": "Mystical protection",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.guard",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-PRO-001",
+        "SP-PRO-002",
+        "SP-PRO-003",
+        "SP-PRO-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/DEM",
+      "sourceLabel": "Demonic transformation",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-DEM-001",
+        "SP-DEM-002",
+        "SP-DEM-003",
+        "SP-DEM-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/PUR",
+      "sourceLabel": "Spiritual purification",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.guard",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-PUR-001",
+        "SP-PUR-002",
+        "SP-PUR-003",
+        "SP-PUR-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/COR",
+      "sourceLabel": "Corruption resistance",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.guard",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-COR-001",
+        "SP-COR-002",
+        "SP-COR-003",
+        "SP-COR-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/MEM",
+      "sourceLabel": "Consciousness preservation",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-MEM-001",
+        "SP-MEM-002",
+        "SP-MEM-003",
+        "SP-MEM-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/REP",
+      "sourceLabel": "Spiritual reproduction",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SP-REP-001",
+        "SP-REP-002",
+        "SP-REP-003",
+        "SP-REP-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/DIM",
+      "sourceLabel": "Dimensional manipulation",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPA.portal",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-DIM-001",
+        "SP-DIM-002",
+        "SP-DIM-003",
+        "SP-DIM-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/DOM",
+      "sourceLabel": "Spiritual domains",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "SPI.domain",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-DOM-001",
+        "SP-DOM-002",
+        "SP-DOM-003",
+        "SP-DOM-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/NET",
+      "sourceLabel": "Collective consciousness",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "MND.network",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SP-NET-001",
+        "SP-NET-002",
+        "SP-NET-003",
+        "SP-NET-004"
+      ]
+    },
+    {
+      "sourceBranch": "spiritual/COS",
+      "sourceLabel": "Cosmic spiritual evolution",
+      "sourcePath": "data/spiritual/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SP-COS-001",
+        "SP-COS-002",
+        "SP-COS-003",
+        "SP-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/RAD",
+      "sourceLabel": "Radiation absorption",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "ENE.light",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "ST-RAD-001",
+        "ST-RAD-002",
+        "ST-RAD-003",
+        "ST-RAD-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/UV",
+      "sourceLabel": "Ultraviolet conversion",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "ENE.light",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-UV-001",
+        "ST-UV-002",
+        "ST-UV-003",
+        "ST-UV-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/STO",
+      "sourceLabel": "Energy storage",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-STO-001",
+        "ST-STO-002",
+        "ST-STO-003",
+        "ST-STO-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/PRO",
+      "sourceLabel": "Energy projection",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "ST-PRO-001",
+        "ST-PRO-002",
+        "ST-PRO-003",
+        "ST-PRO-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/OPT",
+      "sourceLabel": "Optical projection",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "COM.range",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-OPT-001",
+        "ST-OPT-002",
+        "ST-OPT-003",
+        "ST-OPT-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/PHY",
+      "sourceLabel": "Physical enhancement",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "BIO.strength",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-PHY-001",
+        "ST-PHY-002",
+        "ST-PHY-003",
+        "ST-PHY-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/JET",
+      "sourceLabel": "Biological propulsion",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "MOV.aerial",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "ST-JET-001",
+        "ST-JET-002",
+        "ST-JET-003",
+        "ST-JET-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/FLT",
+      "sourceLabel": "Atmospheric flight",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "MOV.aerial",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-FLT-001",
+        "ST-FLT-002",
+        "ST-FLT-003",
+        "ST-FLT-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/AIR",
+      "sourceLabel": "Aerial combat",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "COM.melee",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-AIR-001",
+        "ST-AIR-002",
+        "ST-AIR-003",
+        "ST-AIR-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/VAC",
+      "sourceLabel": "Vacuum survival",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-VAC-001",
+        "ST-VAC-002",
+        "ST-VAC-003",
+        "ST-VAC-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/RES",
+      "sourceLabel": "Radiation resistance",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "SUR.resist",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-RES-001",
+        "ST-RES-002",
+        "ST-RES-003",
+        "ST-RES-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/THM",
+      "sourceLabel": "Thermal regulation",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-THM-001",
+        "ST-THM-002",
+        "ST-THM-003",
+        "ST-THM-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/EMO",
+      "sourceLabel": "Emotional empowerment",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "MND.emotion",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-EMO-001",
+        "ST-EMO-002",
+        "ST-EMO-003",
+        "ST-EMO-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/LAN",
+      "sourceLabel": "Language assimilation",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "ABS.memory",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-LAN-001",
+        "ST-LAN-002",
+        "ST-LAN-003",
+        "ST-LAN-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/COM",
+      "sourceLabel": "Interspecies communication",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "WOR.social",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "ST-COM-001",
+        "ST-COM-002",
+        "ST-COM-003",
+        "ST-COM-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/EXT",
+      "sourceLabel": "Extraterrestrial adaptation",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "ST-EXT-001",
+        "ST-EXT-002",
+        "ST-EXT-003",
+        "ST-EXT-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/MIG",
+      "sourceLabel": "Interplanetary migration",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "WOR.colony",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "ST-MIG-001",
+        "ST-MIG-002",
+        "ST-MIG-003",
+        "ST-MIG-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/STE",
+      "sourceLabel": "Stellar evolution",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "ST-STE-001",
+        "ST-STE-002",
+        "ST-STE-003",
+        "ST-STE-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/COS",
+      "sourceLabel": "Cosmic energy conversion",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "ST-COS-001",
+        "ST-COS-002",
+        "ST-COS-003",
+        "ST-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "stellar/INT",
+      "sourceLabel": "Interstellar traversal",
+      "sourcePath": "data/stellar/catalogue.json",
+      "primary": "COS.travel",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "ST-INT-001",
+        "ST-INT-002",
+        "ST-INT-003",
+        "ST-INT-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/FIR",
+      "sourceLabel": "Infernal flame generation",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-FIR-001",
+        "CV-FIR-002",
+        "CV-FIR-003",
+        "CV-FIR-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/MAN",
+      "sourceLabel": "Infernal flame manipulation",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-MAN-001",
+        "CV-MAN-002",
+        "CV-MAN-003",
+        "CV-MAN-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/BRN",
+      "sourceLabel": "Spiritual burning",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.soul",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-BRN-001",
+        "CV-BRN-002",
+        "CV-BRN-003",
+        "CV-BRN-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/SEN",
+      "sourceLabel": "Soul perception",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SEN.spirit",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "CV-SEN-001",
+        "CV-SEN-002",
+        "CV-SEN-003",
+        "CV-SEN-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/SOU",
+      "sourceLabel": "Soul manipulation",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.soul",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-SOU-001",
+        "CV-SOU-002",
+        "CV-SOU-003",
+        "CV-SOU-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/JUD",
+      "sourceLabel": "Supernatural judgment",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.soul",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-JUD-001",
+        "CV-JUD-002",
+        "CV-JUD-003",
+        "CV-JUD-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/TRK",
+      "sourceLabel": "Spiritual tracking",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SEN.spirit",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "CV-TRK-001",
+        "CV-TRK-002",
+        "CV-TRK-003",
+        "CV-TRK-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/REG",
+      "sourceLabel": "Supernatural regeneration",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "CV-REG-001",
+        "CV-REG-002",
+        "CV-REG-003",
+        "CV-REG-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/BND",
+      "sourceLabel": "Entity bonding",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.bond",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-BND-001",
+        "CV-BND-002",
+        "CV-BND-003",
+        "CV-BND-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/POS",
+      "sourceLabel": "Possession",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.bond",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-POS-001",
+        "CV-POS-002",
+        "CV-POS-003",
+        "CV-POS-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/NET",
+      "sourceLabel": "Shared consciousness",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "MND.network",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "CV-NET-001",
+        "CV-NET-002",
+        "CV-NET-003",
+        "CV-NET-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/FUS",
+      "sourceLabel": "Spiritual fusion",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.bond",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-FUS-001",
+        "CV-FUS-002",
+        "CV-FUS-003",
+        "CV-FUS-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/CTR",
+      "sourceLabel": "Supernatural contracts",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.bond",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-CTR-001",
+        "CV-CTR-002",
+        "CV-CTR-003",
+        "CV-CTR-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/WPN",
+      "sourceLabel": "Enchanted weapons",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "MAT.artifact",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-WPN-001",
+        "CV-WPN-002",
+        "CV-WPN-003",
+        "CV-WPN-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/CHN",
+      "sourceLabel": "Mystical chains",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "COM.melee",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "CV-CHN-001",
+        "CV-CHN-002",
+        "CV-CHN-003",
+        "CV-CHN-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/ARM",
+      "sourceLabel": "Enchanted armor",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "MAT.artifact",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "CV-ARM-001",
+        "CV-ARM-002",
+        "CV-ARM-003",
+        "CV-ARM-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/MNT",
+      "sourceLabel": "Supernatural mounts",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "MOV.transport",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-MNT-001",
+        "CV-MNT-002",
+        "CV-MNT-003",
+        "CV-MNT-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/VEH",
+      "sourceLabel": "Vehicle transformation",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "MOV.transport",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-VEH-001",
+        "CV-VEH-002",
+        "CV-VEH-003",
+        "CV-VEH-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/INF",
+      "sourceLabel": "Spiritual infrastructure",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "WOR.build",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-INF-001",
+        "CV-INF-002",
+        "CV-INF-003",
+        "CV-INF-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/DEM",
+      "sourceLabel": "Demonic transformation",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-DEM-001",
+        "CV-DEM-002",
+        "CV-DEM-003",
+        "CV-DEM-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/PUR",
+      "sourceLabel": "Exorcism and purification",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.guard",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "CV-PUR-001",
+        "CV-PUR-002",
+        "CV-PUR-003",
+        "CV-PUR-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/DIM",
+      "sourceLabel": "Dimensional traversal",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPA.portal",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-DIM-001",
+        "CV-DIM-002",
+        "CV-DIM-003",
+        "CV-DIM-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/DOM",
+      "sourceLabel": "Infernal domains",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "SPI.domain",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CV-DOM-001",
+        "CV-DOM-002",
+        "CV-DOM-003",
+        "CV-DOM-004"
+      ]
+    },
+    {
+      "sourceBranch": "covenant/COS",
+      "sourceLabel": "Cosmic infernal evolution",
+      "sourcePath": "data/covenant/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CV-COS-001",
+        "CV-COS-002",
+        "CV-COS-003",
+        "CV-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/BND",
+      "sourceLabel": "Biological bonding",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SYM.bond",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-BND-001",
+        "SY-BND-002",
+        "SY-BND-003",
+        "SY-BND-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/ENH",
+      "sourceLabel": "Host enhancement",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SYM.bond",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-ENH-001",
+        "SY-ENH-002",
+        "SY-ENH-003",
+        "SY-ENH-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/FIT",
+      "sourceLabel": "Host compatibility",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SYM.bond",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SY-FIT-001",
+        "SY-FIT-002",
+        "SY-FIT-003",
+        "SY-FIT-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/SHP",
+      "sourceLabel": "Biological shapeshifting",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SY-SHP-001",
+        "SY-SHP-002",
+        "SY-SHP-003",
+        "SY-SHP-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/WPN",
+      "sourceLabel": "Living weapons",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "COM.melee",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SY-WPN-001",
+        "SY-WPN-002",
+        "SY-WPN-003",
+        "SY-WPN-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/ARM",
+      "sourceLabel": "Biological armor",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "COM.guard",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-ARM-001",
+        "SY-ARM-002",
+        "SY-ARM-003",
+        "SY-ARM-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/TEN",
+      "sourceLabel": "Tendril manipulation",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-TEN-001",
+        "SY-TEN-002",
+        "SY-TEN-003",
+        "SY-TEN-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/WEB",
+      "sourceLabel": "Organic webbing",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SY-WEB-001",
+        "SY-WEB-002",
+        "SY-WEB-003",
+        "SY-WEB-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/CAM",
+      "sourceLabel": "Camouflage",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "MOV.stealth",
+      "defined": 4,
+      "plannedSlots": 100,
+      "abilityIds": [
+        "SY-CAM-001",
+        "SY-CAM-002",
+        "SY-CAM-003",
+        "SY-CAM-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/REG",
+      "sourceLabel": "Regeneration",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-REG-001",
+        "SY-REG-002",
+        "SY-REG-003",
+        "SY-REG-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/GEN",
+      "sourceLabel": "Genetic assimilation",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "ABS.assim",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SY-GEN-001",
+        "SY-GEN-002",
+        "SY-GEN-003",
+        "SY-GEN-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/MEM",
+      "sourceLabel": "Genetic memory",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "ABS.memory",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-MEM-001",
+        "SY-MEM-002",
+        "SY-MEM-003",
+        "SY-MEM-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/COG",
+      "sourceLabel": "Shared consciousness",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "MND.network",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-COG-001",
+        "SY-COG-002",
+        "SY-COG-003",
+        "SY-COG-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/HIV",
+      "sourceLabel": "Hive intelligence",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SYM.hive",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SY-HIV-001",
+        "SY-HIV-002",
+        "SY-HIV-003",
+        "SY-HIV-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/PER",
+      "sourceLabel": "Distributed perception",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SEN.predict",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-PER-001",
+        "SY-PER-002",
+        "SY-PER-003",
+        "SY-PER-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/REP",
+      "sourceLabel": "Symbiote reproduction",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-REP-001",
+        "SY-REP-002",
+        "SY-REP-003",
+        "SY-REP-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/LIN",
+      "sourceLabel": "Bloodline advancement",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-LIN-001",
+        "SY-LIN-002",
+        "SY-LIN-003",
+        "SY-LIN-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/MUL",
+      "sourceLabel": "Multi-host integration",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SYM.distributed",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-MUL-001",
+        "SY-MUL-002",
+        "SY-MUL-003",
+        "SY-MUL-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/MIX",
+      "sourceLabel": "Multi-symbiote integration",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SYM.distributed",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-MIX-001",
+        "SY-MIX-002",
+        "SY-MIX-003",
+        "SY-MIX-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/ENV",
+      "sourceLabel": "Environmental adaptation",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-ENV-001",
+        "SY-ENV-002",
+        "SY-ENV-003",
+        "SY-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/RES",
+      "sourceLabel": "Biological resistance",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "SUR.resist",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-RES-001",
+        "SY-RES-002",
+        "SY-RES-003",
+        "SY-RES-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/INF",
+      "sourceLabel": "Living infrastructure",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "WOR.build",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SY-INF-001",
+        "SY-INF-002",
+        "SY-INF-003",
+        "SY-INF-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/COL",
+      "sourceLabel": "Colony development",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "WOR.colony",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-COL-001",
+        "SY-COL-002",
+        "SY-COL-003",
+        "SY-COL-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/PLN",
+      "sourceLabel": "Planetary colonization",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "WOR.colony",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "SY-PLN-001",
+        "SY-PLN-002",
+        "SY-PLN-003",
+        "SY-PLN-004"
+      ]
+    },
+    {
+      "sourceBranch": "symbiosis/COS",
+      "sourceLabel": "Cosmic symbiotic evolution",
+      "sourcePath": "data/symbiosis/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SY-COS-001",
+        "SY-COS-002",
+        "SY-COS-003",
+        "SY-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/ABS",
+      "sourceLabel": "Gamma absorption",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-ABS-001",
+        "GA-ABS-002",
+        "GA-ABS-003",
+        "GA-ABS-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/CVT",
+      "sourceLabel": "Gamma conversion",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-CVT-001",
+        "GA-CVT-002",
+        "GA-CVT-003",
+        "GA-CVT-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/PRO",
+      "sourceLabel": "Gamma projection",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "ENE.shape",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-PRO-001",
+        "GA-PRO-002",
+        "GA-PRO-003",
+        "GA-PRO-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/EMO",
+      "sourceLabel": "Emotional empowerment",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "MND.emotion",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-EMO-001",
+        "GA-EMO-002",
+        "GA-EMO-003",
+        "GA-EMO-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/RAG",
+      "sourceLabel": "Rage transformation",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "GEN.form",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-RAG-001",
+        "GA-RAG-002",
+        "GA-RAG-003",
+        "GA-RAG-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/STR",
+      "sourceLabel": "Physical strength",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "BIO.strength",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-STR-001",
+        "GA-STR-002",
+        "GA-STR-003",
+        "GA-STR-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/MUS",
+      "sourceLabel": "Muscular evolution",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "BIO.strength",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-MUS-001",
+        "GA-MUS-002",
+        "GA-MUS-003",
+        "GA-MUS-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/SKL",
+      "sourceLabel": "Skeletal reinforcement",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "BIO.body",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-SKL-001",
+        "GA-SKL-002",
+        "GA-SKL-003",
+        "GA-SKL-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/DUR",
+      "sourceLabel": "Physical durability",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "BIO.strength",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-DUR-001",
+        "GA-DUR-002",
+        "GA-DUR-003",
+        "GA-DUR-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/REG",
+      "sourceLabel": "Cellular regeneration",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-REG-001",
+        "GA-REG-002",
+        "GA-REG-003",
+        "GA-REG-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/ORG",
+      "sourceLabel": "Organ reconstruction",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-ORG-001",
+        "GA-ORG-002",
+        "GA-ORG-003",
+        "GA-ORG-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/ADP",
+      "sourceLabel": "Stress adaptation",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "SUR.env",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-ADP-001",
+        "GA-ADP-002",
+        "GA-ADP-003",
+        "GA-ADP-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/ENV",
+      "sourceLabel": "Environmental resistance",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "SUR.resist",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-ENV-001",
+        "GA-ENV-002",
+        "GA-ENV-003",
+        "GA-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/SHK",
+      "sourceLabel": "Shockwave generation",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-SHK-001",
+        "GA-SHK-002",
+        "GA-SHK-003",
+        "GA-SHK-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/SEI",
+      "sourceLabel": "Seismic manipulation",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "ENE.kinetic",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-SEI-001",
+        "GA-SEI-002",
+        "GA-SEI-003",
+        "GA-SEI-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/MOV",
+      "sourceLabel": "Superhuman movement",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "MOV.speed",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-MOV-001",
+        "GA-MOV-002",
+        "GA-MOV-003",
+        "GA-MOV-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/GRW",
+      "sourceLabel": "Dynamic body growth",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "BIO.mass",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-GRW-001",
+        "GA-GRW-002",
+        "GA-GRW-003",
+        "GA-GRW-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/CON",
+      "sourceLabel": "Consciousness management",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-CON-001",
+        "GA-CON-002",
+        "GA-CON-003",
+        "GA-CON-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/CTL",
+      "sourceLabel": "Transformation control",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "GEN.control",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-CTL-001",
+        "GA-CTL-002",
+        "GA-CTL-003",
+        "GA-CTL-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/INT",
+      "sourceLabel": "Gamma intelligence",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "MND.cognition",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-INT-001",
+        "GA-INT-002",
+        "GA-INT-003",
+        "GA-INT-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/REP",
+      "sourceLabel": "Gamma reproduction",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-REP-001",
+        "GA-REP-002",
+        "GA-REP-003",
+        "GA-REP-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/LIN",
+      "sourceLabel": "Bloodline advancement",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-LIN-001",
+        "GA-LIN-002",
+        "GA-LIN-003",
+        "GA-LIN-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/SUR",
+      "sourceLabel": "Supernatural resurrection",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "SPI.guard",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "GA-SUR-001",
+        "GA-SUR-002",
+        "GA-SUR-003",
+        "GA-SUR-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/DST",
+      "sourceLabel": "Environmental destruction",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "WOR.ecology",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-DST-001",
+        "GA-DST-002",
+        "GA-DST-003",
+        "GA-DST-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/PLN",
+      "sourceLabel": "Planetary physical evolution",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "BIO.adapt",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-PLN-001",
+        "GA-PLN-002",
+        "GA-PLN-003",
+        "GA-PLN-004"
+      ]
+    },
+    {
+      "sourceBranch": "gamma/COS",
+      "sourceLabel": "Cosmic gamma evolution",
+      "sourcePath": "data/gamma/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "GA-COS-001",
+        "GA-COS-002",
+        "GA-COS-003",
+        "GA-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/ABS",
+      "sourceLabel": "Cosmic energy absorption",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-ABS-001",
+        "CX-ABS-002",
+        "CX-ABS-003",
+        "CX-ABS-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/CVT",
+      "sourceLabel": "Cosmic energy conversion",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-CVT-001",
+        "CX-CVT-002",
+        "CX-CVT-003",
+        "CX-CVT-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/PRO",
+      "sourceLabel": "Cosmic energy projection",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-PRO-001",
+        "CX-PRO-002",
+        "CX-PRO-003",
+        "CX-PRO-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/STO",
+      "sourceLabel": "Energy storage",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CX-STO-001",
+        "CX-STO-002",
+        "CX-STO-003",
+        "CX-STO-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/CON",
+      "sourceLabel": "Energy constructs",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-CON-001",
+        "CX-CON-002",
+        "CX-CON-003",
+        "CX-CON-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/MOL",
+      "sourceLabel": "Molecular manipulation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "MAT.material",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-MOL-001",
+        "CX-MOL-002",
+        "CX-MOL-003",
+        "CX-MOL-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/ATM",
+      "sourceLabel": "Atomic manipulation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "MAT.material",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-ATM-001",
+        "CX-ATM-002",
+        "CX-ATM-003",
+        "CX-ATM-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/SUB",
+      "sourceLabel": "Subatomic manipulation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "MAT.material",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-SUB-001",
+        "CX-SUB-002",
+        "CX-SUB-003",
+        "CX-SUB-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/TRN",
+      "sourceLabel": "Matter transmutation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "MAT.synthesis",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-TRN-001",
+        "CX-TRN-002",
+        "CX-TRN-003",
+        "CX-TRN-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/SYN",
+      "sourceLabel": "Matter synthesis",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "MAT.synthesis",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-SYN-001",
+        "CX-SYN-002",
+        "CX-SYN-003",
+        "CX-SYN-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/AWA",
+      "sourceLabel": "Cosmic awareness",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "SEN.field",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-AWA-001",
+        "CX-AWA-002",
+        "CX-AWA-003",
+        "CX-AWA-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/GRV",
+      "sourceLabel": "Gravitational manipulation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "SPA.gravity",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-GRV-001",
+        "CX-GRV-002",
+        "CX-GRV-003",
+        "CX-GRV-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/EMG",
+      "sourceLabel": "Electromagnetic manipulation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "ENE.electric",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-EMG-001",
+        "CX-EMG-002",
+        "CX-EMG-003",
+        "CX-EMG-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/SPC",
+      "sourceLabel": "Spatial manipulation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "SPA.space",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-SPC-001",
+        "CX-SPC-002",
+        "CX-SPC-003",
+        "CX-SPC-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/TMP",
+      "sourceLabel": "Temporal manipulation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "SPA.time",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-TMP-001",
+        "CX-TMP-002",
+        "CX-TMP-003",
+        "CX-TMP-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/DIM",
+      "sourceLabel": "Dimensional manipulation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "SPA.portal",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-DIM-001",
+        "CX-DIM-002",
+        "CX-DIM-003",
+        "CX-DIM-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/TRP",
+      "sourceLabel": "Cosmic transportation",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "COS.travel",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-TRP-001",
+        "CX-TRP-002",
+        "CX-TRP-003",
+        "CX-TRP-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/INT",
+      "sourceLabel": "Interstellar traversal",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "COS.travel",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-INT-001",
+        "CX-INT-002",
+        "CX-INT-003",
+        "CX-INT-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/REG",
+      "sourceLabel": "Cosmic regeneration",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-REG-001",
+        "CX-REG-002",
+        "CX-REG-003",
+        "CX-REG-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/RST",
+      "sourceLabel": "Planetary restoration",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "WOR.ecology",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-RST-001",
+        "CX-RST-002",
+        "CX-RST-003",
+        "CX-RST-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/TER",
+      "sourceLabel": "Terraforming",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "WOR.ecology",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-TER-001",
+        "CX-TER-002",
+        "CX-TER-003",
+        "CX-TER-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/EMP",
+      "sourceLabel": "Cosmic empowerment",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "COS.stellar",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "CX-EMP-001",
+        "CX-EMP-002",
+        "CX-EMP-003",
+        "CX-EMP-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/HRL",
+      "sourceLabel": "Herald development",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "WOR.command",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "CX-HRL-001",
+        "CX-HRL-002",
+        "CX-HRL-003",
+        "CX-HRL-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/INF",
+      "sourceLabel": "Cosmic infrastructure",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "WOR.build",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-INF-001",
+        "CX-INF-002",
+        "CX-INF-003",
+        "CX-INF-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/CIV",
+      "sourceLabel": "Galactic civilization",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "WOR.colony",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "CX-CIV-001",
+        "CX-CIV-002",
+        "CX-CIV-003",
+        "CX-CIV-004"
+      ]
+    },
+    {
+      "sourceBranch": "cosmic/COS",
+      "sourceLabel": "Primordial cosmic evolution",
+      "sourcePath": "data/cosmic/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "CX-COS-001",
+        "CX-COS-002",
+        "CX-COS-003",
+        "CX-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/EYE",
+      "sourceLabel": "Ocular evolution",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "SEN.optical",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "OC-EYE-001",
+        "OC-EYE-002",
+        "OC-EYE-003",
+        "OC-EYE-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/VIS",
+      "sourceLabel": "Visual perception",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "SEN.optical",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-VIS-001",
+        "OC-VIS-002",
+        "OC-VIS-003",
+        "OC-VIS-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/PRD",
+      "sourceLabel": "Movement prediction",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "SEN.predict",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-PRD-001",
+        "OC-PRD-002",
+        "OC-PRD-003",
+        "OC-PRD-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/ANA",
+      "sourceLabel": "Technique analysis",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "ABS.analysis",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-ANA-001",
+        "OC-ANA-002",
+        "OC-ANA-003",
+        "OC-ANA-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/REP",
+      "sourceLabel": "Technique replication",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "ABS.copy",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-REP-001",
+        "OC-REP-002",
+        "OC-REP-003",
+        "OC-REP-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/ILL",
+      "sourceLabel": "Sensory illusions",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "OC-ILL-001",
+        "OC-ILL-002",
+        "OC-ILL-003",
+        "OC-ILL-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/MEN",
+      "sourceLabel": "Mental manipulation",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "OC-MEN-001",
+        "OC-MEN-002",
+        "OC-MEN-003",
+        "OC-MEN-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/TMP",
+      "sourceLabel": "Subjective time",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-TMP-001",
+        "OC-TMP-002",
+        "OC-TMP-003",
+        "OC-TMP-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/MEM",
+      "sourceLabel": "Memory interaction",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-MEM-001",
+        "OC-MEM-002",
+        "OC-MEM-003",
+        "OC-MEM-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/PSY",
+      "sourceLabel": "Psychological warfare",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "MND.emotion",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-PSY-001",
+        "OC-PSY-002",
+        "OC-PSY-003",
+        "OC-PSY-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/FLM",
+      "sourceLabel": "Supernatural flames",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-FLM-001",
+        "OC-FLM-002",
+        "OC-FLM-003",
+        "OC-FLM-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/AVA",
+      "sourceLabel": "Energy avatars",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "OC-AVA-001",
+        "OC-AVA-002",
+        "OC-AVA-003",
+        "OC-AVA-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/CUS",
+      "sourceLabel": "Avatar customization",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-CUS-001",
+        "OC-CUS-002",
+        "OC-CUS-003",
+        "OC-CUS-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/WPN",
+      "sourceLabel": "Supernatural weapons",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "COM.infuse",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-WPN-001",
+        "OC-WPN-002",
+        "OC-WPN-003",
+        "OC-WPN-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/DEF",
+      "sourceLabel": "Adaptive defense",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "COM.guard",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-DEF-001",
+        "OC-DEF-002",
+        "OC-DEF-003",
+        "OC-DEF-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/SEA",
+      "sourceLabel": "Sealing techniques",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "COM.control",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "OC-SEA-001",
+        "OC-SEA-002",
+        "OC-SEA-003",
+        "OC-SEA-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/DIM",
+      "sourceLabel": "Dimensional containment",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "SPA.portal",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-DIM-001",
+        "OC-DIM-002",
+        "OC-DIM-003",
+        "OC-DIM-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/CLN",
+      "sourceLabel": "Clone manifestation",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-CLN-001",
+        "OC-CLN-002",
+        "OC-CLN-003",
+        "OC-CLN-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/STL",
+      "sourceLabel": "Stealth and concealment",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "MOV.stealth",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "OC-STL-001",
+        "OC-STL-002",
+        "OC-STL-003",
+        "OC-STL-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/SUM",
+      "sourceLabel": "Summoning",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "SPI.nec",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "OC-SUM-001",
+        "OC-SUM-002",
+        "OC-SUM-003",
+        "OC-SUM-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/CIR",
+      "sourceLabel": "Energy circulation",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-CIR-001",
+        "OC-CIR-002",
+        "OC-CIR-003",
+        "OC-CIR-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/REG",
+      "sourceLabel": "Ocular regeneration",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "BIO.repair",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "OC-REG-001",
+        "OC-REG-002",
+        "OC-REG-003",
+        "OC-REG-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/LIN",
+      "sourceLabel": "Hereditary ocular advancement",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-LIN-001",
+        "OC-LIN-002",
+        "OC-LIN-003",
+        "OC-LIN-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/RES",
+      "sourceLabel": "Illusion resistance",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "OC-RES-001",
+        "OC-RES-002",
+        "OC-RES-003",
+        "OC-RES-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/DOM",
+      "sourceLabel": "Collective mental domains",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "MND.network",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "OC-DOM-001",
+        "OC-DOM-002",
+        "OC-DOM-003",
+        "OC-DOM-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/COS",
+      "sourceLabel": "Cosmic ocular evolution",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "SEN.field",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "OC-COS-001",
+        "OC-COS-002",
+        "OC-COS-003",
+        "OC-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "ocular/PRI",
+      "sourceLabel": "Primordial perception",
+      "sourcePath": "data/ocular/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "OC-PRI-001",
+        "OC-PRI-002",
+        "OC-PRI-003",
+        "OC-PRI-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/SUB",
+      "sourceLabel": "Subconscious influence",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "MN-SUB-001",
+        "MN-SUB-002",
+        "MN-SUB-003",
+        "MN-SUB-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/INT",
+      "sourceLabel": "Intent manipulation",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-INT-001",
+        "MN-INT-002",
+        "MN-INT-003",
+        "MN-INT-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/CMD",
+      "sourceLabel": "Command implantation",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-CMD-001",
+        "MN-CMD-002",
+        "MN-CMD-003",
+        "MN-CMD-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/CND",
+      "sourceLabel": "Conditional activation",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "ABS.assim",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-CND-001",
+        "MN-CND-002",
+        "MN-CND-003",
+        "MN-CND-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/HID",
+      "sourceLabel": "Mental concealment",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-HID-001",
+        "MN-HID-002",
+        "MN-HID-003",
+        "MN-HID-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/MEM",
+      "sourceLabel": "Memory interaction",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.influence",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-MEM-001",
+        "MN-MEM-002",
+        "MN-MEM-003",
+        "MN-MEM-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/PER",
+      "sourceLabel": "Consciousness perception",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "SEN.spirit",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-PER-001",
+        "MN-PER-002",
+        "MN-PER-003",
+        "MN-PER-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/RES",
+      "sourceLabel": "Mental resistance",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-RES-001",
+        "MN-RES-002",
+        "MN-RES-003",
+        "MN-RES-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/IDN",
+      "sourceLabel": "Identity protection",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-IDN-001",
+        "MN-IDN-002",
+        "MN-IDN-003",
+        "MN-IDN-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/RST",
+      "sourceLabel": "Consciousness restoration",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-RST-001",
+        "MN-RST-002",
+        "MN-RST-003",
+        "MN-RST-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/LIB",
+      "sourceLabel": "Mental liberation",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-LIB-001",
+        "MN-LIB-002",
+        "MN-LIB-003",
+        "MN-LIB-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/EYE",
+      "sourceLabel": "Ocular evolution",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "SEN.optical",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-EYE-001",
+        "MN-EYE-002",
+        "MN-EYE-003",
+        "MN-EYE-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/PRD",
+      "sourceLabel": "Movement prediction",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "SEN.predict",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-PRD-001",
+        "MN-PRD-002",
+        "MN-PRD-003",
+        "MN-PRD-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/NEU",
+      "sourceLabel": "Neural acceleration",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.cognition",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-NEU-001",
+        "MN-NEU-002",
+        "MN-NEU-003",
+        "MN-NEU-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/BST",
+      "sourceLabel": "Burst movement",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MOV.speed",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-BST-001",
+        "MN-BST-002",
+        "MN-BST-003",
+        "MN-BST-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/FLK",
+      "sourceLabel": "Rapid repositioning",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MOV.speed",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-FLK-001",
+        "MN-FLK-002",
+        "MN-FLK-003",
+        "MN-FLK-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/ECH",
+      "sourceLabel": "Afterimage generation",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-ECH-001",
+        "MN-ECH-002",
+        "MN-ECH-003",
+        "MN-ECH-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/DEC",
+      "sourceLabel": "Sensory deception",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.illusion",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-DEC-001",
+        "MN-DEC-002",
+        "MN-DEC-003",
+        "MN-DEC-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/CLN",
+      "sourceLabel": "Clone manifestation",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-CLN-001",
+        "MN-CLN-002",
+        "MN-CLN-003",
+        "MN-CLN-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/STL",
+      "sourceLabel": "Stealth",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MOV.stealth",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-STL-001",
+        "MN-STL-002",
+        "MN-STL-003",
+        "MN-STL-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/AVA",
+      "sourceLabel": "Energy avatars",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-AVA-001",
+        "MN-AVA-002",
+        "MN-AVA-003",
+        "MN-AVA-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/WPN",
+      "sourceLabel": "Supernatural weapons",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "COM.infuse",
+      "defined": 4,
+      "plannedSlots": 150,
+      "abilityIds": [
+        "MN-WPN-001",
+        "MN-WPN-002",
+        "MN-WPN-003",
+        "MN-WPN-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/LIN",
+      "sourceLabel": "Hereditary advancement",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "MN-LIN-001",
+        "MN-LIN-002",
+        "MN-LIN-003",
+        "MN-LIN-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/HIV",
+      "sourceLabel": "Hive consciousness",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "SYM.hive",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-HIV-001",
+        "MN-HIV-002",
+        "MN-HIV-003",
+        "MN-HIV-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/DST",
+      "sourceLabel": "Distributed consciousness",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.network",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-DST-001",
+        "MN-DST-002",
+        "MN-DST-003",
+        "MN-DST-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/COS",
+      "sourceLabel": "Cosmic consciousness",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "MND.identity",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "MN-COS-001",
+        "MN-COS-002",
+        "MN-COS-003",
+        "MN-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "mind/PRI",
+      "sourceLabel": "Primordial consciousness",
+      "sourcePath": "data/mind/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "MN-PRI-001",
+        "MN-PRI-002",
+        "MN-PRI-003",
+        "MN-PRI-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/EYE",
+      "sourceLabel": "Ocular evolution",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SEN.optical",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-EYE-001",
+        "SX-EYE-002",
+        "SX-EYE-003",
+        "SX-EYE-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/PER",
+      "sourceLabel": "Spatial perception",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SEN.spatial",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-PER-001",
+        "SX-PER-002",
+        "SX-PER-003",
+        "SX-PER-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/EXC",
+      "sourceLabel": "Spatial exchange",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPA.space",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-EXC-001",
+        "SX-EXC-002",
+        "SX-EXC-003",
+        "SX-EXC-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/STB",
+      "sourceLabel": "Spatial stabilization",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPA.space",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-STB-001",
+        "SX-STB-002",
+        "SX-STB-003",
+        "SX-STB-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/POR",
+      "sourceLabel": "Portal generation",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPA.portal",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "SX-POR-001",
+        "SX-POR-002",
+        "SX-POR-003",
+        "SX-POR-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/NAV",
+      "sourceLabel": "Dimensional navigation",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPA.portal",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-NAV-001",
+        "SX-NAV-002",
+        "SX-NAV-003",
+        "SX-NAV-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/TRN",
+      "sourceLabel": "Dimensional transportation",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPA.portal",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-TRN-001",
+        "SX-TRN-002",
+        "SX-TRN-003",
+        "SX-TRN-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/GRV",
+      "sourceLabel": "Gravitational manipulation",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPA.gravity",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "SX-GRV-001",
+        "SX-GRV-002",
+        "SX-GRV-003",
+        "SX-GRV-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/CNT",
+      "sourceLabel": "Gravitational containment",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPA.gravity",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-CNT-001",
+        "SX-CNT-002",
+        "SX-CNT-003",
+        "SX-CNT-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/LGT",
+      "sourceLabel": "Lightning generation",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.electric",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-LGT-001",
+        "SX-LGT-002",
+        "SX-LGT-003",
+        "SX-LGT-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/SHP",
+      "sourceLabel": "Lightning shaping",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.electric",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-SHP-001",
+        "SX-SHP-002",
+        "SX-SHP-003",
+        "SX-SHP-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/FIR",
+      "sourceLabel": "Fire manipulation",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-FIR-001",
+        "SX-FIR-002",
+        "SX-FIR-003",
+        "SX-FIR-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/BLK",
+      "sourceLabel": "Persistent supernatural flame generation",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-BLK-001",
+        "SX-BLK-002",
+        "SX-BLK-003",
+        "SX-BLK-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/BLS",
+      "sourceLabel": "Persistent supernatural flame shaping",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.thermal",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-BLS-001",
+        "SX-BLS-002",
+        "SX-BLS-003",
+        "SX-BLS-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/SYN",
+      "sourceLabel": "Elemental synthesis",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.synth",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "SX-SYN-001",
+        "SX-SYN-002",
+        "SX-SYN-003",
+        "SX-SYN-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/WPN",
+      "sourceLabel": "Elemental weapons",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "COM.infuse",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-WPN-001",
+        "SX-WPN-002",
+        "SX-WPN-003",
+        "SX-WPN-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/ENV",
+      "sourceLabel": "Environmental energy",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-ENV-001",
+        "SX-ENV-002",
+        "SX-ENV-003",
+        "SX-ENV-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/ABS",
+      "sourceLabel": "Energy absorption",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.source",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-ABS-001",
+        "SX-ABS-002",
+        "SX-ABS-003",
+        "SX-ABS-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/RSV",
+      "sourceLabel": "Multiple energy reservoirs",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ENE.store",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-RSV-001",
+        "SX-RSV-002",
+        "SX-RSV-003",
+        "SX-RSV-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/AVA",
+      "sourceLabel": "External avatars",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "COM.construct",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-AVA-001",
+        "SX-AVA-002",
+        "SX-AVA-003",
+        "SX-AVA-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/FRN",
+      "sourceLabel": "Foreign power integration",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "ABS.assim",
+      "defined": 4,
+      "plannedSlots": 250,
+      "abilityIds": [
+        "SX-FRN-001",
+        "SX-FRN-002",
+        "SX-FRN-003",
+        "SX-FRN-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/CRS",
+      "sourceLabel": "Conditional curse transformations",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPI.magic",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-CRS-001",
+        "SX-CRS-002",
+        "SX-CRS-003",
+        "SX-CRS-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/RES",
+      "sourceLabel": "Foreign power resistance",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SUR.resist",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-RES-001",
+        "SX-RES-002",
+        "SX-RES-003",
+        "SX-RES-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/LIN",
+      "sourceLabel": "Hereditary advancement",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "GEN.inherit",
+      "defined": 4,
+      "plannedSlots": 200,
+      "abilityIds": [
+        "SX-LIN-001",
+        "SX-LIN-002",
+        "SX-LIN-003",
+        "SX-LIN-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/CIV",
+      "sourceLabel": "Dimensional civilizations",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "WOR.colony",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "SX-CIV-001",
+        "SX-CIV-002",
+        "SX-CIV-003",
+        "SX-CIV-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/COS",
+      "sourceLabel": "Cosmic spatial manipulation",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "SPA.space",
+      "defined": 4,
+      "plannedSlots": 300,
+      "abilityIds": [
+        "SX-COS-001",
+        "SX-COS-002",
+        "SX-COS-003",
+        "SX-COS-004"
+      ]
+    },
+    {
+      "sourceBranch": "spatial-elemental/PRI",
+      "sourceLabel": "Primordial evolution",
+      "sourcePath": "data/spatial-elemental/catalogue.json",
+      "primary": "COS.sovereign",
+      "defined": 4,
+      "plannedSlots": 350,
+      "abilityIds": [
+        "SX-PRI-001",
+        "SX-PRI-002",
+        "SX-PRI-003",
+        "SX-PRI-004"
+      ]
+    },
+    {
+      "sourceBranch": "core/NEC",
+      "sourceLabel": "Necromancy",
+      "sourcePath": "data/necromancy/nec.json",
+      "primary": "SPI.nec",
+      "defined": 40,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-NEC-001",
+        "ND-NEC-002",
+        "ND-NEC-003",
+        "ND-NEC-004",
+        "ND-NEC-005",
+        "ND-NEC-006",
+        "ND-NEC-007",
+        "ND-NEC-008",
+        "ND-NEC-009",
+        "ND-NEC-010",
+        "ND-NEC-011",
+        "ND-NEC-012",
+        "ND-NEC-013",
+        "ND-NEC-014",
+        "ND-NEC-015",
+        "ND-NEC-016",
+        "ND-NEC-017",
+        "ND-NEC-018",
+        "ND-NEC-019",
+        "ND-NEC-020",
+        "ND-NEC-021",
+        "ND-NEC-022",
+        "ND-NEC-023",
+        "ND-NEC-024",
+        "ND-NEC-025",
+        "ND-NEC-026",
+        "ND-NEC-027",
+        "ND-NEC-028",
+        "ND-NEC-029",
+        "ND-NEC-030",
+        "ND-NEC-031",
+        "ND-NEC-032",
+        "ND-NEC-033",
+        "ND-NEC-034",
+        "ND-NEC-035",
+        "ND-NEC-036",
+        "ND-NEC-037",
+        "ND-NEC-038",
+        "ND-NEC-039",
+        "ND-NEC-040"
+      ]
+    },
+    {
+      "sourceBranch": "core/SUM",
+      "sourceLabel": "Undead creation",
+      "sourcePath": "data/necromancy/sum.json",
+      "primary": "SPI.nec",
+      "defined": 40,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-SUM-001",
+        "ND-SUM-002",
+        "ND-SUM-003",
+        "ND-SUM-004",
+        "ND-SUM-005",
+        "ND-SUM-006",
+        "ND-SUM-007",
+        "ND-SUM-008",
+        "ND-SUM-009",
+        "ND-SUM-010",
+        "ND-SUM-011",
+        "ND-SUM-012",
+        "ND-SUM-013",
+        "ND-SUM-014",
+        "ND-SUM-015",
+        "ND-SUM-016",
+        "ND-SUM-017",
+        "ND-SUM-018",
+        "ND-SUM-019",
+        "ND-SUM-020",
+        "ND-SUM-021",
+        "ND-SUM-022",
+        "ND-SUM-023",
+        "ND-SUM-024",
+        "ND-SUM-025",
+        "ND-SUM-026",
+        "ND-SUM-027",
+        "ND-SUM-028",
+        "ND-SUM-029",
+        "ND-SUM-030",
+        "ND-SUM-031",
+        "ND-SUM-032",
+        "ND-SUM-033",
+        "ND-SUM-034",
+        "ND-SUM-035",
+        "ND-SUM-036",
+        "ND-SUM-037",
+        "ND-SUM-038",
+        "ND-SUM-039",
+        "ND-SUM-040"
+      ]
+    },
+    {
+      "sourceBranch": "core/EVO",
+      "sourceLabel": "Undead evolution",
+      "sourcePath": "data/necromancy/evo.json",
+      "primary": "SPI.nec",
+      "defined": 35,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-EVO-001",
+        "ND-EVO-002",
+        "ND-EVO-003",
+        "ND-EVO-004",
+        "ND-EVO-005",
+        "ND-EVO-006",
+        "ND-EVO-007",
+        "ND-EVO-008",
+        "ND-EVO-009",
+        "ND-EVO-010",
+        "ND-EVO-011",
+        "ND-EVO-012",
+        "ND-EVO-013",
+        "ND-EVO-014",
+        "ND-EVO-015",
+        "ND-EVO-016",
+        "ND-EVO-017",
+        "ND-EVO-018",
+        "ND-EVO-019",
+        "ND-EVO-020",
+        "ND-EVO-021",
+        "ND-EVO-022",
+        "ND-EVO-023",
+        "ND-EVO-024",
+        "ND-EVO-025",
+        "ND-EVO-026",
+        "ND-EVO-027",
+        "ND-EVO-028",
+        "ND-EVO-029",
+        "ND-EVO-030",
+        "ND-EVO-031",
+        "ND-EVO-032",
+        "ND-EVO-033",
+        "ND-EVO-034",
+        "ND-EVO-035"
+      ]
+    },
+    {
+      "sourceBranch": "core/SOL",
+      "sourceLabel": "Soul manipulation",
+      "sourcePath": "data/necromancy/sol.json",
+      "primary": "SPI.soul",
+      "defined": 35,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-SOL-001",
+        "ND-SOL-002",
+        "ND-SOL-003",
+        "ND-SOL-004",
+        "ND-SOL-005",
+        "ND-SOL-006",
+        "ND-SOL-007",
+        "ND-SOL-008",
+        "ND-SOL-009",
+        "ND-SOL-010",
+        "ND-SOL-011",
+        "ND-SOL-012",
+        "ND-SOL-013",
+        "ND-SOL-014",
+        "ND-SOL-015",
+        "ND-SOL-016",
+        "ND-SOL-017",
+        "ND-SOL-018",
+        "ND-SOL-019",
+        "ND-SOL-020",
+        "ND-SOL-021",
+        "ND-SOL-022",
+        "ND-SOL-023",
+        "ND-SOL-024",
+        "ND-SOL-025",
+        "ND-SOL-026",
+        "ND-SOL-027",
+        "ND-SOL-028",
+        "ND-SOL-029",
+        "ND-SOL-030",
+        "ND-SOL-031",
+        "ND-SOL-032",
+        "ND-SOL-033",
+        "ND-SOL-034",
+        "ND-SOL-035"
+      ]
+    },
+    {
+      "sourceBranch": "core/PSY",
+      "sourceLabel": "Psychic manipulation",
+      "sourcePath": "data/necromancy/psy.json",
+      "primary": "MND.influence",
+      "defined": 30,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-PSY-001",
+        "ND-PSY-002",
+        "ND-PSY-003",
+        "ND-PSY-004",
+        "ND-PSY-005",
+        "ND-PSY-006",
+        "ND-PSY-007",
+        "ND-PSY-008",
+        "ND-PSY-009",
+        "ND-PSY-010",
+        "ND-PSY-011",
+        "ND-PSY-012",
+        "ND-PSY-013",
+        "ND-PSY-014",
+        "ND-PSY-015",
+        "ND-PSY-016",
+        "ND-PSY-017",
+        "ND-PSY-018",
+        "ND-PSY-019",
+        "ND-PSY-020",
+        "ND-PSY-021",
+        "ND-PSY-022",
+        "ND-PSY-023",
+        "ND-PSY-024",
+        "ND-PSY-025",
+        "ND-PSY-026",
+        "ND-PSY-027",
+        "ND-PSY-028",
+        "ND-PSY-029",
+        "ND-PSY-030"
+      ]
+    },
+    {
+      "sourceBranch": "core/ARC",
+      "sourceLabel": "Arcane magic",
+      "sourcePath": "data/necromancy/arc.json",
+      "primary": "SPI.magic",
+      "defined": 40,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-ARC-001",
+        "ND-ARC-002",
+        "ND-ARC-003",
+        "ND-ARC-004",
+        "ND-ARC-005",
+        "ND-ARC-006",
+        "ND-ARC-007",
+        "ND-ARC-008",
+        "ND-ARC-009",
+        "ND-ARC-010",
+        "ND-ARC-011",
+        "ND-ARC-012",
+        "ND-ARC-013",
+        "ND-ARC-014",
+        "ND-ARC-015",
+        "ND-ARC-016",
+        "ND-ARC-017",
+        "ND-ARC-018",
+        "ND-ARC-019",
+        "ND-ARC-020",
+        "ND-ARC-021",
+        "ND-ARC-022",
+        "ND-ARC-023",
+        "ND-ARC-024",
+        "ND-ARC-025",
+        "ND-ARC-026",
+        "ND-ARC-027",
+        "ND-ARC-028",
+        "ND-ARC-029",
+        "ND-ARC-030",
+        "ND-ARC-031",
+        "ND-ARC-032",
+        "ND-ARC-033",
+        "ND-ARC-034",
+        "ND-ARC-035",
+        "ND-ARC-036",
+        "ND-ARC-037",
+        "ND-ARC-038",
+        "ND-ARC-039",
+        "ND-ARC-040"
+      ]
+    },
+    {
+      "sourceBranch": "core/CUR",
+      "sourceLabel": "Curses and corruption",
+      "sourcePath": "data/necromancy/cur.json",
+      "primary": "SPI.magic",
+      "defined": 30,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-CUR-001",
+        "ND-CUR-002",
+        "ND-CUR-003",
+        "ND-CUR-004",
+        "ND-CUR-005",
+        "ND-CUR-006",
+        "ND-CUR-007",
+        "ND-CUR-008",
+        "ND-CUR-009",
+        "ND-CUR-010",
+        "ND-CUR-011",
+        "ND-CUR-012",
+        "ND-CUR-013",
+        "ND-CUR-014",
+        "ND-CUR-015",
+        "ND-CUR-016",
+        "ND-CUR-017",
+        "ND-CUR-018",
+        "ND-CUR-019",
+        "ND-CUR-020",
+        "ND-CUR-021",
+        "ND-CUR-022",
+        "ND-CUR-023",
+        "ND-CUR-024",
+        "ND-CUR-025",
+        "ND-CUR-026",
+        "ND-CUR-027",
+        "ND-CUR-028",
+        "ND-CUR-029",
+        "ND-CUR-030"
+      ]
+    },
+    {
+      "sourceBranch": "core/ART",
+      "sourceLabel": "Artifact crafting",
+      "sourcePath": "data/necromancy/art.json",
+      "primary": "MAT.artifact",
+      "defined": 30,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-ART-001",
+        "ND-ART-002",
+        "ND-ART-003",
+        "ND-ART-004",
+        "ND-ART-005",
+        "ND-ART-006",
+        "ND-ART-007",
+        "ND-ART-008",
+        "ND-ART-009",
+        "ND-ART-010",
+        "ND-ART-011",
+        "ND-ART-012",
+        "ND-ART-013",
+        "ND-ART-014",
+        "ND-ART-015",
+        "ND-ART-016",
+        "ND-ART-017",
+        "ND-ART-018",
+        "ND-ART-019",
+        "ND-ART-020",
+        "ND-ART-021",
+        "ND-ART-022",
+        "ND-ART-023",
+        "ND-ART-024",
+        "ND-ART-025",
+        "ND-ART-026",
+        "ND-ART-027",
+        "ND-ART-028",
+        "ND-ART-029",
+        "ND-ART-030"
+      ]
+    },
+    {
+      "sourceBranch": "core/DIM",
+      "sourceLabel": "Dimensional manipulation",
+      "sourcePath": "data/necromancy/dim.json",
+      "primary": "SPA.portal",
+      "defined": 30,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-DIM-001",
+        "ND-DIM-002",
+        "ND-DIM-003",
+        "ND-DIM-004",
+        "ND-DIM-005",
+        "ND-DIM-006",
+        "ND-DIM-007",
+        "ND-DIM-008",
+        "ND-DIM-009",
+        "ND-DIM-010",
+        "ND-DIM-011",
+        "ND-DIM-012",
+        "ND-DIM-013",
+        "ND-DIM-014",
+        "ND-DIM-015",
+        "ND-DIM-016",
+        "ND-DIM-017",
+        "ND-DIM-018",
+        "ND-DIM-019",
+        "ND-DIM-020",
+        "ND-DIM-021",
+        "ND-DIM-022",
+        "ND-DIM-023",
+        "ND-DIM-024",
+        "ND-DIM-025",
+        "ND-DIM-026",
+        "ND-DIM-027",
+        "ND-DIM-028",
+        "ND-DIM-029",
+        "ND-DIM-030"
+      ]
+    },
+    {
+      "sourceBranch": "core/IMM",
+      "sourceLabel": "Immortality and regeneration",
+      "sourcePath": "data/necromancy/imm.json",
+      "primary": "BIO.repair",
+      "defined": 25,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-IMM-001",
+        "ND-IMM-002",
+        "ND-IMM-003",
+        "ND-IMM-004",
+        "ND-IMM-005",
+        "ND-IMM-006",
+        "ND-IMM-007",
+        "ND-IMM-008",
+        "ND-IMM-009",
+        "ND-IMM-010",
+        "ND-IMM-011",
+        "ND-IMM-012",
+        "ND-IMM-013",
+        "ND-IMM-014",
+        "ND-IMM-015",
+        "ND-IMM-016",
+        "ND-IMM-017",
+        "ND-IMM-018",
+        "ND-IMM-019",
+        "ND-IMM-020",
+        "ND-IMM-021",
+        "ND-IMM-022",
+        "ND-IMM-023",
+        "ND-IMM-024",
+        "ND-IMM-025"
+      ]
+    },
+    {
+      "sourceBranch": "core/DIV",
+      "sourceLabel": "Divine ascension",
+      "sourcePath": "data/necromancy/div.json",
+      "primary": "COS.reality",
+      "defined": 40,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-DIV-001",
+        "ND-DIV-002",
+        "ND-DIV-003",
+        "ND-DIV-004",
+        "ND-DIV-005",
+        "ND-DIV-006",
+        "ND-DIV-007",
+        "ND-DIV-008",
+        "ND-DIV-009",
+        "ND-DIV-010",
+        "ND-DIV-011",
+        "ND-DIV-012",
+        "ND-DIV-013",
+        "ND-DIV-014",
+        "ND-DIV-015",
+        "ND-DIV-016",
+        "ND-DIV-017",
+        "ND-DIV-018",
+        "ND-DIV-019",
+        "ND-DIV-020",
+        "ND-DIV-021",
+        "ND-DIV-022",
+        "ND-DIV-023",
+        "ND-DIV-024",
+        "ND-DIV-025",
+        "ND-DIV-026",
+        "ND-DIV-027",
+        "ND-DIV-028",
+        "ND-DIV-029",
+        "ND-DIV-030",
+        "ND-DIV-031",
+        "ND-DIV-032",
+        "ND-DIV-033",
+        "ND-DIV-034",
+        "ND-DIV-035",
+        "ND-DIV-036",
+        "ND-DIV-037",
+        "ND-DIV-038",
+        "ND-DIV-039",
+        "ND-DIV-040"
+      ]
+    },
+    {
+      "sourceBranch": "core/KNW",
+      "sourceLabel": "Forbidden knowledge",
+      "sourcePath": "data/necromancy/knw.json",
+      "primary": "ABS.memory",
+      "defined": 25,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-KNW-001",
+        "ND-KNW-002",
+        "ND-KNW-003",
+        "ND-KNW-004",
+        "ND-KNW-005",
+        "ND-KNW-006",
+        "ND-KNW-007",
+        "ND-KNW-008",
+        "ND-KNW-009",
+        "ND-KNW-010",
+        "ND-KNW-011",
+        "ND-KNW-012",
+        "ND-KNW-013",
+        "ND-KNW-014",
+        "ND-KNW-015",
+        "ND-KNW-016",
+        "ND-KNW-017",
+        "ND-KNW-018",
+        "ND-KNW-019",
+        "ND-KNW-020",
+        "ND-KNW-021",
+        "ND-KNW-022",
+        "ND-KNW-023",
+        "ND-KNW-024",
+        "ND-KNW-025"
+      ]
+    },
+    {
+      "sourceBranch": "core/CMD",
+      "sourceLabel": "Army command",
+      "sourcePath": "data/necromancy/cmd.json",
+      "primary": "WOR.command",
+      "defined": 25,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-CMD-001",
+        "ND-CMD-002",
+        "ND-CMD-003",
+        "ND-CMD-004",
+        "ND-CMD-005",
+        "ND-CMD-006",
+        "ND-CMD-007",
+        "ND-CMD-008",
+        "ND-CMD-009",
+        "ND-CMD-010",
+        "ND-CMD-011",
+        "ND-CMD-012",
+        "ND-CMD-013",
+        "ND-CMD-014",
+        "ND-CMD-015",
+        "ND-CMD-016",
+        "ND-CMD-017",
+        "ND-CMD-018",
+        "ND-CMD-019",
+        "ND-CMD-020",
+        "ND-CMD-021",
+        "ND-CMD-022",
+        "ND-CMD-023",
+        "ND-CMD-024",
+        "ND-CMD-025"
+      ]
+    },
+    {
+      "sourceBranch": "core/DOM",
+      "sourceLabel": "Dungeon and territory control",
+      "sourcePath": "data/necromancy/dom.json",
+      "primary": "WOR.command",
+      "defined": 35,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-DOM-001",
+        "ND-DOM-002",
+        "ND-DOM-003",
+        "ND-DOM-004",
+        "ND-DOM-005",
+        "ND-DOM-006",
+        "ND-DOM-007",
+        "ND-DOM-008",
+        "ND-DOM-009",
+        "ND-DOM-010",
+        "ND-DOM-011",
+        "ND-DOM-012",
+        "ND-DOM-013",
+        "ND-DOM-014",
+        "ND-DOM-015",
+        "ND-DOM-016",
+        "ND-DOM-017",
+        "ND-DOM-018",
+        "ND-DOM-019",
+        "ND-DOM-020",
+        "ND-DOM-021",
+        "ND-DOM-022",
+        "ND-DOM-023",
+        "ND-DOM-024",
+        "ND-DOM-025",
+        "ND-DOM-026",
+        "ND-DOM-027",
+        "ND-DOM-028",
+        "ND-DOM-029",
+        "ND-DOM-030",
+        "ND-DOM-031",
+        "ND-DOM-032",
+        "ND-DOM-033",
+        "ND-DOM-034",
+        "ND-DOM-035"
+      ]
+    },
+    {
+      "sourceBranch": "core/REAL",
+      "sourceLabel": "Reality manipulation",
+      "sourcePath": "data/necromancy/real.json",
+      "primary": "COS.reality",
+      "defined": 40,
+      "plannedSlots": null,
+      "abilityIds": [
+        "ND-REAL-001",
+        "ND-REAL-002",
+        "ND-REAL-003",
+        "ND-REAL-004",
+        "ND-REAL-005",
+        "ND-REAL-006",
+        "ND-REAL-007",
+        "ND-REAL-008",
+        "ND-REAL-009",
+        "ND-REAL-010",
+        "ND-REAL-011",
+        "ND-REAL-012",
+        "ND-REAL-013",
+        "ND-REAL-014",
+        "ND-REAL-015",
+        "ND-REAL-016",
+        "ND-REAL-017",
+        "ND-REAL-018",
+        "ND-REAL-019",
+        "ND-REAL-020",
+        "ND-REAL-021",
+        "ND-REAL-022",
+        "ND-REAL-023",
+        "ND-REAL-024",
+        "ND-REAL-025",
+        "ND-REAL-026",
+        "ND-REAL-027",
+        "ND-REAL-028",
+        "ND-REAL-029",
+        "ND-REAL-030",
+        "ND-REAL-031",
+        "ND-REAL-032",
+        "ND-REAL-033",
+        "ND-REAL-034",
+        "ND-REAL-035",
+        "ND-REAL-036",
+        "ND-REAL-037",
+        "ND-REAL-038",
+        "ND-REAL-039",
+        "ND-REAL-040"
+      ]
+    }
+  ]
+}
