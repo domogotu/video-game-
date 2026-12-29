@@ -309,3 +309,8 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Universal sensory vision and context-sensitive controls
 
 [Universal sensory vision and context controls](docs/UNIVERSAL_SENSORY_VISION_AND_CONTEXT_CONTROLS.md) is an owner-approved design requirement. Optical, thermal, trail-only chemical, vibration echoes, electrical signatures and spiritual signatures are distinct information channels rather than cosmetic filters. Spatial perception uses a sensed overhead/oblique tactical view, never omniscient map access. Energy presentation remains open for review. Primitive slime begins with chemical and vibration (no optical/thermal vision); NPCs obey the same evidence limits. R1 is dedicated to grab outside R2 wheel mode; R2+R1 cycles the next wheel. Context-dependent L2 focus/guard and R3 sensory/target/cast inputs retain the approved basic face-button layout. This is a locked design, not implemented gameplay.
+
+
+## Survival-first tutorial and permanent first home
+
+[Survival-first tutorial and home bases](docs/SURVIVAL_FIRST_TUTORIAL_AND_HOME_BASES.md) records an owner-supplied opening design: species-adaptive survival instruction within a temporary protected perimeter, ongoing exterior ecology, constructing and retaining a protected first home, action-based tutorial completion without buying all 30 foundation unlocks, then unrestricted exploration subject to real survival constraints. Additional homes may face organic discovery, occupation, and raids under the existing protected-PvP rules. Five total homes and ten-mile spacing are proposed, with pairwise interpretation pending confirmation. Design only; the separately described turn-based prototype is not integrated gameplay.
