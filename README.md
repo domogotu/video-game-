@@ -314,3 +314,8 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Survival-first tutorial and permanent first home
 
 [Survival-first tutorial and home bases](docs/SURVIVAL_FIRST_TUTORIAL_AND_HOME_BASES.md) records an owner-supplied opening design: species-adaptive survival instruction within a temporary protected perimeter, ongoing exterior ecology, constructing and retaining a protected first home, action-based tutorial completion without buying all 30 foundation unlocks, then unrestricted exploration subject to real survival constraints. Additional homes may face organic discovery, occupation, and raids under the existing protected-PvP rules. Five total homes and ten-mile spacing are proposed, with pairwise interpretation pending confirmation. Design only; the separately described turn-based prototype is not integrated gameplay.
+
+
+## Universal survival, metabolism and crafting
+
+[Universal survival, metabolism and crafting](docs/UNIVERSAL_SURVIVAL_METABOLISM_AND_CRAFTING.md) specifies the survival-first loop: species-compatible nourishment, hydration/moisture, stamina, energy, thermal condition, respiration, fatigue, wounds and biomass; gather, harvest, process, consume, craft, build, store, defend and recover. Player and autonomous NPC needs share evidence and resource rules. The original protected first home remains, while secondary homes use existing discovery and raid rules. Advanced organisms earn alternate sustainable metabolism, not automatic immunity. Design only; exact rates, offline rules and gameplay implementation remain open.
