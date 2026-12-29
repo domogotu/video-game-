@@ -6,8 +6,8 @@ Status: provisional detailed design; not gameplay implemented or tested. The mas
 |---|---:|---:|---:|
 | Nutrition, digestion and feeding | 4 | 4 | 3 |
 | Vitality, rest and reserves | 5 | 5 | 1 |
-| Environmental and stress adaptation | 32 | 0 | 1 |
-| Resistances, tolerance and weaknesses | 22 | 0 | 1 |
+| Environmental and stress adaptation | 36 | 0 | 1 |
+| Resistances, tolerance and weaknesses | 18 | 0 | 1 |
 | Gathering, harvesting and preservation | 0 | 0 | 4 |
 | Cooking, shelter and survival crafting | 0 | 0 | 3 |
 | Total | 63 | 9 | 13 |
