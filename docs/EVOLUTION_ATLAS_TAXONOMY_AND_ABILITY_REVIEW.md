@@ -170,3 +170,8 @@ Repository status is design only. No playable skill tree, actual stat balance or
 ## Survival first dossier pass complete
 
 [Progress tracker](EVOLUTION_ATLAS_SURVIVAL_REVIEW_PROGRESS.md): 63/63 existing Survival & Metabolism proposals have initial detailed dossiers, including [36 environmental adaptation records](../data/evolution-atlas/ability-reviews/survival-environmental-adaptation-v1.json) and [18 resistance records](../data/evolution-atlas/ability-reviews/survival-biological-resistance-v1.json). Total 252 milestone upgrade proposals for existing records and 52 for 13 unapproved foundation candidates (304 combined). Original canonical source IDs, fields and allocation counts remain unchanged. Design review only; intermediate ranks, unresolved gates, balance, duplicates and engine testing pending.
+
+
+## Anatomy and physical development — organs and structures
+
+[Anatomy review progress](EVOLUTION_ATLAS_ANATOMY_REVIEW_PROGRESS.md) records 33/151 existing anatomy proposals reviewed, with [33 anatomical organ and structure dossiers](../data/evolution-atlas/ability-reviews/anatomical-organs-structures-v1.json) and 132 proposed upgrades. Overall: 96/2,112 existing first-pass dossiers, 13 separate survival foundation candidates and 436 proposed milestones (384 existing, 52 candidate). No canonical count or expansion allocation changes. Design only; individual approval, missing functional gates, intermediate ranks and gameplay testing remain pending.
