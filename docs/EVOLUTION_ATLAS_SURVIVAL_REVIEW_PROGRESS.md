@@ -21,3 +21,8 @@ Existing details: 4 biomass consumption + 5 rest/dormancy + 36 environmental ada
 - [Biomass consumption detailed reviews](../data/evolution-atlas/ability-reviews/biomass-consumption-v1.json)
 
 Native abilities (feeding, physiological processes, rest) require compatible anatomy and actual resources, not skill-point purchases or a fixed new level requirement; learned crafting and harvesting require knowledge, materials and legitimate action. Candidate level 1 indicates possible tutorial eligibility where requirements are satisfied, not automatic grant to all organisms or a change to level-26+ advanced records. Every candidate has four proposed meaningful milestone upgrades at mastery 5,10,15,20; intermediate ranks are not individually defined. Existing first-home protection, actual NPC evidence and autonomy, protected PvP, eligible NPC-threat permanent defeat rule, and functional gate rules govern; no new survival permadeath or offline decay rule. Review all numeric thresholds/costs before integrating. Next focus: review the next master family, keeping the survival candidates and overlap decisions open for individual owner approval.
+
+
+## Shared gathering rule extension
+
+[Condition-based harvesting and elemental reactions](CONDITION_BASED_HARVESTING_AND_ELEMENTAL_REACTIONS.md) is an owner-directed cross-category requirement. Existing consumption dossiers and candidates must use actual damage-conditioned finite material/energy pools and separate genetic quality and XP ledger checks. Future anatomy, elemental, absorption and combat reviews must specify affected components and compatible reactions. No new abilities, mastery milestones or expansion slots counted; numeric yields and gameplay tests remain open.
