@@ -324,3 +324,8 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Master Evolution Atlas taxonomy and individual ability review
 
 [Master taxonomy and ability review](docs/EVOLUTION_ATLAS_TAXONOMY_AND_ABILITY_REVIEW.md) organizes all 474 existing source branches and 2,112 distinct proposals into 15 proposed master families and 84 subcategories. [Machine-readable crosswalk](data/evolution-atlas/branch-taxonomy-v1.json) retains every original branch, record ID and 58,365 expansion-slot allocation. Classification is provisional; no deletion, duplicate merger, level change or new count. All 2,112 recorded ability minima are >=26; early survival coverage needs individual records. [First review batch](data/evolution-atlas/ability-reviews/biomass-consumption-v1.json) details four existing biomass-consumption abilities and sixteen proposed upgrade milestones, without adding canonical abilities. The remaining individual reviews and playable implementation are pending.
+
+
+## Survival skill review — foundation and recovery pass
+
+[Survival review progress](docs/EVOLUTION_ATLAS_SURVIVAL_REVIEW_PROGRESS.md) tracks 9 of 63 existing Survival & Metabolism proposals with expanded dossiers, 13 separate foundational candidates and 88 proposed upgrade milestones (16 prior, 72 new). The candidate records are not canonical additions; the 2,112 count remains unchanged. Native actions are anatomy-dependent and learned foundation skills require valid practice/resources rather than mandatory purchase. Remaining 54 existing survival records need individual dossiers; gameplay tests and rates are pending.
