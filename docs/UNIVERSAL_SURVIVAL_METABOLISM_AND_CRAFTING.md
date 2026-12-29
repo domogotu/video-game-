@@ -73,3 +73,8 @@ Tutorial demonstrates movement, native senses, finding food/water/appropriate su
 8. Test balancing and accessibility (warnings, drain frequency, species needs, input responsiveness, preservation, environmental differences, authoritative persistence, protected PvP). Exact numeric rates and formulas remain provisional. No actual playable engine integration is claimed.
 
 No additional individually defined abilities or planning slots are counted from this shared design.
+
+
+## 9. Condition-based harvesting — owner-directed extension
+
+[Condition-based harvesting and elemental reactions](CONDITION_BASED_HARVESTING_AND_ELEMENTAL_REACTIONS.md) expands section 4: combat changes actual harvestable component stocks; ability and material compatibility determine damage, phase, residue, genetic viability, contamination and possible recovery. Harvesting/consumption grants eligible XP and remaining resources without duplication. Actual anatomical integrity, not health points alone, determines recoverable organs. The extension governs gathering, processing, preservation, NPC behavior and existing protection rules; no new canonical skill count or gameplay implementation claimed.
