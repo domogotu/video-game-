@@ -40,3 +40,8 @@ Dedicated collection role connects to Gatherer, Archivist, Researcher, Mutator, 
 - Whole ecosystem recovery requires sequential habitat and population support; no instant unlimited respawning or infinite farming loot.
 - Custodian loss, resource scarcity, inaccessible samples and destroyed archives can delay or prevent restoration; redundant copies preserve only those actually deposited.
 - Unauthorized player resources/identity remain protected, sample ledger is conserved, NPC roles respect real sensory knowledge and survival limits.
+
+
+## Galactic robotic ecological backbone — owner clarification
+
+[Galactic robotic ecological backbone](GALACTIC_ROBOTIC_ECOLOGICAL_BACKBONE.md) establishes a dedicated galaxy-wide robot species as a last-resort ecological safety net when native NPCs and restoration processes are absent or unable to recover. Its sole mission is habitat/world reconstruction, plant-life restoration and sustainable ecological population recovery, not recreation of individual NPCs or civilizations. Ordinary genetic custodians, NPC bloodline preservation, and local restoration guilds remain independent and unchanged; the robotic system supplements rather than replaces them. Robots prioritize plants, soil, water and ecological foundations, use actual archived resources and viable technology, and do not erase encounter history or guarantee instant respawns. Final species name, deployment density and balancing remain open. Design only; no additional canonical records or slots counted.
