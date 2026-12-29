@@ -15,3 +15,8 @@ At arrival: shelter/food/health first; then ecological assessment, nursery, repr
 
 ## Prototype and integration
 Standalone risk scoring and refuge ranking plus atomic transfer between two existing population prototype colonies. Transfer authorized via reproductive leader (or prior valid succession), viable accessible habitat, willing roster, caregiver for dependents, source and destination capacity, food and travel cost, no duplicate IDs or event replay. Settling into existing colony does not overwrite leadership. Preserve resident data and post-transfer resources, no new births or spawns. Simple same-species reproductive eligibility indicator is a preliminary check only, not genetic viability or recovery prediction. Real world integration requires authoritative global ID/tombstone ledger, route simulation, evidence freshness records, species-specific reproduction and viable propagule lifecycle, resource/care/health conditions, territorial records, persistent saves/transactions, ecological scheduler and cross-colony lineage history. Existing prototypes are not world-authoritative. Actual autonomous group recovery and scale testing remain outstanding.
+
+
+## Dedicated genetic conservation after loss
+
+[Genetic Custodian and Species Recovery](GENETIC_CUSTODIAN_AND_SPECIES_RECOVERY.md) supplements live bloodline evacuation with evidence-based specimen recovery and distributed archives before extinction. After loss, use actual viable retained materials and legitimate reproduction/reconstruction pathways; distinguish restored/derived lineages from individual resurrection. True extinction is possible if no viable recovery pathway remains. Existing NPC autonomy, terminal defeat and protected PvP remain. No new WORLD IDs counted.
