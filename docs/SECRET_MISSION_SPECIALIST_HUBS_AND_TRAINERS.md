@@ -39,7 +39,7 @@ Public mission: recover and evaluate structural material, demonstrate a reinforc
 - Material compatibility tests, modular reinforcement and body-scaling planning.
 - Frame redesign/upgrade, repair and verified load testing services.
 - Rare advanced composite supports unavailable as ordinary mined loot unless a legitimate equivalent process is independently developed.
-Secondary tags: BIO.body/strength/mass, MAT.material/synthesis, COM.defense. No free biomass, support without cost or universal durability. Hidden contribution: independent authorized production stock becomes chassis/frame components of the future vessel.
+Secondary tags: BIO.body, BIO.strength, BIO.mass, MAT.material, MAT.synthesis, COM.guard. No free biomass, support without cost or universal durability. Hidden contribution: independent authorized production stock becomes chassis/frame components of the future vessel.
 
 ### M4 — Adaptive Organs / Organ Evolution Sanctuary
 Public mission: discover a specialized biological habitat or research region containing organ-mutating organisms and a qualified organ researcher, obtain compatible organ evidence and demonstrate viable function. Unlock a permanent organ development clinic, tissue nursery and anatomy workshop. Example offerings:
@@ -68,7 +68,7 @@ Public mission: find a qualified consciousness/neural specialist, diagnose contr
 - Transformation control and compatible consciousness protection.
 - Learned memory organization, technique analysis and identity anchors where appropriate.
 - Machine/biological interfaces, cognitive load allocation and control feedback.
-No copying private memories, no forced player identity overwrite; advanced abilities remain gated. Secondary tags: MND.cognition/identity/network, SEN, BIO.adapt, ABS.analysis, MAT.machines. Hidden contribution: separately verified interface and observed compatible control patterns support the later Guide mind transfer into its own vessel only.
+No copying private memories, no forced player identity overwrite; advanced abilities remain gated. Secondary tags: MND.cognition, MND.identity, MND.network, SEN, BIO.adapt, ABS.analysis, MAT.machines. Hidden contribution: separately verified interface and observed compatible control patterns support the later Guide mind transfer into its own vessel only.
 
 ### M7 — Adaptive Combat Trials / Combat Master and Technique Arena
 Public mission: locate an exceptional combat instructor, practice with actual unlocked anatomy and abilities, and complete varied, fair challenges. Unlock permanent access to a trainer, technique vendor and replayable trial environment. Example lessons:
