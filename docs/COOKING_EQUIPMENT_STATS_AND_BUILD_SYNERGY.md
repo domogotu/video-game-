@@ -189,3 +189,8 @@ The following remain open until prototypes and playtests provide evidence:
 - accessibility defaults and advanced stat-detail presentation.
 
 Do not invent final numbers in the design documentation before they are tested.
+
+
+## Survival integration (2026-12-29)
+
+[Universal survival, metabolism and crafting](UNIVERSAL_SURVIVAL_METABOLISM_AND_CRAFTING.md) defines the species-aware baseline needs and resource loop. Nutrition/hydration and timed cooked-meal bonuses are distinct; feeding, digestion, harvesting, biological absorption, compatible energy conversion and crafting use real resource costs, and nonhuman organisms need their actual compatible sustenance. Stamina remains separate from energy and both obey anatomy, activity and condition. This extends, not replaces, the cooking/equipment rules; rates remain unbalanced and gameplay unimplemented.
