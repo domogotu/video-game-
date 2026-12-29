@@ -1,0 +1,162 @@
+# Evolution Atlas — master taxonomy and individual ability review
+
+Status: proposed master taxonomy / review workstream, 2026-12-29. The user requests comprehensive categorization and detailed explanations and upgrades. Preserve existing records; no ability merger, renaming, unlock adjustment or gameplay implementation is authorized by this classification alone.
+
+## Hierarchy and counts
+The single Evolution Atlas has five useful navigation layers: master family -> subcategory -> specialization (original source branch) -> individually defined ability -> individual upgrade/milestone. Prerequisite links may cross any family; the categories are a navigation and review system, not classes, mandatory tracks or hard progression caps. Ability development, character level, actual prerequisite mastery, source record minimum and evolution stage remain separate. The previous 1–20 ability-level range is a proposed first mastery band, not a claim of 20 individually specified upgrades or a permanent ceiling. Any extension beyond the band must be independently designed. Level gating remains provisional and must never replace functional prerequisites.
+
+| Family | Source branches | Defined records | Expansion planned slots |
+|---|---:|---:|---:|
+| Survival & metabolism | 18 | 63 | 1,905 |
+| Anatomy & physical development | 36 | 151 | 3,865 |
+| Absorption, research & learning | 31 | 100 | 2,650 |
+| Sensory perception & detection | 22 | 84 | 3,205 |
+| Locomotion & traversal | 20 | 76 | 2,305 |
+| Combat, defense & weapons | 39 | 135 | 4,720 |
+| Elemental & energy manipulation | 65 | 214 | 7,010 |
+| Matter, equipment & technology | 17 | 87 | 1,915 |
+| Mind, cognition & emotion | 58 | 226 | 7,770 |
+| Spiritual abilities & magic | 34 | 318 | 3,435 |
+| Space, time & gravity | 20 | 106 | 3,950 |
+| Genetics, forms & reproduction | 52 | 199 | 6,405 |
+| Symbiosis & distributed organisms | 10 | 37 | 1,390 |
+| World, infrastructure & civilization | 18 | 124 | 2,740 |
+| Cosmic, reality & ascension | 34 | 192 | 5,100 |
+| Total | 474 | 2112 | 58365 |
+
+[Machine-readable branch crosswalk](../data/evolution-atlas/branch-taxonomy-v1.json) maps all 474 source branches and 2,112 unique ability IDs to 15 families and 84 subcategories. Each source branch has one provisional primary classification; abilities inherit it provisionally until individual review. Cross-links/tagging may associate an ability with several mechanics without recounting it. Branch allocation totals include planning overlap and do not imply unique future abilities. 500 core records remain distinct from 1,612 expansion records; 58,365 expansion slots include those 1,612 records. 56,753 unfilled slots before deduplication. 527 source records have no named prerequisite; 1,585 have a named prerequisite, and all named prerequisite IDs resolve in the current catalogue snapshot. None of the 2,112 has a minimum character level of 1–25. This is a structured inventory gap, not proof that early survival design documentation is absent.
+
+## Taxonomy
+### Survival & metabolism
+- `SUR.feed` — Nutrition, digestion & feeding
+- `SUR.reserve` — Vitality, rest & reserves
+- `SUR.env` — Environmental & stress adaptation
+- `SUR.resist` — Resistances, tolerance & weaknesses
+- `SUR.gather` — Gathering, harvesting & preservation — **no directly mapped structured branch yet; design coverage gap**
+- `SUR.craft` — Cooking, shelter & survival crafting — **no directly mapped structured branch yet; design coverage gap**
+
+### Anatomy & physical development
+- `BIO.body` — Anatomical organs & structures
+- `BIO.strength` — Strength, density & physical enhancement
+- `BIO.repair` — Regeneration & reconstruction
+- `BIO.mass` — Biomass, growth & distribution
+- `BIO.adapt` — Specialized adaptive tissues
+
+### Absorption, research & learning
+- `ABS.acquire` — Consumption, absorption & transfer
+- `ABS.assim` — Assimilation, integration & compatibility
+- `ABS.copy` — Technique and power replication
+- `ABS.memory` — Memory & knowledge acquisition
+- `ABS.analysis` — Analysis, research & synthesis
+
+### Sensory perception & detection
+- `SEN.optical` — Optical, ocular & specialized receptors
+- `SEN.trace` — Chemical, thermal, vibration & tracking
+- `SEN.field` — Electrical, energy & cosmic sensing
+- `SEN.predict` — Prediction, perception speed & verification
+- `SEN.spirit` — Spiritual & empathic sensing
+- `SEN.spatial` — Spatial perception & mapping
+
+### Locomotion & traversal
+- `MOV.ground` — Ground movement, sprinting & parkour — **no directly mapped structured branch yet; design coverage gap**
+- `MOV.aerial` — Flight & propulsion
+- `MOV.water` — Swimming, diving & aquatic movement — **no directly mapped structured branch yet; design coverage gap**
+- `MOV.subsurface` — Burrowing, adhesion & climbing — **no directly mapped structured branch yet; design coverage gap**
+- `MOV.speed` — Speed, acceleration & reaction
+- `MOV.stealth` — Stealth, concealment & camouflage
+- `MOV.transport` — Mounts, vessels & transportation
+
+### Combat, defense & weapons
+- `COM.melee` — Physical combat, techniques & natural weapons
+- `COM.range` — Ranged attacks & projectile mastery
+- `COM.guard` — Armor, shields & countermeasures
+- `COM.infuse` — Weapon and attack imbuement
+- `COM.construct` — Combat constructs, clones & avatars
+- `COM.control` — Restraint, containment & suppression
+
+### Elemental & energy manipulation
+- `ENE.source` — Energy absorption, conversion & generation
+- `ENE.store` — Energy storage, circulation & stabilization
+- `ENE.shape` — Energy shaping, projection & guidance
+- `ENE.thermal` — Fire, heat, cold & plasma
+- `ENE.electric` — Electricity, magnetism & electromagnetism
+- `ENE.kinetic` — Kinetic energy, motion & force
+- `ENE.light` — Light, solar & radiation
+- `ENE.nature` — Water, air, earth & biological elements — **no directly mapped structured branch yet; design coverage gap**
+- `ENE.synth` — Elemental or energy synthesis
+
+### Matter, equipment & technology
+- `MAT.material` — Matter, molecular & atomic manipulation
+- `MAT.synthesis` — Material synthesis, transmutation & stabilization
+- `MAT.artifact` — Equipment, artifacts & enchantments
+- `MAT.machines` — Mechanisms, automation & mechanical integration
+
+### Mind, cognition & emotion
+- `MND.cognition` — Intelligence, cognition & processing
+- `MND.emotion` — Emotion, fear & empowerment
+- `MND.influence` — Mental influence, intent & manipulation
+- `MND.illusion` — Illusion, deception & subjective experience
+- `MND.identity` — Identity, consciousness & protection
+- `MND.network` — Mental communication & distributed cognition
+
+### Spiritual abilities & magic
+- `SPI.soul` — Soul, life-force & spiritual interaction
+- `SPI.astral` — Astral projection & spiritual manifestations
+- `SPI.magic` — Arcane magic, ritual & curses
+- `SPI.nec` — Necromancy, undead & summoning
+- `SPI.guard` — Spiritual protection, purification & recovery
+- `SPI.bond` — Spiritual bonding, contracts & possession
+- `SPI.domain` — Spiritual domains & sealing
+
+### Space, time & gravity
+- `SPA.space` — Spatial exchange, anchoring & manipulation
+- `SPA.portal` — Portals & dimensional traversal
+- `SPA.gravity` — Gravity, containment & inertia
+- `SPA.time` — Temporal manipulation & protection
+- `SPA.phase` — Vibration, phasing & intangible movement
+
+### Genetics, forms & reproduction
+- `GEN.archive` — Genetic analysis, archive & identification
+- `GEN.form` — Full and partial species transformation
+- `GEN.hybrid` — Hybrid synthesis & species creation
+- `GEN.stability` — Genetic repair, stability & engineering
+- `GEN.inherit` — Reproduction, inheritance & bloodlines
+- `GEN.control` — Transformation speed, control & stability
+
+### Symbiosis & distributed organisms
+- `SYM.bond` — Biological bonding, host support & compatibility
+- `SYM.hive` — Hive networks, shared identity & autonomy
+- `SYM.distributed` — Multi-host, distributed organisms & colonies
+
+### World, infrastructure & civilization
+- `WOR.build` — Building, infrastructure & engineering
+- `WOR.ecology` — Ecological interaction, restoration & terraforming
+- `WOR.colony` — Colonization, civilization & migration
+- `WOR.command` — Military command, territory & heralds
+- `WOR.social` — Communication, diplomacy & cooperation
+
+### Cosmic, reality & ascension
+- `COS.stellar` — Stellar & cosmic metabolism and power
+- `COS.travel` — Interstellar and cosmic traversal
+- `COS.reality` — Reality, existence & divine ascension
+- `COS.sovereign` — Advanced synthesis & sovereignty
+
+## Survival-first review order and gap closure
+Start with playable early survival capabilities, native perception, feeding/hydration, movement (crawl, hop, run, climb, swim where compatible), grabbing/harvesting, simple crafting, shelter, rest, basic combat/defense and recovery. Build the actual first-home tutorial before using advanced combat as the progression baseline. A native capability is available only if the creature has the actual compatible organ or mechanism; no arbitrary tutorial skill-point purchases for actions it can already perform. Native abilities, learned techniques, earned passive upgrades and research discoveries are distinct. Current recorded minimum levels begin at 26; retain source levels until a separate early-game record and gate review, not an automatic blanket decrease. Close explicitly empty subcategories (gathering/harvesting/preservation, cooking/shelter survival crafting, ground locomotion, swimming/diving, adhesion/burrowing/climbing, and natural elements) with individual records as we review rather than count fictional placeholders as completed. Existing conceptual abilities may have relevant secondary tags and must be consolidated before new entries.
+
+## Individual ability dossier contract
+Every ability must have one canonical ID and retain source provenance. Rename only with alias history. Clear player-readable summary and technical gameplay definition, type (native action, active, passive, transformation, construct, upgrade, mastery, etc.), family/subcategory, exact prerequisite ability/organ/knowledge/mastery/evidence, unlock process (alternatives where valid), level/stage/world gates, target and delivery/control input, effect calculation, units, range/area, startup/active/recovery/cooldown, cost and upkeep, compatible anatomy, interactions/imbuement, environmental dependence, limits/counters, failure handling and telegraph, PvE/NPC behavior, multiplayer eligibility, inheritance, upgrade options including their before/after mechanical changes, prerequisites/costs/trade-offs and specific acceptance tests. Keep missing fields explicitly pending; generic "increase power" or repeated percentage copies are not complete upgrades. Numeric values from source records are illustrative pending simulation/balance. Avoid forcing every passive trait into a combat wheel. No unauthorized permanent PvP control/asset loss, automatic omnipotence, unearned resurrection, or NPC favoritism.
+
+## Upgrade model
+Distinguish a separate linked ability (new ID and mechanic) from an upgrade of the same ID. A mastery improvement may improve efficiency, reliability, precision, duration or speed, but a branch upgrade must clearly specify what changes, how it is acquired, and what limitation remains. Specializations may be mutually exclusive where incompatible; declare tradeoffs. Do not let generic mastery bypass anatomy, knowledge, resource conservation, environment or functional prerequisites. Display before/after and status. Track detailed dossier count separately from existing defined-record and planning-slot counts. Do not call a milestone or upgrade implemented until tested in the actual engine.
+
+## Review workflow
+1. Locate canonical source and existing prerequisite/related records, preserving fields and IDs.
+2. Assign primary category, secondary tags, and explicit overlap candidates; flag category ambiguity for individual review.
+3. Fill dossier and all chosen upgrades with meaningful semantics, units and prerequisites; mark unresolved numbers rather than inventing final balance.
+4. Validate references, compatibility, acquisition and counters; peer/review user feedback and test future runtime.
+5. Only after approval, merge genuine duplicates (maintain aliases), create missing foundation abilities or adjust level gates. Never delete original branch allocation history.
+
+First review batch: [Biomass consumption — four individual ability dossiers](../data/evolution-atlas/ability-reviews/biomass-consumption-v1.json). These are enhanced provisional design records linked to existing IDs, not new counted abilities. The rest of the catalogue remains pending individual detailed upgrade review.
+
+Repository status is design only. No playable skill tree, actual stat balance or upgrade runtime execution has been verified.
