@@ -340,3 +340,8 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 ## Damage-dependent harvesting and consumption
 
 [Condition-based harvesting and elemental reactions](docs/CONDITION_BASED_HARVESTING_AND_ELEMENTAL_REACTIONS.md) records the owner's requirement that defeated-organism consumption yields experience, genetic information and resources according to actual component condition, damage types, anatomical properties, phase transitions, environmental decay and compatibility. Preserve finite resource ledgers, non-duplicated XP, legitimate ability acquisition and existing protected-PvP rules. Apply this rule across all ability dossiers. No new canonical abilities or slots; design only.
+
+
+## Genetic custodians and species recovery
+
+[Genetic Custodian and Species Recovery](docs/GENETIC_CUSTODIAN_AND_SPECIES_RECOVERY.md) records the owner's dedicated NPC conservation requirement: proactively gather permissible viable samples from battle aftermath and living sources, detect declining lineages through evidence, preserve genetic data/material under real storage constraints, and support compatible repopulation and ecosystem recovery. Rare species/subspecies remain distinct. New offspring are not resurrected original individuals; true extinction remains possible if no legitimate reconstruction path survives. Existing 50-world-system and ability counts remain unchanged; proposed working role/species names and balance values remain open. Design only.
