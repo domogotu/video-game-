@@ -23,9 +23,9 @@ Inspirational reference points include Dragon Ball Z: Kakarot, Borderlands 4, Ma
 
 ### Character levels and stages
 
-Normal character level cap: **1–1050**. Character level is separate from evolutionary path, ability level, and mastery. Completing the main story unlocks NG+ immediately; players do not need to reach level 1050 first.
+Conventional character levels and the historical 1–1050 cap are superseded as power progression rules. Actual attributes, ability investment, functional prerequisites, mastery and resources determine capability. Completing the main story unlocks NG+ independently.
 
-Proposed level bands (the XP curve and thresholds remain to be balanced):
+Historical stage labels (former numerical bands, retained for reference only; not progression gates):
 - **1–25:** Cellular Survival
 - **26–100:** Primitive Creature
 - **101–200:** Apex Organism
@@ -36,11 +36,11 @@ Proposed level bands (the XP curve and thresholds remain to be balanced):
 - **801–950:** Cosmic Entity
 - **951–1050:** Transcendent Being
 
-The bands are a design proposal, not a finalized experience curve. Reaching level 1050 does not automatically master every ability or unlock every mutation.
+The former level bands are historical context, not required progression or an ability gate.
 
 ### New Game Plus
 
-NG+ becomes available on main-story completion. It restarts the main story/world progression while retaining the character’s earned powers and evolution. It should add meaningful enemy behaviors, boss variants, new discoveries, alternate story decisions, new mechanics, and further mastery—not merely inflate health and damage. Exact inventory/equipment carryover and post-1050 progression remain open design decisions. A proposed approach keeps the normal level cap and adds mastery/evolution milestones and NG+-exclusive content.
+NG+ becomes available on main-story completion. It restarts the main story/world progression while retaining the character’s earned powers and evolution. It should add meaningful enemy behaviors, boss variants, new discoveries, alternate story decisions, new mechanics, and further mastery—not merely inflate health and damage. Exact inventory/equipment carryover remains open. Mastery/evolution milestones and NG+-exclusive content may remain, with no fixed character-level cap.
 
 ## 3. The Evolution Atlas
 
@@ -71,7 +71,7 @@ Progress is separated into:
 3. **Mastery:** grows through effective use, timing, and application.
 4. **Fusion rank:** develops combined techniques.
 
-A level-1050 character can possess many abilities at different levels and mastery. Ability progression is inspired by the idea of individually developing moves, while combat aims for free-flow action with aerial movement, weapons, melee, ranged powers, dodges, blocks, counters, mobility, summons, gadgets, transformations, ultimates, and fusions.
+An advanced organism can possess many abilities at different levels and mastery. Ability progression is inspired by the idea of individually developing moves, while combat aims for free-flow action with aerial movement, weapons, melee, ranged powers, dodges, blocks, counters, mobility, summons, gadgets, transformations, ultimates, and fusions.
 
 ### Input and combo model
 
@@ -565,9 +565,9 @@ A persistent universe targeting very large populations is an aspiration, not a p
 ## 19. Open decisions / unresolved specifications
 
 Do not silently treat these as settled:
-- Exact XP curve, level thresholds, and balance for 1–1050
+- Exact relevant practice, stat development, and ability investment economy
 - Inventory/equipment carryover in NG+
-- Post-1050 progression beyond proposed mastery/evolution milestones
+- Long-term progression balance across mastery/evolution milestones
 - Exact Vault persistence model: account archive vs. physical world Vault risk
 - Death-loss rules for carried resources, unbanked discoveries, and equipped anatomy
 - Boss respawn/recovery rules and precise planet-completion criteria per world
@@ -1168,7 +1168,7 @@ Lethal Absorption uses a layered character-development model: core attributes, t
 
 Stamina is a meaningful, levelable resource for sustained exertion such as sprinting, repeated dodges, climbing, swimming, selected physical techniques, and other explicitly costed actions. Health, stamina, energy/power reserve, optional focus/control, recovery, strength, defense, mobility, mastery, and temporary condition must have distinct player-facing purposes. Different body plans can spend and recover resources differently. Strong actions require readable costs and limits; high progression may transform resource use but must preserve meaningful choices, telegraphs, and counterplay.
 
-Cooking provides prepared, time-limited meal effects such as health or stamina support, energy control, resistance, recovery, or activity-specific benefits. Recipes and cooking mastery can persist, while meal effects follow explicit duration and stacking rules. Food preparation is distinct from biological absorption and permanent evolution: eating a meal must not silently grant a full species or complete ability. Nutrition should enhance preparation rather than become constant busywork. Sapient species are not ordinary ingredients or interchangeable loot.
+Cooking provides prepared, time-limited meal effects and designated compatible nutrition can grant lasting stats after viable integration; temporary effects include such as health or stamina support, energy control, resistance, recovery, or activity-specific benefits. Recipes and cooking mastery can persist, while meal effects follow explicit duration and stacking rules. Food preparation is distinct from biological absorption and permanent evolution: eating a meal must not silently grant a full species or complete ability. Nutrition should enhance preparation rather than become constant busywork. Sapient species are not ordinary ingredients or interchangeable loot.
 
 Equipment provides clear stats, protection, trade-offs, specialized effects, and optional set bonuses. Heavy protection may affect mobility or stamina; light equipment may favor evasion; specialized gear may improve energy control while sacrificing another benefit. Equipment must respect anatomy and body-plan compatibility, including non-humanoid forms. Adaptive equipment may be introduced later, but natural anatomy, powers, and worn gear remain distinct systems. Gear appearance should be separable from stats where feasible.
 
@@ -1208,7 +1208,7 @@ Design status only: no ultimate or secret-skill logic is claimed implemented or 
 
 ## Cross-linked necromancy-to-divinity specialization
 
-See [Residue Sovereignty](NECROMANCY_TO_DIVINITY_SPECIALIZATION.md) and [500-ability catalogue](../data/necromancy/index.json), a proposed optional specialization spanning residue research, construct engineering and command, spatial magic, territory stewardship and conditional ascension. It neither replaces existing secret routes nor overrides the governing rules. Catalogue values are prototype assumptions, not tested gameplay. Learned magic and fabricated constructs are not automatically heritable; living hybridization uses the existing compatibility framework. The three-planet gate, Living Ship, level cap, protected PvP and irreversible eligible NPC permanent defeat remain unchanged.
+See [Residue Sovereignty](NECROMANCY_TO_DIVINITY_SPECIALIZATION.md) and [500-ability catalogue](../data/necromancy/index.json), a proposed optional specialization spanning residue research, construct engineering and command, spatial magic, territory stewardship and conditional ascension. It neither replaces existing secret routes nor overrides the governing rules. Catalogue values are prototype assumptions, not tested gameplay. Learned magic and fabricated constructs are not automatically heritable; living hybridization uses the existing compatibility framework. The three-planet gate, Living Ship, protected PvP and irreversible eligible NPC permanent defeat remain unchanged.
 
 ## Typed energy, external infusion and ability borrowing
 
@@ -1240,7 +1240,7 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 
 ## Unified autonomous world and persistent relationships
 
-[Unified autonomous world master system](UNIFIED_AUTONOMOUS_WORLD_MASTER.md) consolidates all 40 standing systems and original encounter history/relationship mechanics. All previous compatible designs remain. Persistent relationships apply to individuals and factions, NPC-to-NPC and player-to-NPC; evidence, verified knowledge, earned advancement and terminal defeat rules govern them. The normal 1–1050 band is retained; overall advancement is open-ended and post-1050 numeric progression is not finalized. Standalone prototypes remain unintegrated.
+[Unified autonomous world master system](UNIFIED_AUTONOMOUS_WORLD_MASTER.md) consolidates all 40 standing systems and original encounter history/relationship mechanics. All previous compatible designs remain. Persistent relationships apply to individuals and factions, NPC-to-NPC and player-to-NPC; evidence, verified knowledge, earned advancement and terminal defeat rules govern them. The former 1–1050 band is historical; advancement is open-ended and capability-driven. Standalone prototypes remain unintegrated.
 
 ## Emergency bloodline preservation and colony recovery
 
@@ -1351,3 +1351,6 @@ The optional [Lodestone Weave](ELECTROMAGNETIC_AND_LIVING_METAL_EVOLUTION.md) pr
 
 ## Ability-driven combat and original power design (2026-12-31)
 The [binding combat and ability research specification](ABILITY_DRIVEN_COMBAT_AND_FIREARM_EXCLUSION.md) excludes conventional firearms, conventional firearm ammunition, firearm manufacture, loot and trade, including advanced technology and NPCs. Ranged weapon-like effects instead develop through original biological, elemental and supernatural projectile abilities with functional prerequisites. Native anatomy, martial arts and compatible powers are central; fantasy melee equipment remains optional. Character references are research into functional effects only, not in-world copies: original names, presentation, mechanics, acquisition and ecology are required. This rule supersedes any inconsistent wording above. Design only; implementation pending.
+
+## Stat-driven progression and real combat thresholds (2026-12-31)
+[Authoritative stat-driven evolution and damage specification](STAT_DRIVEN_EVOLUTION_AND_DAMAGE_THRESHOLDS.md): independently evolving persistent attributes, ability development points distinct from expendable energy, functional upgrade prerequisites, compatible food-driven lasting stat gains plus temporary meals, energy reserve vs throughput, and zero health damage when effective attack does not exceed applicable defense. A hit below both damage and impact thresholds does not flinch or displace the target. Conventional level bands and the old cap are superseded as combat/progression requirements. All players and NPCs obey the same laws; no invisible level scaling or minimum chip damage. This supersedes conflicting older level/nutrition/damage wording without changing story, protection or acquisition rules. Design only, implementation and balance testing pending.
