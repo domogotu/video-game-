@@ -19,7 +19,7 @@ This is an original Lethal Absorption character built from broad slime-game desi
 - The slime can learn broadly, but cannot run every power at full strength simultaneously. Internal capacity, energy, heat, stability, attention, anatomy, and loadout constraints preserve choices.
 - A player's secret-boss build is an authored extreme of the same rules used by ordinary species—not a separate system with arbitrary immunity.
 - PvP can never permanently kill the player or steal assets/progression. Boss challenge does not override this rule.
-- The existing level cap remains 1050; main-story completion does not require reaching the cap.
+- The historical level cap is superseded; main-story completion and capability-based progression do not require a conventional character level.
 - Planetary completion precedes space survival; space progression uses biological Living Ship Form, not conventional ships or vehicles.
 - This is a master design reference. It does not expand or replace the frozen initial vertical slice.
 
@@ -742,3 +742,6 @@ This reference list is illustrative, not exhaustive. The original ability taxono
 
 ## Ability-driven combat and original power design (2026-12-31)
 The [binding combat and ability research specification](ABILITY_DRIVEN_COMBAT_AND_FIREARM_EXCLUSION.md) excludes conventional firearms, conventional firearm ammunition, firearm manufacture, loot and trade, including advanced technology and NPCs. Ranged weapon-like effects instead develop through original biological, elemental and supernatural projectile abilities with functional prerequisites. Native anatomy, martial arts and compatible powers are central; fantasy melee equipment remains optional. Character references are research into functional effects only, not in-world copies: original names, presentation, mechanics, acquisition and ecology are required. This rule supersedes any inconsistent wording above. Design only; implementation pending.
+
+## Stat-driven progression and real combat thresholds (2026-12-31)
+[Authoritative stat-driven evolution and damage specification](STAT_DRIVEN_EVOLUTION_AND_DAMAGE_THRESHOLDS.md): independently evolving persistent attributes, ability development points distinct from expendable energy, functional upgrade prerequisites, compatible food-driven lasting stat gains plus temporary meals, energy reserve vs throughput, and zero health damage when effective attack does not exceed applicable defense. A hit below both damage and impact thresholds does not flinch or displace the target. Conventional level bands and the old cap are superseded as combat/progression requirements. All players and NPCs obey the same laws; no invisible level scaling or minimum chip damage. This supersedes conflicting older level/nutrition/damage wording without changing story, protection or acquisition rules. Design only, implementation and balance testing pending.
