@@ -8,8 +8,8 @@
 The character's performance comes from multiple interacting layers:
 
 1. **Core attributes** — health, stamina, energy, recovery, strength, defense, mobility, and control.
-2. **Training and level growth** — durable progression earned through play.
-3. **Food and cooking** — temporary or meal-duration bonuses, recovery, preparation, and resistance.
+2. **Training and attribute growth** — durable capability progression earned through relevant play, without conventional level gates.
+3. **Food and cooking** — temporary buffs, recovery and preparation, plus explicitly designated compatible nutrient integration for lasting stat growth.
 4. **Equipment and gear sets** — protection, specialized bonuses, trade-offs, and playstyle incentives.
 5. **Anatomy and body plan** — natural capabilities and limitations of the current form.
 6. **Genetics, traits, mutations, and absorbed powers** — biological or supernatural modifiers.
@@ -25,7 +25,7 @@ No single layer should replace all the others. A powerful build is a set of mean
 - **Energy / Power Reserve:** Fuel for energy attacks, supernatural techniques, transformations, and other abilities that explicitly use an energy pool.
 - **Focus / Control:** Optional shared or route-specific resource for precision, concentration, complex techniques, or maintaining difficult effects. Do not force every ability to use it.
 - **Strength / Force:** Influences appropriate physical attacks, grapples, lifting, and impact effects.
-- **Defense / Resilience:** Reduces or mitigates appropriate damage types; must not become universal immunity.
+- **Defense / Resilience:** Appropriate channel threshold can negate a weaker attack entirely; must not become universal immunity across unrelated channels.
 - **Mobility / Agility:** Influences acceleration, turning, evasion, and traversal within animation, anatomy, and balance constraints.
 - **Recovery:** Influences stamina/energy regeneration and recovery windows; it does not erase costs or remove all downtime.
 - **Mastery / Efficiency:** Earned familiarity with a specific ability, weapon, form, or discipline; separate from character level and raw attributes.
@@ -76,9 +76,9 @@ Meals can provide a mix of direct nourishment and specialized effects. They shou
 - Recipes are discovered through observation, experimentation, culture, exploration, and research; essential progression must not depend on one rare random drop.
 - Meal effects need readable durations, stacking rules, and refresh behavior.
 - Multiple dishes may combine only within explicit categories or a meal plan. Prevent unlimited stacking of identical or multiplicative buffs.
-- Food buffs are generally temporary; learned recipes, cooking mastery, and discovered ingredient knowledge can persist.
+- Meal buffs are generally temporary; designated compatible nutrient assimilation can separately grant durable individual stat increases. Learned recipes, cooking mastery, and discovered ingredient knowledge can persist.
 - Bad preparation, spoiled ingredients, or toxic materials may create a warning, a manageable risk, or a research opportunity. Avoid opaque punishment.
-- Eating is optional for basic play. Food should enhance preparation and playstyle rather than become constant busywork or a mandatory tax.
+- Hunger and hydration are core survival mechanics for organisms that require them; specialized meal buffs are optional preparation, not a mandatory combat tax.
 - Different species may digest, tolerate, or benefit from ingredients differently. This can create discoveries without making common content inaccessible to certain builds.
 
 ### Food and biological evolution are separate but connected
@@ -194,3 +194,6 @@ Do not invent final numbers in the design documentation before they are tested.
 ## Survival integration (2026-12-29)
 
 [Universal survival, metabolism and crafting](UNIVERSAL_SURVIVAL_METABOLISM_AND_CRAFTING.md) defines the species-aware baseline needs and resource loop. Nutrition/hydration and timed cooked-meal bonuses are distinct; feeding, digestion, harvesting, biological absorption, compatible energy conversion and crafting use real resource costs, and nonhuman organisms need their actual compatible sustenance. Stamina remains separate from energy and both obey anatomy, activity and condition. This extends, not replaces, the cooking/equipment rules; rates remain unbalanced and gameplay unimplemented.
+
+## Stat-driven progression and real combat thresholds (2026-12-31)
+[Authoritative stat-driven evolution and damage specification](STAT_DRIVEN_EVOLUTION_AND_DAMAGE_THRESHOLDS.md): independently evolving persistent attributes, ability development points distinct from expendable energy, functional upgrade prerequisites, compatible food-driven lasting stat gains plus temporary meals, energy reserve vs throughput, and zero health damage when effective attack does not exceed applicable defense. A hit below both damage and impact thresholds does not flinch or displace the target. Conventional level bands and the old cap are superseded as combat/progression requirements. All players and NPCs obey the same laws; no invisible level scaling or minimum chip damage. This supersedes conflicting older level/nutrition/damage wording without changing story, protection or acquisition rules. Design only, implementation and balance testing pending.
