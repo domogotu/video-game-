@@ -247,7 +247,7 @@ The following is a broad original ability catalogue. These are design candidates
 - **Multi-Tendril Lash:** several attacks with a high control cost.
 - **Engulfing Clamp:** hold a target briefly to set up a follow-up; powerful targets can break free.
 - **Adhesive Snare:** restrict movement on a successful hit; surface, mass, and resistance matter.
-- **Acid Spit:** ranged corrosive attack; limited ammunition/chemical reserve and counterplay.
+- **Acid Spit:** ranged corrosive attack; limited biological chemical reserve and counterplay.
 - **Enzyme Mist:** weaken selected materials or defenses gradually; not a universal instant dissolve.
 - **Corrosive Pool:** place a hazard that can affect the slime too if incompatible.
 - **Gel Projectile:** eject a blob that slows or marks a target; costs biomass.
@@ -739,3 +739,6 @@ This reference list is illustrative, not exhaustive. The original ability taxono
 
 ---
 **Implementation status:** Design specification only. No abilities, animations, skill nodes, boss logic, saving, or balance are claimed to be implemented or tested.
+
+## Ability-driven combat and original power design (2026-12-31)
+The [binding combat and ability research specification](ABILITY_DRIVEN_COMBAT_AND_FIREARM_EXCLUSION.md) excludes conventional firearms, conventional firearm ammunition, firearm manufacture, loot and trade, including advanced technology and NPCs. Ranged weapon-like effects instead develop through original biological, elemental and supernatural projectile abilities with functional prerequisites. Native anatomy, martial arts and compatible powers are central; fantasy melee equipment remains optional. Character references are research into functional effects only, not in-world copies: original names, presentation, mechanics, acquisition and ecology are required. This rule supersedes any inconsistent wording above. Design only; implementation pending.
