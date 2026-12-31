@@ -39,7 +39,7 @@ Lethal Absorption is an original open-world multiplayer action RPG concept in wh
 
 ## Progression overview
 
-The proposed normal character-level range is **1–1050**, separate from ability levels, evolutionary paths, and mastery. Completing the main story unlocks NG+ immediately. Proposed stage bands are cellular survival (1–25), primitive creature (26–100), apex organism (101–200), sapient evolution (201–350), superhuman evolution (351–500), planetary apex (501–650), cosmic adaptation (651–800), cosmic entity (801–950), and transcendent being (951–1050). Exact experience curves and balance remain open.
+Conventional character levels and the historical 1–1050 cap are superseded as power progression rules. Actual attributes, trait compatibility, ability investment, mastery and resource constraints determine combat capability. Main-story completion unlocks NG+ independently. The previous numeric bands are historical labels, not progression gates.
 
 The Stage V superhuman form is the visual and scale baseline for ordinary player combat. Standard forms should be comparably sized even when their anatomy is alien. Optional Battle Mode expands the character according to evolved biology; Titan Form is intended for dedicated large-scale encounters. Level alone does not make a much larger character automatically win.
 
@@ -266,7 +266,7 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 
 ## Unified autonomous world and persistent relationships
 
-[Unified autonomous world master system](docs/UNIFIED_AUTONOMOUS_WORLD_MASTER.md) consolidates all 40 standing systems and original encounter history/relationship mechanics. All previous compatible designs remain. Persistent relationships apply to individuals and factions, NPC-to-NPC and player-to-NPC; evidence, verified knowledge, earned advancement and terminal defeat rules govern them. The normal 1–1050 band is retained; overall advancement is open-ended and post-1050 numeric progression is not finalized. Standalone prototypes remain unintegrated.
+[Unified autonomous world master system](docs/UNIFIED_AUTONOMOUS_WORLD_MASTER.md) consolidates all 40 standing systems and original encounter history/relationship mechanics. All previous compatible designs remain. Persistent relationships apply to individuals and factions, NPC-to-NPC and player-to-NPC; evidence, verified knowledge, earned advancement and terminal defeat rules govern them. The former 1–1050 band is historical; advancement is open-ended and capability-driven. Standalone prototypes remain unintegrated.
 
 ## Emergency bloodline preservation and colony recovery
 
@@ -398,3 +398,6 @@ The [Residue Sovereignty specification](docs/NECROMANCY_TO_DIVINITY_SPECIALIZATI
 
 ## Ability-driven combat and original power design (2026-12-31)
 The [binding combat and ability research specification](docs/ABILITY_DRIVEN_COMBAT_AND_FIREARM_EXCLUSION.md) excludes conventional firearms, conventional firearm ammunition, firearm manufacture, loot and trade, including advanced technology and NPCs. Ranged weapon-like effects instead develop through original biological, elemental and supernatural projectile abilities with functional prerequisites. Native anatomy, martial arts and compatible powers are central; fantasy melee equipment remains optional. Character references are research into functional effects only, not in-world copies: original names, presentation, mechanics, acquisition and ecology are required. This rule supersedes any inconsistent wording above. Design only; implementation pending.
+
+## Stat-driven progression and real combat thresholds (2026-12-31)
+[Authoritative stat-driven evolution and damage specification](docs/STAT_DRIVEN_EVOLUTION_AND_DAMAGE_THRESHOLDS.md): independently evolving persistent attributes, ability development points distinct from expendable energy, functional upgrade prerequisites, compatible food-driven lasting stat gains plus temporary meals, energy reserve vs throughput, and zero health damage when effective attack does not exceed applicable defense. A hit below both damage and impact thresholds does not flinch or displace the target. Conventional level bands and the old cap are superseded as combat/progression requirements. All players and NPCs obey the same laws; no invisible level scaling or minimum chip damage. This supersedes conflicting older level/nutrition/damage wording without changing story, protection or acquisition rules. Design only, implementation and balance testing pending.
